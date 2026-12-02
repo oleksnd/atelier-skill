@@ -42,7 +42,7 @@ Common to all: the nav carries the word of the action itself ("Book", "Tickets",
 - **Size discipline:** below the first screen, no more than four steps (`h2`, `h3`, body, caption). Distinguish subheads, buttons and labels by weight and color, not new in-between sizes. All paragraphs and lists one size. Nothing under 13 px in the first screen.
 - Heading to the line under it 16–24 px. Heading block to section content 48–64 px. Padding inside a card or panel 32–40 px.
 - **Spacing scale:** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 px as tokens. No raw lengths, at most three optical tweaks off the scale. Less space inside a group, more between groups, more above a heading than below it.
-- **Between sections** 120, 144 and 176 px mixed. Where the background changes, 64 px is fine. The same gap everywhere reads as a template. Emptiness is cured with mass (a bigger heading or visual), not a smaller gap.
+- **Between sections** 120, 144 and 176 px mixed. Where the background changes (only when the user asked for colored backgrounds), 64 px is fine. The same gap everywhere reads as a template. Emptiness is cured with mass (a bigger heading or visual), not a smaller gap.
 - **6–9 sections** including the first screen and footer, 5 on a thin brief, no fewer. About 80 words per screen.
 
 ### Section rules
@@ -92,7 +92,7 @@ Use 3–6 different ones per page, never the same twice in a row. A dense sectio
 7. **Numbers.** 3–4 real numbers large, captions under them, separated by vertical lines. Only numbers from the brief, with the unit and what they count.
 8. **Steps.** 3–4 stages as a real `<ol>`, only if the process is actually gone through. No "01" above the heading.
 9. **Statement.** One sentence across 8–10 columns in two or three lines, from 52 to 84 px. Once per page.
-10. **Strip.** An edge-to-edge background change, inside it what the job needs: nearest slots, purchase block, store buttons, date and address. Not email by default.
+10. **Strip.** A full-width band set off on the white page by thin rules or extra air (an edge-to-edge color fill only when the user asked for colored backgrounds), inside it what the job needs: nearest slots, purchase block, store buttons, date and address. Not email by default.
 11. **Form.** Fields on 6–7 columns next to a heading and 2–4 facts, fields 48–56 px, one main button.
 12. **Rail.** A horizontal row past the container edge (dates, episodes, products), five items or more, the next one cut by the edge, scrollable by finger and keyboard, with snap.
 13. **Pinned.** The visual sticks on 6–7 columns while 3–4 short panels pass beside it, each changing what the visual shows. No sticking on mobile.
@@ -109,6 +109,6 @@ Use 3–6 different ones per page, never the same twice in a row. A dense sectio
 
 An "eyebrow" is small all-caps text above a heading that announces it ("OUR ADVANTAGES", "01 / SERVICES", a pill above the `h1`). By default there is none. Ask: what does the reader not know yet? If nothing, put nothing. Ways:
 
-1. Nothing: air above, heading right there. 2. The heading announces its subject in its first two words (usually the best move). 3. Bolder opening words inside a paragraph. 4. A drop cap, one per page. 5. A rule that does something (different weight and position from seam to seam). 6. A large number, only when the number is real and the point (issue number, year, price). 7. A real `<ol>` for a real sequence. 8. A caption under the content instead of a label above it. 9. Margin notes. 10. A background change. 11. A running header at the page edge. 12. The heading sticks while the content scrolls under it.
+1. Nothing: air above, heading right there. 2. The heading announces its subject in its first two words (usually the best move). 3. Bolder opening words inside a paragraph. 4. A drop cap, one per page. 5. A rule that does something (different weight and position from seam to seam). 6. A large number, only when the number is real and the point (issue number, year, price). 7. A real `<ol>` for a real sequence. 8. A caption under the content instead of a label above it. 9. Margin notes. 10. A background change (only when the user asked for colored backgrounds). 11. A running header at the page edge. 12. The heading sticks while the content scrolls under it.
 
 Legitimate labels name what is there: `<figcaption>`, `<th>`, `<label>`, a tab, author and date, a unit after a number, a live status. Set in the body font one step smaller, sentence case, no letter-spacing.
