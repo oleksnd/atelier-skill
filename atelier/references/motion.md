@@ -1,118 +1,118 @@
-# Движение: когда, как и сколько
+# Motion: when, how and how much
 
-Справочник к шагу 4. Анимация последний слой: страница должна быть полной и понятной без неё. Делай выбор сам, объясни его одной строкой и пиши код; не предлагай меню вариантов.
+Reference for step 4. Animation is the last layer: the page must be complete and clear without it. Make the call yourself, explain it in one line and write the code; don't offer a menu of options.
 
-## 1. Нужна ли анимация вообще
+## 1. Should it animate at all
 
-Два провала, и первый хуже: анимировать то, что не должно двигаться, и анимировать правильное неправильными средствами.
+Two failures, and the first is worse: animating what shouldn't move, and animating the right thing with the wrong ingredients.
 
-| Как часто человек это видит | Решение |
+| How often the person sees it | Decision |
 | --- | --- |
-| Сотни раз в день (горячие клавиши, командная палитра) | Без анимации. Никогда |
-| Десятки раз (ховер, навигация по списку) | Едва заметно или ничего |
-| Иногда (модалка, шторка, тост) | Обычная анимация |
-| Редко, впервые (первый экран лендинга, онбординг, успех) | Здесь живёт «вау» |
+| Hundreds of times a day (keyboard shortcuts, command palette) | No animation. Ever |
+| Tens of times (hover, list navigation) | Barely noticeable or nothing |
+| Occasionally (modal, drawer, toast) | Standard animation |
+| Rarely, first time (landing hero, onboarding, success) | This is where delight lives |
 
-Действия с клавиатуры не анимируются. Назови цель одним словом: **отклик** (интерфейс услышал нажатие), **пространство** (откуда пришло и куда ушло), **состояние** (смена видна), **мягкость** (контент не телепортируется), **объяснение** (показать, как работает продукт), **удовольствие** (только для редкого). Не можешь назвать: не делай. Данные, которые человек читает или с которыми работает, не двигаются ради стиля.
+Keyboard actions don't animate. Name the purpose in one word: **feedback** (the interface heard the press), **space** (where it came from and went), **state** (the change is visible), **smoothness** (content doesn't teleport), **explanation** (show how the product works), **delight** (only for rare moments). Can't name it: don't build it. Data the person reads or works with doesn't move for style.
 
-**На лендинге:** один продуманный момент (появление первого экрана или главный интерактивный элемент) и максимум одно «появление при скролле» на страницу. Не одинаковое «выплывание» каждой секции. Без параллакса, кастомного курсора, автокаруселей и пустых бесконечных покачиваний. Всё, что крутится дольше 5 секунд, имеет паузу.
+**On a landing page:** one considered moment (the first-screen entrance or the main interactive element) and at most one "reveal on scroll" per page. Not the same "float in" on every section. No parallax, custom cursors, autoplaying carousels or idle bobbing loops. Anything that runs longer than 5 seconds has a pause.
 
-## 2. Инструмент: самый простой, который справится
+## 2. Tool: the simplest one that works
 
-| Задача | Инструмент |
+| Need | Tool |
 | --- | --- |
-| Ховер, нажатие, цвет, переключение класса | CSS transition |
-| Появление при монтировании без JS-состояния | CSS `@starting-style` |
-| Заранее известное движение, которое должно быть плавным, пока страница грузится | CSS animation на `transform`/`opacity` (идёт на композиторе) |
-| Программное управление без библиотеки | Web Animations API (`element.animate()`) |
-| Пружины, layout-анимации, анимации выхода, жесты | Motion, если он уже есть в проекте или пользователь согласился его поставить |
+| Hover, press, color, class toggle | CSS transition |
+| Entrance on mount without JS state | CSS `@starting-style` |
+| Predetermined motion that must stay smooth while the page loads | CSS animation on `transform`/`opacity` (runs on the compositor) |
+| Programmatic control without a library | Web Animations API (`element.animate()`) |
+| Springs, layout animations, exit animations, gestures | Motion, if the project already has it or the user agreed to add it |
 
-Не ставь библиотеку ради проявления. Если нужен не эффект, а компонент (шторка, выпадающее меню, тост), бери готовый доступный компонент из стека проекта, а не `<div>` без управления фокусом.
+Don't add a library for a fade. If you need a component rather than an effect (drawer, dropdown, toast), use a ready accessible component from the project's stack, not a `<div>` without focus management.
 
-## 3. Свойства
+## 3. Properties
 
-- **Только `transform` и `opacity`**, плюс `clip-path` и лёгкий `filter`. `width`, `height`, `margin`, `padding`, `top`, `left` запускают пересчёт раскладки. `height` терпим только у аккордеона.
-- **Никогда `transition: all`.** Называй свойства.
-- **Никогда `scale(0)`.** Начинай с `scale(0.95)` (0,9–0,97) вместе с `opacity: 0`: в жизни ничего не появляется из ничего.
-- **Поповеры и меню растут от кнопки**, которая их открыла (`transform-origin` у триггера). Модалка исключение: она по центру экрана.
-- **Проценты в `translate()`** считаются от размера самого элемента: `translateY(100%)` сдвигает на собственную высоту при любом содержимом.
-- Не управляй трансформом детей через CSS-переменную на родителе в каждом кадре: это пересчёт стилей всего дерева. Ставь `transform` на сам элемент.
-- **Движение, привязанное к скроллу**, делай через `animation-timeline: view()` или `scroll()` внутри `@supports`, без поддержки элемент просто стоит в конечном состоянии. Никогда не двигай элементы из обработчика `scroll` или по `scrollY`.
-- **`will-change`** ставь только на время анимации и снимай после. Постоянный `will-change` на многих элементах раздувает память.
-- **Размытие** до 8 px, разово и на небольшом элементе. Никогда не анимируй `blur` или `backdrop-filter` на крупной поверхности и в цикле.
-- **Бесконечные циклы** (бегущая строка, пульс) ставь на паузу, когда блок за экраном (`IntersectionObserver` → `animation-play-state: paused`).
+- **Only `transform` and `opacity`**, plus `clip-path` and a light `filter`. `width`, `height`, `margin`, `padding`, `top`, `left` trigger layout. `height` is tolerated only for an accordion.
+- **Never `transition: all`.** Name the properties.
+- **Never `scale(0)`.** Start from `scale(0.95)` (0.9–0.97) together with `opacity: 0`: nothing in real life appears from nothing.
+- **Popovers and menus grow from the button** that opened them (`transform-origin` at the trigger). A modal is the exception: it stays centered.
+- **Percentages in `translate()`** are relative to the element itself: `translateY(100%)` moves it by its own height whatever the content.
+- Don't drive children's transforms through a CSS variable on the parent every frame: that recalculates styles for the whole tree. Set `transform` on the element itself.
+- **Scroll-linked motion** uses `animation-timeline: view()` or `scroll()` inside `@supports`; without support the element just sits in its final state. Never move elements from a `scroll` handler or by `scrollY`.
+- **`will-change`** only for the duration of the animation, removed afterwards. Permanent `will-change` on many elements bloats memory.
+- **Blur** up to 8 px, once and on a small element. Never animate `blur` or `backdrop-filter` on a large surface or in a loop.
+- **Infinite loops** (marquee, pulse) pause when the block is off screen (`IntersectionObserver` → `animation-play-state: paused`).
 
-## 4. Кривая и длительность
+## 4. Curve and duration
 
-| Ситуация | Кривая |
+| Situation | Curve |
 | --- | --- |
-| Появление или исчезновение | ease-out |
-| Движение или морфинг на экране | ease-in-out |
-| Ховер, смена цвета | ease |
-| Постоянное движение (бегущая строка, прогресс) | linear |
+| Entering or leaving | ease-out |
+| Moving or morphing on screen | ease-in-out |
+| Hover, color change | ease |
+| Constant motion (marquee, progress) | linear |
 
-**Никогда `ease-in` в интерфейсе:** он медлит в самом начале, ровно когда человек смотрит. Встроенные кривые CSS слабые, бери сильные:
+**Never `ease-in` in UI:** it hesitates at the very start, exactly when the person is watching. Built-in CSS curves are weak; use strong ones:
 
 ```css
---ease-out: cubic-bezier(0.23, 1, 0.32, 1);      /* появления и отклик */
---ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);  /* движение по экрану */
---ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);   /* шторка в духе iOS */
+--ease-out: cubic-bezier(0.23, 1, 0.32, 1);      /* entrances and feedback */
+--ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);  /* movement on screen */
+--ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);   /* iOS-like drawer */
 ```
 
-Если в проекте уже есть свои токены кривых и длительностей, используй их, не заводи параллельные.
+If the project already has its own curve and duration tokens, use them; don't start a parallel set.
 
-| Элемент | Длительность |
+| Element | Duration |
 | --- | --- |
-| Отклик кнопки на нажатие | 100–160 мс |
-| Подсказка, маленький поповер | 125–200 мс |
-| Выпадающее меню, select | 150–250 мс |
-| Модалка, шторка | 200–500 мс |
-| Появление первого экрана, объясняющая анимация | 400–800 мс |
+| Button press feedback | 100–160 ms |
+| Tooltip, small popover | 125–200 ms |
+| Dropdown, select | 150–250 ms |
+| Modal, drawer | 200–500 ms |
+| First-screen entrance, explanatory animation | 400–800 ms |
 
-Интерфейсная анимация короче 300 мс, исключения перечислены в таблице. Выход быстрее входа (60–75 % от входа). Где человек решает (удержание для подтверждения), медленно; где отвечает система (отпустил), быстро.
+UI animation stays under 300 ms; the exceptions are in the table. Exit is faster than entry (60–75 % of it). Where the person decides (hold to confirm), slow; where the system responds (release), fast.
 
-**Пружина вместо кривой** для перетаскивания с инерцией, жестов, которые можно прервать, и декоративного следования за курсором. Отскок 0,1–0,3 и только там, где это уместно; в большинстве интерфейсов без отскока.
+**A spring instead of a curve** for drag with momentum, interruptible gestures and decorative cursor-following. Bounce 0.1–0.3 and only where it fits; most interfaces get no bounce.
 
-## 5. Отклик и мелочи
+## 5. Feedback and details
 
-- **Нажатие:** `transform: scale(0.97)` на `:active` (0,95–0,98) с `transition: transform 160ms var(--ease-out)`.
-- **Ховер только для мыши:** оборачивай в `@media (hover: hover) and (pointer: fine)`, иначе на телефоне ховер срабатывает от тапа. Один сигнал ховера на элемент, на контейнере, а не на картинке; картинки не зумятся.
-- **Подсказки** ждут 800–1000 мс при наведении и 0 при фокусе. Если одна подсказка уже открыта, соседние открываются сразу и без анимации.
-- **Кольцо фокуса** появляется мгновенно и не анимируется.
-- **Быстро повторяемые вещи** (тосты, переключатели) на transitions, а не на keyframes: переход подхватывает движение с текущего места, а keyframes начинают с нуля.
-- **Выход тем же путём, что и вход:** тост, приехавший снизу, уезжает вниз.
-- **Неудачный кроссфейд** спасает лёгкий `filter: blur(2px)` на время перехода: два состояния сливаются в одно.
-- Анимация не единственный сигнал состояния: текст и цвет тоже меняются.
+- **Press:** `transform: scale(0.97)` on `:active` (0.95–0.98) with `transition: transform 160ms var(--ease-out)`.
+- **Hover for mouse only:** wrap in `@media (hover: hover) and (pointer: fine)`, otherwise a tap triggers hover on phones. One hover signal per element, on the container, not the image; images don't zoom.
+- **Tooltips** wait 800–1000 ms on hover and 0 on focus. Once one tooltip is open, neighbors open instantly and without animation.
+- **The focus ring** appears instantly and doesn't animate.
+- **Rapidly repeated things** (toasts, toggles) use transitions, not keyframes: a transition picks up from the current position, keyframes restart from zero.
+- **Exit the way you entered:** a toast that came from the bottom leaves through the bottom.
+- **A crossfade that won't settle** is rescued by a light `filter: blur(2px)` during the transition: the two states merge into one.
+- Animation is never the only signal of a state: text and color change too.
 
-## 6. Хореография группы
+## 6. Group choreography
 
-Когда от одного события двигаются несколько элементов, хорошая хореография это в основном **вырезать лишние движения и запустить остальные параллельно**. Последовательность только там, где порядок несёт смысл.
+When several elements move on one event, good choreography is mostly **cutting extra motion and running the rest in parallel**. Sequence only where order carries meaning.
 
-1. **Раздай роли.** *Ведущий* (то, что нужно заметить: заголовок, новый вид) стартует первым и двигается больше всех. *Поддержка* (подзаголовок, кнопки) следует короче и меньше. *Декор* (линии, подложки) только проявляется на месте. *Статика* не двигается. Если ведущих два, у дизайна проблема с иерархией, анимация её не решит.
-2. **Одно появление на контейнер.** Если панель въезжает, её содержимое уже внутри. Не анимируй и родителя, и каскад детей.
-3. **Каскад неравномерный.** Одинаковые задержки двигаются как метроном. Задержки по важности, промежутки сокращаются к концу (например 0, 120, 200 мс). В интерфейсе продукта 30–80 мс между элементами и всего до ~300 мс; в первом экране лендинга можно шаги 100–150 мс на появлениях 0,5–0,6 с. Заголовок и первый абзац, которые читаются вместе, стартуют вместе. В длинном списке каскадом идут только первые несколько.
-4. **Без каскада** в часто используемом: пункты меню, вкладки, строки списков появляются вместе или сразу.
-5. **Хореография не блокирует:** всё, что видно, сразу кликабельно.
-6. **Уходящий элемент сразу освобождает место**, чтобы соседи закрывали дыру одновременно с его исчезновением. Смена видов в одном контейнере это кроссфейд, а не очередь.
-7. **Выходы одновременные, короче и проще,** без обратного каскада.
-8. **Прерывание:** повторный запуск посередине останавливает текущие анимации, а не накладывает новые.
+1. **Assign roles.** The *lead* (what must be noticed: the headline, the new view) starts first and moves the most. *Support* (sub-line, buttons) follows shorter and smaller. *Decoration* (lines, panels) only fades in place. *Static* doesn't move. If there are two leads, the design has a hierarchy problem that animation won't fix.
+2. **One entrance per container.** If the panel slides in, its content is already inside. Don't animate both the parent and a cascade of children.
+3. **The cascade is uneven.** Equal delays move like a metronome. Delays by importance, gaps shrinking toward the end (for example 0, 120, 200 ms). In product UI 30–80 ms between items and ~300 ms total; in a landing hero, steps of 100–150 ms on 0.5–0.6 s entrances are fine. A headline and first paragraph read together start together. In a long list, only the first few cascade.
+4. **No cascade** on frequently used UI: menu items, tabs, list rows appear together or instantly.
+5. **Choreography never blocks:** everything visible is clickable at once.
+6. **A leaving element frees its space immediately**, so neighbors close the gap while it fades. Swapping views in one container is a crossfade, not a queue.
+7. **Exits are simultaneous, shorter and simpler,** with no reverse cascade.
+8. **Interruption:** re-triggering midway stops the running animations instead of stacking new ones.
 
-Перед кодом запиши таймлайн:
+Write the timeline before the code:
 
-| Элемент | Роль | Старт | Длительность | Движение |
+| Element | Role | Start | Duration | Motion |
 | --- | --- | --- | --- | --- |
-| Заголовок | Ведущий | 0 мс | 600 мс | проявление + подъём 12 px |
-| Подзаголовок | Поддержка | 80 мс | 500 мс | проявление + подъём 8 px |
-| Кнопки | Поддержка | 140 мс | 500 мс | проявление + подъём 6 px |
-| Фон | Статика | — | — | — |
+| Headline | Lead | 0 ms | 600 ms | fade + 12 px rise |
+| Sub-line | Support | 80 ms | 500 ms | fade + 8 px rise |
+| Buttons | Support | 140 ms | 500 ms | fade + 6 px rise |
+| Background | Static | — | — | — |
 
-## 7. Сниженное движение
+## 7. Reduced motion
 
-Каждая анимация сразу выходит с вариантом для `prefers-reduced-motion: reduce`. Это «меньше и мягче», а не ноль: убери сдвиги, масштаб и задержки, оставь короткое проявление, которое помогает понять смену. Группа появляется вместе. Контент виден и с выключенным JS (`build.md`, появление при скролле).
+Every animation ships with a `prefers-reduced-motion: reduce` variant. That means "fewer and gentler", not zero: remove movement, scale and delays, keep a short fade that helps understand the change. A group appears together. Content is visible with JS off (`build.md`, reveal on scroll).
 
-## 8. Рецепты для лендинга
+## 8. Recipes for landing pages
 
-**Появление первого экрана каскадом (CSS):**
+**First-screen cascade (CSS):**
 
 ```html
 <div class="enter">
@@ -136,9 +136,9 @@
 }
 ```
 
-`both` обязателен: иначе элементы с задержкой мигнут финальным состоянием до старта. Заголовок должен быть читаем и в покое: никогда не оставляй его навсегда в `opacity: 0`, если анимация не запустилась.
+`both` is required: otherwise delayed items flash their final state before starting. The headline must be readable at rest: never leave it stuck at `opacity: 0` if the animation doesn't run.
 
-**Раскрытие картинки при скролле (только маркетинговые поверхности):**
+**Image reveal on scroll (marketing surfaces only):**
 
 ```css
 .js .reveal { clip-path: inset(0 0 100% 0); transition: clip-path 600ms var(--ease-in-out); }
@@ -146,9 +146,9 @@
 @media (prefers-reduced-motion: reduce) { .js .reveal { clip-path: none; transition: none; } }
 ```
 
-Запуск через `IntersectionObserver` один раз (`data-visible` ставится и наблюдение снимается). Повторная анимация при каждом проезде мимо это интерфейс, который спорит с читателем.
+Triggered once by `IntersectionObserver` (set `data-visible` and stop observing). Re-animating on every scroll past is an interface fighting its reader.
 
-**Кнопка:**
+**Button:**
 
 ```css
 .button { transition: transform 160ms var(--ease-out), background-color 200ms ease; }
@@ -158,20 +158,20 @@
 }
 ```
 
-## 9. Никогда не сдавать
+## 9. Never ship
 
-| Нельзя | Вместо |
+| Never | Instead |
 | --- | --- |
-| `transition: all` | точные свойства |
-| появление из `scale(0)` | `scale(0.95)` + `opacity: 0` |
-| `ease-in` в интерфейсе | ease-out или сильная кривая |
-| анимация на горячей клавише | без анимации |
-| интерфейсная анимация дольше 300 мс без причины | 150–250 мс |
-| поповер растёт из центра | `transform-origin` у кнопки (модалка исключение) |
-| keyframes на тостах и переключателях | transitions |
-| анимация `width`/`height`/`top`/`left`/`margin` | `transform`/`opacity` |
-| ховер без `@media (hover: hover)` | обернуть |
-| нет `prefers-reduced-motion` | мягкий вариант |
-| равномерный каскад или родитель + каскад детей | роли, неравномерные задержки, одно появление на контейнер |
+| `transition: all` | the exact properties |
+| entrance from `scale(0)` | `scale(0.95)` + `opacity: 0` |
+| `ease-in` in UI | ease-out or a strong curve |
+| animation on a keyboard shortcut | no animation |
+| UI animation over 300 ms without reason | 150–250 ms |
+| popover growing from the center | `transform-origin` at the button (modal excepted) |
+| keyframes on toasts and toggles | transitions |
+| animating `width`/`height`/`top`/`left`/`margin` | `transform`/`opacity` |
+| hover without `@media (hover: hover)` | wrap it |
+| no `prefers-reduced-motion` | a gentle variant |
+| uniform cascade, or parent + children cascade | roles, uneven delays, one entrance per container |
 
-Что нельзя оценить по коду (читается ли каскад как волна, сливается ли кроссфейд в один объект), назови в отчёте и предложи проверить: проиграть в 2–5 раз медленнее в DevTools (панель Animations), пройти по кадрам, посмотреть на телефоне и ещё раз на следующий день.
+What can't be judged from code (does the cascade read as a wave, does the crossfade merge into one object), name in the report and suggest checking: play it 2–5× slower in DevTools (Animations panel), step frame by frame, look on a phone and again the next day.

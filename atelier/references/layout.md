@@ -1,114 +1,114 @@
-# Раскладка: анатомия, сетка, первый экран, секции
+# Layout: anatomy, grid, first screen, sections
 
-Справочник к шагу 3. Сначала содержание, потом композиция: секция это один кусок настоящего содержания, показанный в лучшем виде.
+Reference for step 3. Content first, composition second: a section is one piece of real content shown at its best.
 
-## 1. Анатомия: страница строится вокруг задачи посетителя
+## 1. Anatomy: the page is built around the visitor's job
 
-Назови одно действие, ради которого человек пришёл. Из него следует, где живёт кнопка, какие секции «родные» для этой категории и чем страница заканчивается. Шаблон «картинка рядом с текстом, ряд цифр, три шага, полоса с email» так выглядят страницы софта и почти ничего больше.
+Name the one action the person came for. It decides where the button lives, which sections are "native" to the category and how the page ends. The template "image next to text, a row of numbers, three steps, an email strip" is what software pages look like, and almost nothing else.
 
-Общее для всех: в меню слово самого действия («Записаться», «Билеты», «Купить», «Начать бесплатно»), первый экран показывает саму вещь (зал, обложку, даты, экран продукта), доказательства в форме, родной для категории, а не полосой абстрактных цифр.
+Common to all: the nav carries the word of the action itself ("Book", "Tickets", "Buy", "Start free"), the first screen shows the thing itself (the room, the cover, the dates, the product screen), proof comes in a form native to the category, not as a strip of abstract numbers.
 
-- **Подписка** (рассылка, лист ожидания, подкаст). Действие в первом экране, часто это и есть первый экран: название, одна строка, поле email. У подкаста под ним последний выпуск с плеером. Секции: пример выпуска, кто пишет, архив списком с датами. Единственная задача, где закрывать страницу полем email нормально.
-- **Запись** (ресторан, занятия, клиника, студия). Выбор даты, времени и числа гостей из меню и первого экрана, или ближайшие свободные слоты кнопками. Секции: зал или еда крупной фотографией, меню (переключатель «обед / ужин» или строки с ценами), расписание, как добраться, часы и адрес. Конец: часы, адрес и запись ещё раз.
-- **Визит** (магазин, галерея, площадка). Сегодняшние часы и адрес в меню или первом экране. Секции: что идёт сейчас, что будет (строки с датами), полки магазина, как добраться.
-- **Событие** (фестиваль, забег, конференция). Билеты в меню, дата и место и есть заголовок. Секции: лайнап или спикеры крупными именами, расписание по дням, тарифы, площадка и дорога, вопросы.
-- **Покупка** (товар, небольшой магазин). Товар с ценой и вариантами часто и есть первый экран. Секции: линейка с ценами, товар в деле крупно, как сделан, доставка и гарантия простыми фактами. Email в подвале, а не финалом.
-- **Попробовать** (приложение, игра). Кнопки магазинов под заголовком, по одной на платформу. Секции: главный экран продукта, возможности как названные моменты на экранах, было / стало. Конец: скачивание рядом с последним экраном.
-- **Регистрация** (SaaS, API, инструмент разработчика). «Начать бесплатно» в меню и первом экране с условиями одной строкой. Секции: продукт в работе, что он делает названными моментами, пример кода или интеграции, тарифы с переключателем периода, вопросы. Никогда рассылка в финале.
-- **Нанять** (студия, фрилансер, архитектор). Простой контакт («Обсудить проект», почта, телефон) в меню и после работ. Работы и есть страница: список проектов (название, клиент, год) с картинками, один раскрыт как кейс.
-- **Вступить** (клуб, сообщество). «Первое занятие» в первом экране. Как проходит встреча, когда и где, варианты членства с ценами, что взять на первый раз.
-- **Слушать / смотреть** (группа, фильм, издание). Новый релиз с кнопками площадок. Треклист списком, даты концертов строками с билетами, прошлые работы лентой обложек.
+- **Subscribe** (newsletter, waitlist, podcast). The action is in the first screen, often it is the first screen: name, one line, email field. For a podcast, the latest episode with a player below. Sections: sample issue, who writes, archive as a dated list. The only job where ending the page with an email field is normal.
+- **Book** (restaurant, classes, clinic, studio). Date, time and party size picker from the nav and first screen, or the nearest free slots as buttons. Sections: the room or the food as a large photo, the menu (a "lunch / dinner" switch or priced rows), schedule, how to get there, hours and address. End: hours, address and booking again.
+- **Visit** (shop, gallery, venue). Today's hours and address in the nav or first screen. Sections: what's on now, what's coming (dated rows), the shop shelves, how to get there.
+- **Event** (festival, race, conference). Tickets in the nav, the date and place are the headline. Sections: lineup or speakers as large names, schedule by day, ticket tiers, venue and travel, questions.
+- **Purchase** (product, small shop). The product with price and variants is often the first screen. Sections: the range with prices, the product in use at scale, how it's made, delivery and warranty as plain facts. Email in the footer, not as the finale.
+- **Try** (app, game). Store buttons under the headline, one per platform. Sections: the product's main screen, features as named moments on screens, before / after. End: download next to the last screen.
+- **Sign up** (SaaS, API, developer tool). "Start free" in the nav and first screen with terms in one line. Sections: the product at work, what it does as named moments, code or integration sample, pricing with a billing-period switch, questions. Never a newsletter as the finale.
+- **Hire** (studio, freelancer, architect). Simple contact ("Discuss a project", email, phone) in the nav and after the work. The work is the page: a list of projects (name, client, year) with images, one opened as a case study.
+- **Join** (club, community). "First session" in the first screen. How a meeting goes, when and where, membership options with prices, what to bring the first time.
+- **Listen / watch** (band, film, publication). The new release with platform buttons. Tracklist as a list, concert dates as rows with tickets, past work as a strip of covers.
 
-**Чем заканчиваются настоящие страницы**, по частоте: короткая полоса с главным действием ещё раз; практические детали (часы, адрес, контакты); ещё каталога (архив, работы); короткий хвост доверия (гарантия, пресса из ТЗ); рассылка для того, что повторяется. Рассылка один финал из пяти, а не умолчание.
+**How real pages end**, by frequency: a short strip with the main action again; practical details (hours, address, contacts); more of the catalog (archive, work); a short trust tail (guarantee, press from the brief); a newsletter for things that recur. The newsletter is one ending of five, not the default.
 
-**Читательские и рабочие поверхности** (новости, блог, документация, кабинет, утилита, резюме) не прячутся за героем на весь экран: открываются сразу содержимым, крупным заголовком-мачтой и сеткой материалов или рабочей областью.
+**Reading and working surfaces** (news, blog, docs, dashboard, utility, resume) don't hide behind a full-screen hero: they open straight into content, with a large masthead headline and a grid of stories or the workspace.
 
-## 2. Холст и размеры (числа на 1440 × 900)
+## 2. Canvas and sizes (numbers at 1440 × 900)
 
-- **Контейнер** 1440 px с полями 64 px, контент 1312 px. На 1920 растут только поля, ширина текста и число колонок не меняются.
-- **12 колонок** с промежутком 32 px: одна колонка 80 px, четыре 416, шесть 640, восемь 864. Левые края совпадают от меню до подвала.
-- Внешний элемент секции отвечает за фон и вертикальные отступы, внутренний `.container` только за ширину и `padding-inline`.
+- **Container** 1440 px with 64 px margins, content 1312 px. At 1920 only the margins grow; text width and column count stay.
+- **12 columns** with a 32 px gutter: one column 80 px, four 416, six 640, eight 864. Left edges align from nav to footer.
+- The section's outer element owns the background and vertical padding, the inner `.container` only the width and `padding-inline`.
 
-| Роль | Размер на 1440 |
+| Role | Size at 1440 |
 | --- | --- |
-| Заголовок первого экрана `h1` | 84 px (длинный 60 px, короткий постерный до 128 px) |
-| Заголовок секции `h2` | 52 px, не меньше 40 px |
-| Заголовок пункта `h3` | 25 px |
-| Лид, одна строка под `h1` | 21 px |
-| Текст | 16–18 px |
-| Подпись, мета, заголовок таблицы | 14 px |
+| First-screen headline `h1` | 84 px (long 60 px, short poster up to 128 px) |
+| Section heading `h2` | 52 px, never under 40 px |
+| Item heading `h3` | 25 px |
+| Lead, one line under `h1` | 21 px |
+| Body | 16–18 px |
+| Caption, meta, table header | 14 px |
 
-- `h2` меньше 40 px на 1440 самая частая причина «недоделанной» страницы. `h1` примерно в 1,5 раза больше `h2`, `h2` примерно в 2 раза больше `h3`.
-- **Дисциплина размеров:** ниже первого экрана не больше четырёх ступеней (`h2`, `h3`, текст, подпись). Подзаголовки, кнопки и метки различай весом и цветом, а не новыми промежуточными размерами. Все абзацы и списки одного размера. На первом экране ничего мельче 13 px.
-- Заголовок и строка под ним 16–24 px. Блок заголовка и содержимое секции 48–64 px. Отступ внутри карточки или подложки 32–40 px.
-- **Шкала отступов:** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 px токенами. Сырые длины не пишем, максимум три оптические подгонки вне шкалы. Внутри группы отступ меньше, между группами больше, над заголовком больше, чем под ним.
-- **Между секциями** 120, 144 и 176 px вперемешку. Где меняется фон, можно 64 px. Одинаковый зазор везде читается как шаблон. Пустоту лечат массой (крупнее заголовок или визуал), а не уменьшением зазора.
-- **Секций 6–9** вместе с первым экраном и подвалом, на скудном ТЗ 5, не меньше. Ориентир 80 слов на экран.
+- An `h2` under 40 px at 1440 is the most common reason a page looks "unfinished". `h1` is about 1.5× `h2`, `h2` about 2× `h3`.
+- **Size discipline:** below the first screen, no more than four steps (`h2`, `h3`, body, caption). Distinguish subheads, buttons and labels by weight and color, not new in-between sizes. All paragraphs and lists one size. Nothing under 13 px in the first screen.
+- Heading to the line under it 16–24 px. Heading block to section content 48–64 px. Padding inside a card or panel 32–40 px.
+- **Spacing scale:** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 px as tokens. No raw lengths, at most three optical tweaks off the scale. Less space inside a group, more between groups, more above a heading than below it.
+- **Between sections** 120, 144 and 176 px mixed. Where the background changes, 64 px is fine. The same gap everywhere reads as a template. Emptiness is cured with mass (a bigger heading or visual), not a smaller gap.
+- **6–9 sections** including the first screen and footer, 5 on a thin brief, no fewer. About 80 words per screen.
 
-### Правила секции
+### Section rules
 
-- **Блок заголовка:** `h2` до шести слов, максимум одна строка лида, на колонках 1–6 или 1–7, либо разнесённо (заголовок на 1–5, строка на 7–12, базовые линии совпадают). По центру только над симметричным телом, и центрированных заголовков меньше, чем выровненных влево.
-- **Тело занимает ширину:** самый широкий ряд доходит до 10 из 12 колонок. Узкая колонка текста с пустой правой половиной это подпись разреженной страницы.
-- **У тела есть масса:** визуал от 360 px высотой, или набор из 3–4 элементов на всю ширину, или список / таблица от трёх строк на 10 колонок, или рабочий контрол на фактах ТЗ, или утверждение размером с `h2` и больше. Заголовок с абзацем это ещё не секция.
-- Не больше двух соседей с одинаковым скелетом «заголовок, потом блок».
-- Высота от содержания, обычно 520–900 px. Меньше 360 px только полоса (призыв, утверждение), максимум дважды за страницу.
+- **Heading block:** `h2` up to six words, at most one lead line, on columns 1–6 or 1–7, or split (heading on 1–5, line on 7–12, baselines aligned). Centered only over a symmetric body, and fewer centered headings than left-aligned ones.
+- **The body takes the width:** the widest row reaches 10 of 12 columns. A narrow column of text with an empty right half is the signature of a sparse page.
+- **The body has mass:** a visual from 360 px tall, or a set of 3–4 items across the full width, or a list / table of three or more rows across 10 columns, or a working control on the brief's facts, or a statement at `h2` size or larger. A heading with a paragraph is not yet a section.
+- At most two neighbors with the same "heading, then block" skeleton.
+- Height follows content, usually 520–900 px. Under 360 px only for a strip (call to action, statement), at most twice per page.
 
-## 3. Первый экран: позы
+## 3. First screen: layouts
 
-Выбери позу от задачи посетителя и меняй её от проекта к проекту. Сплит «текст слева на половине, картинка справа, ряд цифр снизу» самый частый сгенерированный первый экран: бери его, только когда картинка и правда самое сильное, что есть, и никогда не запирай `h1` в половину ширины ради привычки.
+Choose the layout from the visitor's job and vary it between projects. The split "text on the left half, image on the right, a row of numbers below" is the most common generated first screen: use it only when the image really is the strongest thing you have, and never trap the `h1` in half the width out of habit.
 
-| Поза | Высота | Устройство |
+| Layout | Height | Structure |
 | --- | --- | --- |
-| **Ровная** | весь экран под меню | текст на 6 колонках, визуал на 6, всё по центру экрана |
-| **Сцена** | весь экран | текст на 5 колонках, визуал на 7 высотой 60–75 % экрана, может уходить за край |
-| **Монумент** | весь экран | огромный центрированный `h1` на 70–92 % ширины, под ним широкая сцена: продукт, рабочий контрол, фото, видимые над сгибом |
-| **Баннер** | 50–60 % экрана | первая секция видна над сгибом; для справочников, документации, утилит |
-| **Уступ** | весь экран | высокое поле сверху, заголовок лежит у нижнего края |
-| **Коридор** | весь экран | одна центральная колонка до 44ch, заголовок крупнее обычного |
-| **Постер** | 92–100svh | фото или полотно на всю ширину от самого верха, под прозрачным меню; текст на самом спокойном месте кадра |
-| **Глубина** | весь экран | гигантские буквы на всю ширину позади вырезанного предмета или продукта, заголовок и кнопка у нижнего края |
-| **Прилавок** | весь экран | действие и есть визуал: поле подписки с последним выпуском, слоты записи, блок покупки |
-| **Оглавление** | весь экран | содержание и есть визуал: лайнап, меню, список выпусков, а заголовок маленький сверху |
+| **Even** | full screen under the nav | text on 6 columns, visual on 6, everything centered on the screen |
+| **Stage** | full screen | text on 5 columns, visual on 7 at 60–75 % of the screen height, may bleed off the edge |
+| **Monument** | full screen | a huge centered `h1` across 70–92 % of the width, below it a wide stage: product, working control, photo, visible above the fold |
+| **Banner** | 50–60 % of the screen | the first section shows above the fold; for directories, docs, utilities |
+| **Ledge** | full screen | a tall field on top, the headline lying at the bottom edge |
+| **Corridor** | full screen | one central column up to 44ch, headline larger than usual |
+| **Poster** | 92–100svh | a full-width photo or canvas from the very top, under a transparent nav; text in the calmest spot of the frame |
+| **Depth** | full screen | giant full-width letters behind a cut-out object or product, headline and button at the bottom edge |
+| **Counter** | full screen | the action is the visual: subscribe field with the latest issue, booking slots, purchase block |
+| **Contents** | full screen | the content is the visual: lineup, menu, list of episodes, with a small headline on top |
 
-- Высота секций в `svh`, не в `vh` и не в `dvh`: `dvh` пересчитывается, когда на телефоне прячется панель браузера, и секция прыгает при скролле. `dvh` только для полноэкранных оверлеев.
-- Для Ровной, Сцены, Баннера и Коридора место под контентом в 1–1,5 раза больше места над ним, нижний край контента не дальше 160 px от сгиба. Лишнюю высоту тратим на визуал или шрифт, никогда на текст.
-- Визуал крупный: 6–7 колонок и от 60 % высоты экрана (520 px на 1440 × 900), или вертикальный объект (обложка, телефон, бутылка) на 75 % высоты и 4–5 колонках. Центры текста и визуала совпадают в пределах 60 px, между ними 48–120 px.
-- Без визуала заголовок растёт до 84 px+ на 8–12 колонках, или поза Баннер и первая секция начинается до 640 px.
-- **Длина заголовка:** до 20 знаков полный размер, межстрочный 0,9–1,0; 21–50 обычный крупный; 51–90 уменьшенный или разбить по смыслу (проверить на 375); больше 90 переписать. Под заголовком одна фраза до 12–25 слов, одна главная кнопка и, если нужно, тихая вторая.
-- **Никакой полосы цифр или «бейджей» внизу первого экрана** и никакой горизонтальной линейки под ним.
-- **Сигнатура страницы:** одна вещь, которую запомнят, это самое сильное настоящее из ТЗ в лучшем виде: фото места, продукт за работой, цена огромным кеглем, потому что она и есть предложение, контрол, который можно потрогать. Она на первом экране.
-- **Меню и первый экран:** на страницах с героем фон или фото первого экрана уходит под меню до самого верха; меню без рамки. Если меню залипает, после начала скролла у него появляется подложка, и текст страницы не просвечивает сквозь ссылки.
+- Section heights in `svh`, not `vh` and not `dvh`: `dvh` recalculates when the phone browser's toolbar hides, and the section jumps while scrolling. `dvh` only for full-screen overlays.
+- For Even, Stage, Banner and Corridor, the space below the content is 1–1.5× the space above it, and the bottom of the content is no more than 160 px from the fold. Spend extra height on the visual or the type, never on text.
+- The visual is large: 6–7 columns and from 60 % of the screen height (520 px at 1440 × 900), or a vertical object (cover, phone, bottle) at 75 % height across 4–5 columns. Text and visual centers align within 60 px, with 48–120 px between them.
+- Without a visual, the headline grows to 84 px+ across 8–12 columns, or use the Banner layout and start the first section before 640 px.
+- **Headline length:** up to 20 characters at full size, line height 0.9–1.0; 21–50 normal large; 51–90 reduced or broken by meaning (check at 375); over 90 rewrite. Under the headline one line of 12–25 words, one main button and, if needed, a quiet second one.
+- **No strip of numbers or "badges" at the bottom of the first screen**, and no horizontal rule under it.
+- **The page's signature:** one thing people will remember, the strongest real thing from the brief at its best: a photo of the place, the product at work, the price in huge type because it is the offer, a control you can touch. It sits on the first screen.
+- **Nav and first screen:** on hero pages the first screen's background or photo runs under the nav to the very top; the nav has no border. If the nav is sticky, it gets a backing once scrolling starts, and page text never shows through the links.
 
-## 4. Композиции секций
+## 4. Section compositions
 
-На странице 3–6 разных, одна и та же не стоит дважды подряд. Плотная секция (сетка, таблица, бенто, список) сменяется тихой (утверждение, витрина).
+Use 3–6 different ones per page, never the same twice in a row. A dense section (grid, table, bento, list) alternates with a quiet one (statement, showcase).
 
-1. **Сплит.** Текст рядом с визуалом, визуал на колонках 6–12 или 7–12, от 440 px, 4:3–4:5. Сторону меняем максимум раз за страницу, у двух сплитов разные пропорции (5/7, 4/8, 6/6). Зигзаг запрещён.
-2. **Витрина.** Заголовок, затем один визуал на все 12 колонок 16:9–21:9 от 560 px. Под ним максимум два меньших 8+4 или 7+5, никогда три равных.
-3. **Сетка.** 3–4 элемента в ряд (или 2 × 2), у каждого фото, крупная цифра или заметный заголовок и одна строка. Равная высота, от 240 px. Никаких пустых рамок, стоковых лиц и иконок в кружках над заголовками.
-4. **Бенто.** 4–6 плиток разного размера (8+4 над 4+4+4, 7+5 над 5+7), ряды 280–360 px, минимум две плитки с визуалом, одна явно главная.
-5. **Строки.** 3–5 строк на всю ширину через тонкие линии, 72–120 px каждая: заголовок на 1–5, строка или цифра на 6–12. Для FAQ, прайса, хронологии.
-6. **Таблица.** На всю ширину, 4–5 строк по 56–72 px, `tabular-nums`, колонка-название на шаг жирнее. Только горизонтальные линии, без рамки и карточки.
-7. **Цифры.** 3–4 настоящих числа крупно, подписи под ними, разделены вертикальными линиями. Только числа из ТЗ, с единицей и тем, что они считают.
-8. **Шаги.** 3–4 стадии настоящим `<ol>`, только если процесс реально проходят. Никаких «01» над заголовком.
-9. **Утверждение.** Одно предложение на 8–10 колонок в две-три строки, от 52 до 84 px. Один раз за страницу.
-10. **Полоса.** Смена фона от края до края, внутри то, что нужно задаче: ближайшие слоты, блок покупки, кнопки магазинов, дата и адрес. По умолчанию не email.
-11. **Форма.** Поля на 6–7 колонках рядом с заголовком и 2–4 фактами, поля 48–56 px, одна главная кнопка.
-12. **Лента.** Горизонтальный ряд за край контейнера (даты, выпуски, товары), от пяти элементов, следующий обрезан краем, листается пальцем и клавиатурой, со snap.
-13. **Закреплённый.** Визуал залипает на 6–7 колонках, рядом проезжают 3–4 коротких панели, каждая меняет то, что показывает визуал. На мобильном без залипания.
-14. **Переключатель.** Одна область с 2–5 состояниями за сегментным контролом: обед / ужин, месяц / год, день фестиваля. Все состояния настоящие, первое видно без JS. Выбор режима, размера, фильтра делается сегментом, вкладками или радио, а не россыпью отдельных кнопок.
-15. **Список-индекс.** Плотный список собственных элементов с фактами в колонках (выпуски с датами, проекты с годом и клиентом), 6–20 строк, первая крупнее.
-16. **Расписание.** Время против места или дня, ближайший слот отмечен. Только для времени, которое посетитель выбирает.
-17. **Предложение.** Товар со всем нужным в момент покупки: фото, варианты, цена, кнопка, одна строка о доставке.
+1. **Split.** Text next to a visual, the visual on columns 6–12 or 7–12, from 440 px, 4:3–4:5. Switch sides at most once per page, two splits get different proportions (5/7, 4/8, 6/6). Zigzag is forbidden.
+2. **Showcase.** A heading, then one visual across all 12 columns, 16:9–21:9, from 560 px. Below it at most two smaller ones 8+4 or 7+5, never three equal.
+3. **Grid.** 3–4 items in a row (or 2 × 2), each with a photo, a large number or a prominent heading and one line. Equal height, from 240 px. No empty frames, stock faces or icons in circles above headings.
+4. **Bento.** 4–6 tiles of different sizes (8+4 over 4+4+4, 7+5 over 5+7), rows 280–360 px, at least two tiles with a visual, one clearly the main one.
+5. **Rows.** 3–5 full-width rows divided by thin lines, 72–120 px each: heading on 1–5, line or number on 6–12. For FAQ, pricing, timelines.
+6. **Table.** Full width, 4–5 rows of 56–72 px, `tabular-nums`, the name column one weight bolder. Horizontal lines only, no frame or card.
+7. **Numbers.** 3–4 real numbers large, captions under them, separated by vertical lines. Only numbers from the brief, with the unit and what they count.
+8. **Steps.** 3–4 stages as a real `<ol>`, only if the process is actually gone through. No "01" above the heading.
+9. **Statement.** One sentence across 8–10 columns in two or three lines, from 52 to 84 px. Once per page.
+10. **Strip.** An edge-to-edge background change, inside it what the job needs: nearest slots, purchase block, store buttons, date and address. Not email by default.
+11. **Form.** Fields on 6–7 columns next to a heading and 2–4 facts, fields 48–56 px, one main button.
+12. **Rail.** A horizontal row past the container edge (dates, episodes, products), five items or more, the next one cut by the edge, scrollable by finger and keyboard, with snap.
+13. **Pinned.** The visual sticks on 6–7 columns while 3–4 short panels pass beside it, each changing what the visual shows. No sticking on mobile.
+14. **Switcher.** One area with 2–5 states behind a segmented control: lunch / dinner, month / year, festival day. All states are real, the first visible without JS. Choosing a mode, size or filter is done with a segment, tabs or radios, not a scatter of separate buttons.
+15. **Index.** A dense list of your own items with facts in columns (episodes with dates, projects with year and client), 6–20 rows, the first one larger.
+16. **Schedule.** Time against place or day, the nearest slot marked. Only for times the visitor chooses.
+17. **Offer.** A product with everything needed at the moment of purchase: photo, variants, price, button, one line about delivery.
 
-**Мобильный (до 60rem):** всё в порядке чтения, заголовок перед телом, визуал сплита после текста, сетка в 2 колонки (до 40rem в 1), главная плитка бенто первой, лента остаётся лентой, закреплённый откреплён.
+**Mobile (under 60rem):** everything in reading order, heading before body, a split's visual after the text, grid in 2 columns (1 under 40rem), the main bento tile first, a rail stays a rail, pinned is unpinned.
 
-**Меню** одной строкой 56–80 px: знак или название заметно сильнее ссылок (крупнее или жирнее, можно другим шрифтом), ссылок столько, сколько реальных разделов, в меню слово главного действия. Варианты: по краям, плавающая пилюля, мачта (крупный знак по центру над линией), плита. **Подвал** 200–400 px: знак, одна фраза крупно над ссылками, абзац с адресом и контактами, юридическое, год. Четыре колонки ссылок только у настоящего хаба.
+**Nav** in one line, 56–80 px: the mark or name noticeably stronger than the links (bigger or bolder, may be another font), as many links as there are real sections, the main action's word in the nav. Variants: split to the edges, floating pill, masthead (a large centered mark over a line), slab. **Footer** 200–400 px: the mark, one large line above the links, a paragraph with address and contacts, legal, year. Four columns of links only for a real hub.
 
-## 5. Как открыть секцию без «брови»
+## 5. Opening a section without an "eyebrow"
 
-«Бровь» это мелкая надпись капсом над заголовком, которая его объявляет («НАШИ ПРЕИМУЩЕСТВА», «01 / УСЛУГИ», пилюля над `h1`). По умолчанию её нет. Спроси: чего читатель ещё не знает? Если ничего, ничего и не ставь. Способы:
+An "eyebrow" is small all-caps text above a heading that announces it ("OUR ADVANTAGES", "01 / SERVICES", a pill above the `h1`). By default there is none. Ask: what does the reader not know yet? If nothing, put nothing. Ways:
 
-1. Ничего: воздух сверху, заголовок вплотную. 2. Заголовок сам себя объявляет предметом в первых двух словах (обычно лучший ход). 3. Вводные слова жирнее внутри абзаца. 4. Буквица, одна на страницу. 5. Линия, которая что-то делает (разной толщины и места от стыка к стыку). 6. Крупная цифра, только когда число настоящее и в нём суть (номер выпуска, год, цена). 7. Настоящий `<ol>` при реальной последовательности. 8. Подпись под содержимым вместо надписи над ним. 9. Заметки на полях. 10. Смена фона. 11. Колонтитул у края страницы. 12. Заголовок залипает, пока под ним едет содержимое.
+1. Nothing: air above, heading right there. 2. The heading announces its subject in its first two words (usually the best move). 3. Bolder opening words inside a paragraph. 4. A drop cap, one per page. 5. A rule that does something (different weight and position from seam to seam). 6. A large number, only when the number is real and the point (issue number, year, price). 7. A real `<ol>` for a real sequence. 8. A caption under the content instead of a label above it. 9. Margin notes. 10. A background change. 11. A running header at the page edge. 12. The heading sticks while the content scrolls under it.
 
-Законны подписи, которые называют то, что есть: `<figcaption>`, `<th>`, `<label>`, вкладка, автор и дата, единица после цифры, живой статус. Набираются основным шрифтом на шаг мельче, обычным регистром, без разрядки.
+Legitimate labels name what is there: `<figcaption>`, `<th>`, `<label>`, a tab, author and date, a unit after a number, a live status. Set in the body font one step smaller, sentence case, no letter-spacing.

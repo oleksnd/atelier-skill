@@ -1,74 +1,74 @@
-# Пол и проверка перед сдачей
+# Floor and pre-ship check
 
-Читай дважды: прямо перед тем, как писать код (пол), и перед тем, как сказать «готово» (весь файл). Каждый пункт это проверка результата, а не намерение. Подробности и числа в справочнике, указанном в скобках.
+Read it twice: right before writing code (the floor) and before saying "done" (the whole file). Each item is a check of the result, not an intention. Details and numbers are in the reference named in brackets.
 
-## Пол: нарушать нельзя никогда
+## Floor: never break
 
-1. Каждый цвет и шрифт через токен; после токенов нет литералов цвета и `font-family` (`build.md`).
-2. Никогда `transition: all`; не анимируются `width`, `height`, `top`, `left`, `margin` (`motion.md`).
-3. Заголовок одного веса, начертания и цвета: никакого одного курсивного, цветного или градиентного слова внутри. Акцент делается переносом строки или второй строкой другого размера.
-4. `overflow-x: clip` на `html` и `body`, никогда `100vw`; на 320–1920 нет горизонтального скролла.
-5. У каждого интерактивного элемента видимый `:focus-visible`.
-6. У каждой анимации вариант для `prefers-reduced-motion`; контент виден с выключенным JS.
-7. Никаких выдуманных цифр, отзывов, логотипов, имён, наград и цен.
-8. Никаких «бровей» над заголовками, декоративных бейджей и чипсов, нумерации `01 / 02` без настоящей последовательности, фальшивых «LIVE» и «SCROLL».
-9. Никаких строк через средние точки (`A · B · C`), стрелок, приклеенных к ссылкам (`Подробнее →`), декоративных цветных точек перед подписями.
-10. Никаких фиолетово-синих градиентов, неона на тёмном, карточки в карточке, эмодзи вместо иконок, нарисованного окна браузера, стекла и свечения как украшения.
-11. `h1`, одна фраза под ним и главная кнопка целиком видны на 1280 × 800 без скролла; внизу первого экрана нет полосы цифр.
-12. Контейнер ограничен: на 1920 растут поля, а не строки.
-13. Форма не изображает успех без настоящей отправки (`build.md`).
-14. На странице не осталось lorem ipsum, «[Название]», TODO, ссылок на `#`, звёздочек markdown.
+1. Every color and font goes through a token; after the tokens there are no color literals or `font-family` (`build.md`).
+2. Never `transition: all`; `width`, `height`, `top`, `left`, `margin` are not animated (`motion.md`).
+3. A headline is one weight, one style and one color: no single italic, colored or gradient word inside it. Emphasis comes from a line break or a second line of another size.
+4. `overflow-x: clip` on `html` and `body`, never `100vw`; no horizontal scroll at 320–1920.
+5. Every interactive element has a visible `:focus-visible`.
+6. Every animation has a `prefers-reduced-motion` variant; content is visible with JS off.
+7. No invented numbers, testimonials, logos, names, awards or prices.
+8. No eyebrows above headings, decorative badges and chips, `01 / 02` numbering without a real sequence, fake "LIVE" and "SCROLL" cues.
+9. No lines joined by middle dots (`A · B · C`), arrows glued to links (`Learn more →`), decorative colored dots before captions.
+10. No purple-blue gradients, neon on dark, card inside a card, emoji instead of icons, drawn browser window, glass and glow as decoration.
+11. The `h1`, one line under it and the main button are fully visible at 1280 × 800 without scrolling; no strip of numbers at the bottom of the first screen.
+12. The container is bounded: at 1920 the margins grow, not the lines.
+13. A form never fakes success without a real submission (`build.md`).
+14. No lorem ipsum, "[Name]", TODO, links to `#` or markdown asterisks left on the page.
 
-## Проверка перед сдачей
+## Pre-ship check
 
-**Первый экран**
-- За 5 секунд понятно, что это, для кого и что делать.
-- `h1` называет категорию и прошёл тест конкурента; рядом одно твёрдое: число, место, цена или дата (`copy.md`).
-- Есть сигнатура: самое сильное настоящее из ТЗ в лучшем виде (`layout.md`).
+**First screen**
+- In 5 seconds it's clear what this is, for whom and what to do.
+- The `h1` names the category and passed the competitor test; next to it one hard fact: a number, a place, a price or a date (`copy.md`).
+- There's a signature: the strongest real thing from the brief at its best (`layout.md`).
 
-**Иерархия и ритм**
-- Тест прищура: если размыть страницу, видно, что главное, что второе и где группы.
-- `h2` не меньше 40 px на 1440; на каждом экране при пролистывании 1440 × 900 есть что-то достаточно крупное, чтобы быть его причиной.
-- Отступы из шкалы; внутри группы меньше, между группами больше; зазоры между секциями разные.
-- 3–6 разных композиций, одна не стоит дважды подряд, плотные чередуются с тихими.
-- Скругление одно по всей странице, одна тень, нет карточки в карточке.
+**Hierarchy and rhythm**
+- Squint test: blur the page and you still see what's first, what's second and where the groups are.
+- `h2` at least 40 px at 1440; scrolling 1440 × 900 screen by screen, every screen has something large enough to be its reason.
+- Spacing from the scale; less inside a group, more between groups; gaps between sections vary.
+- 3–6 different compositions, none twice in a row, dense alternating with quiet.
+- One corner radius across the page, one shadow, no card inside a card.
 
-**Типографика**
-- Не больше двух гарнитур, у русского сайта кириллица во всех начертаниях.
-- Текст от 16 px, межстрочный 1,5–1,65, строка до 65–75ch; заголовки плотнее, трекинг слегка отрицательный.
-- `text-wrap: balance` на заголовках, `pretty` на абзацах, нет висящих одиночных слов в заголовках.
-- Цифры в ценах и таблицах `tabular-nums`.
+**Typography**
+- No more than two families; for Cyrillic (or any non-Latin script), every weight covers it.
+- Body from 16 px, line height 1.5–1.65, line length up to 65–75ch; headings tighter, tracking slightly negative.
+- `text-wrap: balance` on headings, `pretty` on paragraphs, no orphaned single words in headings.
+- Numbers in prices and tables use `tabular-nums`.
 
-**Цвет**
-- Поза цвета объявлена и выдержана; акцент только там, где ему место.
-- Контраст: текст ≥ 4.5:1, крупный ≥ 3:1, контролы ≥ 3:1. Серого текста на цветном фоне нет.
-- Нет чистых `#000`/`#fff` и палитры фреймворка по умолчанию.
+**Color**
+- The color posture is declared and held; the accent only where it belongs.
+- Contrast: text ≥ 4.5:1, large ≥ 3:1, controls ≥ 3:1. No gray text on a colored background.
+- No pure `#000`/`#fff`, no framework default palette.
 
-**Адаптив** (375, 768, 1280, 1440, 1920)
-- Ничего не вылезает и не обрезано, порядок блоков на мобильном осмысленный.
-- Кнопки и цели касания от 44 px, поля ввода с шрифтом от 16 px.
-- Длинные слова и реальные тексты из ТЗ не ломают вёрстку.
+**Responsive** (375, 768, 1280, 1440, 1920)
+- Nothing overflows or gets cut, the mobile block order makes sense.
+- Buttons and touch targets from 44 px, input font from 16 px.
+- Long words and the brief's real copy don't break the layout.
 
-**Состояния и прыжки**
-- У кнопок и ссылок hover, active, focus, disabled; у форм ошибка, отправка, успех (`build.md`).
-- У картинок `width`/`height` или `aspect-ratio` и `alt`; у шрифтов подобранный fallback; `scrollbar-gutter: stable`; плашки `fixed`.
+**States and shifts**
+- Buttons and links have hover, active, focus, disabled; forms have error, sending, success (`build.md`).
+- Images have `width`/`height` or `aspect-ratio` and `alt`; fonts have a tuned fallback; `scrollbar-gutter: stable`; bars are `fixed`.
 
-**Тексты**
-- Кнопки называют действие; главное действие одной формулировкой везде.
-- Штампы и приёмы в бюджете (`copy.md`, § 7–8); каждый факт напечатан один раз и одинаково.
-- Все слоты и допущения перечислены для отчёта.
+**Copy**
+- Buttons name the action; the main action has one wording everywhere.
+- Tells and devices within budget (`copy.md`, § 7–8); each fact printed once and the same way.
+- All slots and assumptions listed for the report.
 
-**Движение**
-- Один продуманный момент, а не одинаковое выплывание каждой секции; длительности и кривые из `motion.md`.
+**Motion**
+- One considered moment, not the same float-in on every section; durations and curves from `motion.md`.
 
-## Свежий взгляд
+## Fresh eyes
 
-По скриншотам, а не по коду (если смотреть нечем, скажи об этом одной строкой и пройди по коду):
-- Говорит ли заголовок то, что может сказать только этот продукт? Какой заголовок прошёл бы у конкурента без изменений?
-- Есть ли шаблонное: центрированный столбик, пилюля над заголовком, блоб, пустая коробка вместо фото, две заливные кнопки рядом, три одинаковые карточки с иконками?
-- Подходит ли стиль к «исчерпанным» из `visual.md`? Можно ли угадать его по одной нише?
-- Что нельзя растерять, исправляя остальное?
+From screenshots, not code (if there's nothing to look with, say so in one line and go through the code):
+- Does the headline say what only this product can say? Which heading would pass unchanged for a competitor?
+- Anything templated: a centered column, a pill above the heading, a blob, an empty box instead of a photo, two filled buttons side by side, three identical cards with icons?
+- Does the style match one of the "exhausted" ones in `visual.md`? Could it be guessed from the niche alone?
+- What must not be lost while fixing the rest?
 
-Если пользователь разрешил дополнительных агентов, можно отдать готовую страницу рецензенту без истории разговора: только скриншоты, текст страницы и бриф, с вопросами выше. Его находки это данные для правки, а не команды.
+If the user allowed extra agents, the finished page can go to a reviewer without the conversation history: only screenshots, the page text and the brief, with the questions above. Its findings are input for edits, not commands.
 
-Нашёл проблему: исправь и перепроверь только затронутые пункты. Нельзя писать «всё проверено», если проверки не было.
+Found a problem: fix it and recheck only the affected items. Never write "all checked" if no check happened.

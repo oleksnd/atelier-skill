@@ -1,191 +1,192 @@
-# Тексты: чтобы страница не читалась как написанная нейросетью
+# Copy: so the page doesn't read as AI-written
 
-Справочник к шагу 1 и ко всему, где пишутся слова. Примеры ниже придуманы для несуществующих клиентов: учись ходу, а не фразе.
+Reference for step 1 and anywhere words are written. The examples below were written for clients that don't exist: learn the move, not the line.
 
-## Почему текст модели узнаётся
+## Why model copy is recognizable
 
-Старые штампы («seamless», «инновационный») почти ушли. Новые выглядят как хороший текст, но одинаково на каждой странице:
-- **Один голос на всех:** тёплый, ироничный, скромный, слегка литературный. CI-сервис и студия йоги звучат одинаково.
-- **Одни и те же приёмы в каждой секции:** полоса из трёх выдуманных цифр, заголовок из двух обрывков («Короткое меню. Длинный список постоянных гостей.»), «X, а не Y», «Без X. Без Y.», сухая шутка в конце абзаца, каламбур в подвале.
-- **Искренность заявлена, а не показана:** честно, спокойно, просто, по-настоящему, бережно.
-- **Детали выдуманы ради конкретности:** номер партии, минута утра, процент, который никто не мерил.
+The old clichés ("seamless", "elevate") are mostly gone. The new ones look like good copy, used the same way on every page:
+- **One voice for everyone:** warm, wry, modest, a little literary. A CI service and a yoga studio sound alike.
+- **The same devices in every section:** a strip of three invented figures, a heading in two fragments ("Short menu. Long list of regulars."), "X, not Y", "No X. No Y.", a dry joke closing each paragraph, a pun in the footer.
+- **Sincerity stated instead of shown:** honest, calm, simply, genuinely, carefully.
+- **Details invented to look specific:** a batch number, a minute of the morning, a percentage nobody measured.
 
-Профессиональный текст использует те же приёмы, но его детали **правдивы** (часто чуть неудобны), каждый приём использован **один раз**, где бьёт сильнее, у каждого бренда **свой голос**, он **рискует** (называет врага, признаёт ограничение) и **неровный** (пропускает то, о чём нечего сказать правдиво). Причина шаблона в нехватке входных данных. **Лечится фактами и решениями, а не синонимами:** слово, заменённое синонимом, станет следующим штампом.
+Professional copy uses the same devices, but its details are **true** (often a little inconvenient), each device is used **once**, where it lands hardest, every brand has its **own voice**, it **takes risks** (names an enemy, admits a limit) and it is **uneven** (it leaves out what has nothing true to say). The cause of the template is missing input. **The fix is facts and decisions, never synonyms:** a word swapped for its synonym becomes the next cliché.
 
-## 1. Лист фактов
+## 1. Fact sheet
 
-До первого предложения выпиши из ТЗ, файлов клиента или старого сайта, дословно где можно:
+Before the first sentence, write down from the brief, the client's files or the old site, word for word where you can:
 
-| Поле | Что держит | Куда идёт |
+| Field | What it holds | Where it goes |
 | --- | --- | --- |
-| Что это | одно простое предложение без прилагательных | `h1` и фраза под ним |
-| Для кого и не для кого | лучший покупатель; кому лучше пройти мимо | `h1` или подзаголовок, одна строка FAQ |
-| Чем пользуются сейчас | таблица, крупный конкурент, пекарня через дорогу, ничего | строка боли, сравнение |
-| Настоящее отличие | что верно здесь и не верно у других, с доказательством | утверждения, достойные заголовка |
-| Слова клиентов | фразы из отзывов, писем, цитат ТЗ | строка боли, заголовки |
-| Числа | каждое с источником | предложения, полоса фактов |
-| Люди | имена и роли из ТЗ | о нас, цитата |
-| Странные правдивые детали | история, предмет, ритуал, домашнее словечко | фактура, которую иначе пришлось бы выдумать |
-| Ограничение | чего не делает, кому не подходит, когда закрыто | одно признание на страницу |
-| Враг | привычка или категория («перебивать счета руками»), никогда не читатель | строка боли, одна секция |
-| Предложение | цена, пробный период, условия записи, одно действие | кнопки, финал |
+| What it is | one plain sentence, no adjectives | `h1` and the line under it |
+| For whom, and not for whom | the best-fit buyer; who should look elsewhere | `h1` or sub-line, one FAQ line |
+| What they use today | a spreadsheet, the big rival, the bakery across the street, nothing | the pain line, the comparison |
+| The real difference | what is true here and not elsewhere, with proof | the claims worth a heading |
+| Customer words | phrases from reviews, emails, quotes in the brief | the pain line, headings |
+| Numbers | each with its source | sentences, a facts strip |
+| People | names and roles from the brief | about, a quote |
+| Odd true details | history, an object, a ritual, a house word | the texture you would otherwise invent |
+| A limit | what it doesn't do, who it's wrong for, when it's closed | one admission per page |
+| An enemy | a habit or a category ("re-typing invoices"), never the reader | the pain line, one section |
+| The offer | price, trial, booking terms, the one action | buttons, the close |
 
-- **Ничего не выдумывается.** Пустое поле остаётся пустым: его секция сжимается или уходит, либо ставится помеченный слот (`build.md`). Отчёт перечисляет, что нужно от клиента.
-- **Скудный бриф не повод останавливаться:** напиши лучшую страницу, которую позволяют факты. Только если просят именно тексты (не сборку), можно задать до шести вопросов одним сообщением: кто перешёл к вам и откуда, почему; одно число, на которое вы бы поспорили; возражение, которое слышите чаще всего; в чём вы слабы или для кого не подходите; странная правдивая деталь вашей работы; три настоящих сообщения клиентов.
+- **Nothing is invented.** An empty field stays empty: its section shrinks or goes, or gets a marked slot (`build.md`). The report lists what the client must supply.
+- **A thin brief is no reason to stop:** write the best page the facts allow. Only when the user asks for copy (not a build), you may ask up to six questions in one message: who switched to you and from what, and why; the one number you'd bet on; the objection you hear most; what you're bad at or not for; an odd true detail of how you work; three real customer messages.
 
-## 2. Голос
+## 2. Voice
 
-Голос по умолчанию (тёплый и ироничный) не берём, если клиент его не просит. Выбери один регистр из § 6 по покупателю, цене и настоящему характеру клиента. Если бриф не решает, возьми самый непохожий на предыдущую страницу этой сессии. Карточку голоса держи в плане, не на странице:
+The default voice (warm and wry) is out unless the client asks for it. Pick one register from § 6 by the buyer, the price and the client's real character. If the brief doesn't decide, take the one least like the previous page in this session. Keep the voice card in your plan, not on the page:
 
 ```
-Голос: технический, сухой (регистр 2)
-Пары: точно, но не холодно; уверенно, но не громко
-Лицо: «вы» про то, что получает покупатель, «мы» про работу; в строках возможностей подлежащее продукт
-Предложения: в основном 8–16 слов; одно длинное на секцию, где объясняет
-Юмор: нигде в первом экране, ценах и FAQ
-Домашние слова: существительные из брифа (смены, график, подмена), одно слово для одной вещи
-Никогда: слова-добродетели о себе, каламбур на название, полоса утверждений
+Voice: technical, dry (register 2)
+Pairs: exact but not cold; sure but not loud
+Person: "you" for what the buyer gets, "we" for the work; the product is the subject in feature lines
+Sentences: mostly 8–16 words; one long one per section, where it explains
+Humor: none in the hero, prices or FAQ
+House words: the brief's own nouns (shifts, rota, cover), one word for one thing
+Never: virtue words about ourselves, a pun on the name, a strip of claims
 ```
 
-- **Сначала голос клиента.** Образец текста, старый сайт, формулировки ТЗ важнее меню регистров.
-- **Тест девяти профессий:** представь этот голос у девяти бизнесов из девяти других сфер. Если он подходит кому-то из них, двигай его дальше к этому клиенту.
-- **Голос держится, тон двигается.** Первый экран и история несут больше голоса. Цены, FAQ, запись и формы проще: читатель там тревожится. Ошибки и подтверждения короткие и добрые.
+- **The client's voice first.** A writing sample, an old site or the brief's own wording beats the register menu.
+- **The nine-trades test:** picture this voice on nine businesses from nine other trades. If it suits any of them, push it further toward this client.
+- **Voice holds, tone moves.** The hero and the story carry the most voice. Prices, FAQ, booking and forms are plainer: the reader is anxious there. Errors and confirmations are short and kind.
 
-## 3. Форма от вопросов читателя
+## 3. Shape from the reader's questions
 
-Читатель спрашивает примерно в таком порядке: что это, для меня ли, почему верить, как это работает, сколько стоит, что если не подойдёт, что делать сейчас. С чего начать, зависит от того, что он уже знает:
-- не знает, что у него есть проблема: подзаголовок открывается моментом, который он узнает;
-- знает проблему: назови её словами клиента, потом продукт;
-- сравнивает: начни с механизма, что здесь работает иначе;
-- знает клиента: продукт, предложение, цена, действие.
+The reader asks roughly in this order: what is this, is it for me, why believe you, how does it work, what does it cost, what if it doesn't fit, what do I do now. Where to start depends on what they already know:
+- they don't know they have the problem: open the sub-line on a moment they'll recognize;
+- they know the problem: name it in the customer's words, then the product;
+- they are comparing: lead with the mechanism, what works differently here;
+- they know the client: the product, the offer, the price, the action.
 
-**Секция существует, только если в брифе есть для неё правдивый материал.** Пять полных секций лучше восьми набитых. Количество следует содержанию: четыре настоящие возможности это четыре карточки, одна цитата это одна цитата, ноль отзывов это нормальная страница.
+**A section exists only if the brief has true material for it.** Five full sections beat eight padded ones. Counts follow the content: four real features are four cards, one quote is one quote, zero testimonials is a normal page.
 
-## 4. Как писать
+## 4. How to write
 
-- **Факты там, куда просится прилагательное.** За «быстро» в том же предложении идёт цифра или механизм. Остаются только физические или измеримые прилагательные (на дровах, 58 мм, на первом этаже).
-- **Имена собственные вместо категорий:** инструменты по названию, улица, река, номер автобуса.
-- **Механизм шагами с глаголами:** «Перешлите счёт. Приложение прочитает сумму и срок. Оплата уйдёт в выбранный день.» Как это работает убеждает сильнее, чем насколько это хорошо.
-- **Результат первым, возможность как его доказательство:** «Никто не пропускает смену», затем как работает напоминание.
-- **Момент, а не сценарий использования:** «Барабанщик отменяется в шесть; замена получает сет-лист в 18:01.»
-- **Одно признание на страницу**, просто, из брифа: «Android будет в следующем году; сейчас только iPhone.»
-- **Доказательство рядом с утверждением**, от названных людей из брифа. Нет доказательства: полоса простых фактов из брифа или ничего.
-- **Числа в предложениях, с единицей**, неровные, где они настоящие (212, 38 %, «4,5 часа в неделю»).
-- **Повторяй название продукта**, а не перебирай «платформа, инструмент, решение».
-- **Длина предложения следует смыслу:** короткое ставит точку, длинное объясняет. Не каждая строка рубленая.
-- **Мало слов на экран:** 35–50 на странице продукта, услуги или места; 60–80 на странице софта, не считая макетов интерфейса и кода. Резать в таком порядке: второе предложение под заголовком, тело карточки до одного предложения в 12–18 слов, четвёртая карточка, список, который уже показывает картинка.
+- **Facts where an adjective wants to go.** "Fast" is followed in the same sentence by the figure or the mechanism. Only physical or measurable adjectives stay (wood-fired, 58 mm, ground-floor).
+- **Proper nouns over categories:** tools by name, the street, the river, the bus line.
+- **The mechanism in verb-led steps:** "Forward the invoice. The app reads the total and the due date. It pays on the day you choose." How it works persuades more than how good it is.
+- **The outcome first, the feature as its proof:** "Nobody misses a shift", then how the reminder works.
+- **A moment, not a use case:** "Your drummer cancels at six; the stand-in gets the set list at 6:01."
+- **One admission per page**, plainly, from the brief: "Android comes next year; today it's iPhone only."
+- **Proof next to the claim**, from named people in the brief. No proof: a strip of plain facts from the brief, or nothing.
+- **Numbers in sentences, with units**, uneven where they are real (212, 38 %, "4.5 hours a week").
+- **Repeat the product's name** instead of cycling "the platform, the tool, the solution".
+- **Sentence length follows meaning:** a short one lands a point, a long one explains. Not every line punchy.
+- **Few words per screen:** 35–50 on a product, service or place page; 60–80 on a software page, not counting UI mocks and code. Cut in this order: the second sentence under a heading, card bodies down to one sentence of 12–18 words, the fourth card, a list the picture already shows.
 
-## 5. Ход для каждой части страницы
+## 5. The move for each part of the page
 
-**Первый экран.** `h1` короткий (2–9 слов), одно предложение, без двух прилагательных подряд, и **называет категорию**:
+**Hero.** The `h1` is short (2–9 words), one clause, never two stacked adjectives, and **names the category**:
 
-| Форма | Пример | Когда |
+| Form | Example | When |
 | --- | --- | --- |
-| Категория и покупатель | «Расчёт зарплаты для команд ресторанов» | софт, услуга, о которой ещё не знают |
-| Категория и место | «Пекарня на Мельничной улице» | любое местное заведение |
-| Категория и правдивое неожиданное обещание | «Декларация, для которой хватит одиннадцати вопросов» | категория известна, а поворот есть в брифе |
-| Категория и масштаб | «Оплата картой для рыночных прилавков» | инфраструктура, B2B |
-| Категория, место и год | «Гостевой дом на берегу озера с 1962 года» | год есть в брифе |
-| Узкое превосходство | «Единственный паром на остров зимой» | бриф это доказывает, следующая строка говорит как |
+| Category and buyer | "Payroll app for restaurant teams" | software, a service nobody knows yet |
+| Category and place | "Bakery on Mill Street" | every local place |
+| Category and a true, unexpected promise | "Tax return app that asks eleven questions" | the category is known and the twist is in the brief |
+| Category and scope | "Card payments for market stalls" | infrastructure, B2B |
+| Category, place and year | "Guesthouse on the lake shore since 1962" | the brief gives the year |
+| A narrow superlative | "The only ferry to the island in winter" | the brief proves it, the next line says how |
 
-Состояние читателя, враг, новость продукта никогда не занимают `h1`, но могут занять подзаголовок, первую строку секции или финал, с фактом рядом. **Подзаголовок** у софта и услуг: как работает и главная польза, 15–30 слов, один факт или механизм; у места: факт с сегодняшними часами («Ржаной хлеб и булочки с кардамоном с 7:30, со вторника по воскресенье»).
+The reader's state of mind, an enemy, product news never take the `h1`, but may take the sub-line, a section's first line or the close, with a fact beside them. **The sub-line** for software and services: how it works and the main benefit, 15–30 words, one fact or one mechanism; for a place: the fact with today's hours ("Rye bread and cardamom buns from 7:30, Tuesday to Sunday").
 
-**Заголовки секций.** 1–6 слов, не больше двух строк, всегда с существительным, которое называет вещь. Имя с утверждением под ним («Номера и цены», под ним «Шесть номеров, все окнами на озеро»); глагол и вещь, где читатель что-то делает («Выставляйте счета прямо из фургона»); простое утверждение с существительным; число из брифа. Никогда вопрос (кроме пунктов FAQ), заголовок с двоеточием, строка, понятная только после прочтения страницы, или голая категория («Преимущества», «О нас», «Почему мы»). Расплывчатую строку переписывай: сначала существительное категории, потом число, место или цена.
+**Section headings.** 1–6 words, at most two lines, always with a noun that names a thing. A name with a claim under it ("Rooms and prices", under it "Six rooms, all facing the lake"); a verb and the thing where the reader does something ("Send invoices from the van"); a plain claim with its noun; a number from the brief. Never a question (except FAQ items), a colon heading, a line that only makes sense after reading the page, or a bare category ("Benefits", "About us", "Why us"). Rewrite a vague line: the category noun first, then a count, a place or a price.
 
-**Карточки.** Заголовок: глагол и объект («Предупреждает о двойных сменах»), одна строка. Тело: 1–2 предложения, до 25 слов, одна конкретная деталь. Длина карточек разная, по материалу.
+**Cards.** Title: a verb and an object ("Warns about double shifts"), one line. Body: 1–2 sentences, up to 25 words, one concrete detail. Card length varies with the material.
 
-**О нас и история.** Начни с момента из брифа, а не с тезиса: день, когда привезли печь, первый прилавок. Истории, хронология, вопросы, а не «наши ценности: качество, сообщество, страсть». Основатели как люди и только с именами из брифа. Ценности как поступки с числами («платим фермерам вдвое больше рыночной цены»). Конец в скромном настоящем времени, не в видении будущего. Как связаться.
+**About and story.** Start in a moment from the brief, not a thesis: the day the oven arrived, the first market stall. Stories, a timeline, questions, never "our values: quality, community, passion". Founders as people and only with the brief's names. Values as behaviors with numbers ("we pay growers twice the market price"). End in a modest present tense, not a vision. How to reach them.
 
-**Доказательства.** Только из брифа: цитаты дословно с именем и ролью или городом, цифры с источником, логотипы, которые можно показывать. Превосходные степени пусть говорят другие. Правило вместо утверждения: «Каждую раму паяет тот же мастер, который снимал мерки». Отсутствие отзывов нормально.
+**Proof.** Only from the brief: quotes word for word with name and role or town, figures with their source, logos that may be shown. Let others say the superlatives. A rule instead of a claim: "Every frame is brazed by the person who measured you". No testimonials is fine.
 
-**Цены, FAQ, запись: простая зона.** Тон падает до фактов. Опции с ценой и буквально: «Поздний выезд до 14:00 за 1 500 ₽». Ограничения признаются в FAQ. Настоящее возражение и прямой ответ: «Можно ли забрать данные? Да: любая таблица выгружается в CSV в любой момент».
+**Prices, FAQ, booking: the plain zone.** The tone drops to facts. Perks priced and literal: "Late checkout until 14:00 for 15 euros". Limits admitted in the FAQ. The real objection and a flat answer: "Can I take my data out? Yes: every table exports as CSV, any time."
 
-**Кнопки и финал.** Глагол плюс то, что получает посетитель, 1–5 слов: «Записаться на пробный урок», «Заказать торт», «Рассчитать стоимость», «Начать бесплатно». Никогда «Отправить», «Подробнее», «Узнать больше», «Нажмите здесь». Буквально, даже если голос игривый. Главное действие одной формулировкой в меню, первом экране, финале и мобильной панели. Вторая кнопка ведёт в конкретное место и говорит куда («Сначала посмотреть номера»). Финал повторяет обещание первого экрана с одним новым фактом и главное действие слово в слово.
+**Buttons and the close.** A verb plus what the visitor gets, 1–5 words: "Book a trial class", "Order a cake", "Get a quote", "Start free". Never "Submit", "Learn more", "Read more", "Click here". Literal even when the voice plays. The main action has one wording in the nav, the hero, the close and the mobile bar. A second button leads somewhere specific and says where ("See the rooms first"). The close restates the hero's promise with one new fact, and the main action word for word.
 
-**Микротексты: здесь голосу больше всего места.** Стандартная ошибка формы под выточенным первым экраном выдаёт всё.
-- Метка поля говорит, что вводить («Дата заезда»), а не вопрос, и не заменяется плейсхолдером.
-- Ошибка называет поле и что ввести: «По понедельникам мы закрыты: выберите день со вторника по воскресенье.»
-- Отправлено: что именно, словами кнопки: «Заявка на столик у нас. Ответим до полудня следующего дня» (время из брифа).
-- Пустое состояние, 404, подтверждение подписки: коротко, по делу, с фактом.
+**Microcopy: where the voice is most welcome.** A stock form error under a hand-tuned hero gives everything away.
+- A field label says what goes in ("Arrival date"), not a question, and is not replaced by a placeholder.
+- An error names the field and what to enter: "We're closed on Mondays: choose a day from Tuesday to Sunday."
+- Sent: what exactly, in the button's words: "Your table request is in. We reply before noon the next day" (the time from the brief).
+- Empty state, 404, subscription confirmation: short, to the point, with a fact.
 
-**Подвал.** Только факты: бренд, текущий год, юридические ссылки, контакты, часы у места. Никаких прощальных строк и каламбуров на названии.
+**Footer.** Facts only: the brand, the current year, legal links, contacts, hours for a place. No sign-off lines, no puns on the name.
 
-## 6. Регистры: из чего выбирать голос
+## 6. Registers: voices to choose from
 
-Один на клиента; можно занять один ход у второго.
+One per client; you may borrow one move from a second.
 
-1. **Только факты.** «Кесслер и партнёры консультируют семейные компании по передаче бизнеса. С 1994 года, девять партнёров, офисы в Базеле и Фрайбурге.» Профуслуги, B2B, консалтинг. Провал, когда факты слабые.
-2. **Технический и сухой, с доказательством.** «Каждый пулл-реквест получает свою базу из ночного бэкапа. Ветка за 4 секунды, удаляется при слиянии.» Инструменты разработчика, API. Провал: голая спецификация без названной боли.
-3. **Письмо основателя.** Первое лицо, привычка как враг, боль словами читателя. Продукты с позицией. Провал, когда позиция наиграна.
-4. **Самоироничный и игривый.** Серьёзное лицо о маленьком продукте, шутка с фактом сразу под ней. Напитки, снеки, игривые приложения. Провал на серьёзной покупке и в шутках над клиентом.
-5. **Литературный и строгий.** Точный, чуть приподнятый словарь, материалы по названию, цена просто. Уход, парфюм, предметы дизайна. Провал, когда витиевато без точности.
-6. **Имена собственные и сдержанность.** Места, история, здания делают работу; слово «люкс» не появляется. Дорогие отели, архитектура, галереи.
-7. **Чувственные факты, второе лицо, настоящее время.** «Заказываете у стойки рядом с ростером. Булочки выходят в 8:00 и ещё раз в 11:00.» Кафе, еда, фитнес, йога. Цены и запись остаются простыми.
-8. **Историческая сцена.** Начинается с датированного момента, улицы и люди по именам. Рестораны, семейные компании с настоящей историей.
-9. **Прямой активист.** Миссия одним измеримым предложением, признание собственного вреда. Миссионерские бренды, НКО.
-10. **Отказ и узость.** «Чиним велосипеды. Не электровелосипеды и не самокаты.» Мастера, узкие специалисты.
-11. **Продукт как герой.** Почти без «мы», продукт подлежащее, оборот речи и сразу характеристика. Железо, приложения с одной сильной функцией.
-12. **Торопливый и разговорный.** Обращение к одному занятому человеку, ремарки в скобках. Маленькие студии, фрилансеры, портфолио. Провал, когда панибратски.
+1. **Facts only.** "Kessler Partners advises family firms on succession. Founded 1994, nine partners, offices in Basel and Freiburg." Professional services, B2B, consulting. Fails when the facts are weak.
+2. **Technical and dry, with proof.** "Every pull request gets its own database, seeded from last night's backup. Branch in 4 seconds; delete it on merge." Developer tools, APIs. Fails as a bare spec with no pain named.
+3. **The founder's letter.** First person, a habit as the enemy, the pain in the reader's words. Products with a stance. Fails when the stance is put on.
+4. **Self-aware and playful.** A straight face about a small product, the joke with a fact right under it. Drinks, snacks, playful apps. Fails on a serious purchase and with jokes at the customer.
+5. **Literary and formal.** Exact, slightly raised vocabulary, materials by name, the price plain. Skincare, fragrance, design objects. Fails when ornate without being exact.
+6. **Proper nouns and restraint.** Places, history, buildings do the work; the word "luxury" never appears. Luxury hotels, architecture, galleries.
+7. **Sensory facts, second person, present tense.** "You order at the counter beside the roaster. The cardamom buns come out at 8:00 and again at 11:00." Cafes, food, fitness, yoga. Prices and booking stay plain.
+8. **Historical scene.** Opens on a dated moment, streets and people named. Restaurants, family firms with a real history.
+9. **Plain-spoken activist.** A mission in one measurable sentence, admitting its own harm. Mission-led brands, non-profits.
+10. **Refusal and narrowness.** "We repair bicycles. Not e-bikes, not scooters." Makers, narrow specialists.
+11. **The product as the hero.** Almost no "we", the product is the subject, a turn of phrase followed at once by a spec. Hardware, apps with one strong feature.
+12. **Hurried and conversational.** Talks to one busy person, asides in brackets. Small studios, freelancers, portfolios. Fails when chummy.
 
-| Сфера | Пробовать сначала | Избегать |
+| Trade | Try first | Avoid |
 | --- | --- | --- |
-| Кафе, обжарка, пекарня | 7, 8, 4 | голос по умолчанию |
-| Инструмент разработчика | 2, 3 | 4 в первом экране |
-| Софт для малого бизнеса, AI-продукт | 2, 3, 11 | «магия», «суперсилы», «мощь» |
-| Агентство, студия, портфолио | 1, 12 | нагромождение существительных |
-| Отель | 6, 7, 12 | «бутик», «люкс», «уникальный опыт» |
-| Фитнес, йога, курсы | 7, 10, 3 | «лучшая версия себя», «изменит жизнь» |
-| Красота, уход | 5, 10 | «чистый», «сияние» без ингредиента |
-| Финансы | 1, 3 | шутки про деньги, экономия без источника |
-| Ремонт, ремесло | 10, 1 | «страсть», «качество, которому доверяют» |
+| Cafe, roastery, bakery | 7, 8, 4 | the default voice |
+| Developer tool | 2, 3 | 4 in the hero |
+| Small-business software, AI product | 2, 3, 11 | "magic", "superpowers", "power" |
+| Agency, studio, portfolio | 1, 12 | stacked nouns |
+| Hotel | 6, 7, 12 | "boutique", "luxury", "unique experience" |
+| Fitness, yoga, courses | 7, 10, 3 | "the best version of yourself", "transform your life" |
+| Beauty, skincare | 5, 10 | "clean", "glow" with no ingredient |
+| Finance | 1, 3 | jokes about money, unsourced savings |
+| Repair, trades | 10, 1 | "passion", "quality you can trust" |
 
-## 7. Бюджет приёмов на страницу
+## 7. Device budget per page
 
-Ни один не запрещён, каждый работает один раз.
+None is banned; each works once.
 
-| Приём | Бюджет |
+| Device | Budget |
 | --- | --- |
-| Заголовок из двух обрывков «X. Y.» | 1 |
-| Заголовок-пара чисел «Четыре X, один Y» | 0–1 |
-| Цепочка отрицаний «Без X. Без Y.» | 1, только если каждое можно проверить |
-| Контраст «X, а не Y», «вместо», «без лишнего» | 2 на все формы вместе |
-| Сухая концовка абзаца | 2, никогда подряд |
-| Каламбур на названии | 1, никогда в `h1` |
-| Прощальная строка в подвале | 0 |
-| Полоса цифр | только факты из брифа |
-| Слова-добродетели о себе | 0 |
-| Списки из трёх | когда вещей три, не в соседних предложениях |
-| «Бровь» над заголовком | 0 |
-| Обещание срока ответа, «с такого-то года» | по 1, из брифа, одними словами везде |
+| Two-fragment heading "X. Y." | 1 |
+| Number-pair heading "Four X, one Y" | 0–1 |
+| Negation run "No X. No Y." | 1, only if each item can be checked |
+| Contrast "X, not Y", "instead of", "without the" | 2 for all forms together |
+| Dry closing line on a paragraph | 2, never in a row |
+| Pun on the name | 1, never in the `h1` |
+| Sign-off line in the footer | 0 |
+| Strip of figures | facts from the brief only |
+| Virtue words about ourselves | 0 |
+| Lists of three | when there are three things, not in consecutive sentences |
+| Eyebrow above a heading | 0 |
+| Response-time promise, "since [year]" | 1 each, from the brief, same words everywhere |
 
-## 8. Штампы и как их чинить
+## 8. Tells and how to fix them
 
-Один штамп мало что доказывает; сигнал это скопления и повторы.
+One tell proves little; the signal is clusters and repetition.
 
-**Русские слова и обороты** (каждый подменяет факт): инновационный, уникальный, революционный, комплексный подход, индивидуальный подход к каждому клиенту, решения под ключ, высокое качество, команда профессионалов, многолетний опыт (без числа), широкий ассортимент, доступные / выгодные цены, ваш надёжный партнёр, мы предлагаем, качественно и в срок, с любовью к своему делу, погрузитесь в мир…, откройте для себя…, идеальное решение для…, в современном мире, будущее уже здесь, забудьте о…, всего в пару кликов, это не просто X, это Y.
+**Words** (each stands in for a fact): delve, tapestry, elevate, unlock, unleash, empower, seamless, effortless, cutting-edge, revolutionary, transformative, holistic, next-level, world-class, game-changing, robust, powerful, leverage, reimagine, innovative, unique, one-stop shop, turnkey solutions, team of professionals, years of experience (without the number), affordable prices, your reliable partner.
 
-**Английские** (на английских страницах): delve, tapestry, elevate, unlock, unleash, empower, seamless, effortless, cutting-edge, revolutionary, transformative, holistic, next-level, world-class, game-changing, robust, powerful, leverage, reimagine.
+**Stock lines:** "In today's fast-paced world", "The future of X is here", "Say goodbye to", "in just a few clicks", "It's not just X, it's Y", "Imagine a world where", "Ready to transform your X?", "Look no further".
 
-**Формы:** хвост с деепричастием, приклеенный к факту («…, обеспечивая плавный старт»); вопрос с немедленным ответом («Результат? Три часа обратно.»); разоблачение через двоечие («Изменилось одно: X»); «является», «выступает в роли» вместо «это» и «есть»; страница говорит о себе («В этом разделе», «Ниже вы найдёте»); остатки вроде «[Название компании]», `{{токены}}`, звёздочки markdown на странице; восклицательные знаки в тексте; эмодзи вместо маркеров; стрелка после каждой ссылки; мёртвые метафоры (экосистема, путь клиента, «в мире X», «в самом сердце»); устаревший год в копирайте.
+**Shapes:** an -ing rider tacked onto a fact (", ensuring a smooth start"); a question answered at once ("The result? Three hours back."); the colon reveal ("One thing changed: X"); "serves as", "stands as" where "is" would do; the page talking about itself ("This section shows", "Below you'll find"); residue like "[Company Name]", `{{tokens}}`, markdown asterisks on the page; exclamation marks in body copy; emoji as bullets; an arrow after every link; dead metaphors (ecosystem, journey, "the world of X", "in the heart of"); a stale year in the copyright.
 
-**Второе поколение:** один голос на всех; выдуманная конкретика; полоса из трёх цифр под первым экраном; «слова-добродетели» (честный, спокойный, бережный, по-настоящему, просто); дежурный состав имён и компаний из примеров; одинаковый скелет каждой секции; три отполированных отзыва с цифрой и панчлайном; «Самый популярный» на среднем тарифе по привычке; идеальная ровность (все карточки одной длины).
+**Second generation:** one voice for everyone; invented specifics; a strip of three figures under the hero; virtue words (honest, calm, careful, genuinely, simply); the default cast of example names and companies; the same skeleton in every section; three polished testimonials with a number and a punchline; "Most popular" on the middle plan by habit; perfect evenness (every card the same length).
 
-**Перекоррекция** (что рождают сами правила): запрет тире → одни точки и запятые; запрет «не X, а Y» → «вместо», «без лишнего» (считай вместе); запрет громких слов → спокойные слова-добродетели (ставь факт); «будь конкретным» → выдуманные числа (лист фактов или проще строка); «коротко и рублено» → барабанная дробь обрывков; «добавь характер» → шутка в каждой секции.
+**Over-correction** (what the rules themselves breed): no dashes → only full stops and commas; no "not X but Y" → "instead of", "without the" (count them together); no hype words → calm virtue words (put a fact instead); "be specific" → invented numbers (the fact sheet, or a plainer line); "short and punchy" → a drumbeat of fragments; "add personality" → a joke in every section.
 
-**Не штампы, не трогай:** безупречная грамматика; простое «есть» и «это»; одиночное вводное слово; один «без карты», когда это правда; узкое превосходство, которое бриф доказывает; намеренный рефрен; список из трёх, когда вещей три; текст, который написал сам клиент; продажа на продающей странице, если она стоит на фактах.
+**Not tells, leave them alone:** perfect grammar; plain "is" and "has"; a lone transition word; one "no card needed" when it's true; a narrow superlative the brief proves; a deliberate refrain; a list of three when there are three things; copy the client wrote; selling on a sales page, as long as it stands on facts.
 
-## 9. Русский текст
+## 9. Russian-language pages
 
-- **Тире в русском это грамматика** («Москва — столица»). Не убирай его; избегай только тире как драматической паузы в каждом предложении.
-- **Цены и единицы** как привыкли читатели: «от 1 490 ₽», «14:00», «45 минут», неразрывный пробел между числом и единицей.
-- **Кавычки** «ёлочки», внутри „лапки“.
-- **Требования закона важнее стиля:** реквизиты, оферта, согласие на обработку персональных данных рядом с формой, где это требуется, пишутся просто и полностью.
+- **The dash is grammar in Russian** («Москва — столица»). Don't remove it; avoid only the dash as a dramatic pause in every sentence.
+- **Russian clichés** (each stands in for a fact): инновационный, уникальный, революционный, комплексный подход, индивидуальный подход к каждому клиенту, решения под ключ, высокое качество, команда профессионалов, многолетний опыт (without the number), широкий ассортимент, доступные / выгодные цены, ваш надёжный партнёр, мы предлагаем, качественно и в срок, с любовью к своему делу, погрузитесь в мир…, откройте для себя…, идеальное решение для…
+- **Buttons:** an infinitive or imperative with its object («Записаться на пробный урок», «Заказать торт», «Рассчитать стоимость»), never «Отправить», «Подробнее», «Узнать больше».
+- **Prices and units** as Russian readers expect them: «от 1 490 ₽», «14:00», «45 минут», with a non-breaking space between number and unit. Quotes «ёлочки», with „лапки“ inside.
+- **Legal requirements override style:** company details, an offer document and personal-data consent next to a form, where required, are written plainly and in full.
 
-## 10. Проверка текста
+## 10. Checking the copy
 
-1. Посчитай штампы и приёмы (§ 7, § 8), исправь то, что сверх бюджета, или оставь намеренно и скажи почему.
-2. **Имя конкурента:** подставь его в `h1`, подзаголовок и каждый заголовок. Строка, которая всё ещё верна, ничего не говорит об этом клиенте: перепиши из листа фактов.
-3. **Похожесть страниц:** если в сессии были другие страницы, положи их первые заголовки рядом. Общая каденция или шутка это тик.
-4. **Прочитай вслух от лица клиента.** Убери каждое предложение, которое он не сказал бы о себе.
-5. **Перекоррекция:** после правок ищи привычку, которая заменила убранную.
-6. Прочитай только заголовки и первый экран: если история понятна, длина правильная.
+1. Count tells and devices (§ 7, § 8), fix what is over budget, or keep it on purpose and say why.
+2. **The competitor's name:** put it into the `h1`, the sub-line and every heading. A line that is still true says nothing about this client: rewrite it from the fact sheet.
+3. **Sameness across pages:** if this session wrote other pages, lay their first headings side by side. A shared cadence or joke is a tic.
+4. **Read it aloud as the client.** Cut every sentence they wouldn't say about themselves.
+5. **Over-correction:** after the fixes, look for the habit that replaced the one you removed.
+6. Read only the headings and the first screen: if the story is clear, the length is right.
