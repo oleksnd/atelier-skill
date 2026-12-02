@@ -9,6 +9,7 @@ Atelier собран из открытых скилов. Из всех исто�
 | [emilkowalski/skills](https://github.com/emilkowalski/skills): emil-design-eng, animate, choreograph, fix-layout-shift | коммиты `64eb3de`, `f2a50de` | автор Emil Kowalski | решения об анимации, кривые и длительности, хореография группы, рецепты, правила против сдвигов вёрстки; пересказано своими словами | `motion.md`, `build.md` |
 | [google-gemini/demolab](https://github.com/google-gemini/demolab): gemini-frontend-design | коммит `6a5e364` | Apache-2.0, © Google | дисциплина размеров, «шире бежевого», героические позы «Монумент», «Глубина», открытие рабочих поверхностей без героя, меню над героем; пересказано своими словами | `layout.md`, `visual.md` |
 | [benjitaylor/skills](https://github.com/benjitaylor/skills): Stageshow 1.1.1 (через нашу адаптацию stageshow-lite) | коммит `299140f` | MIT, © 2026 Benji Taylor | правила «продукта, собранного в HTML»: пять провалов, бюджет настоящих строк, кадрирование, только выдуманные данные | `visual.md`, § 5 |
+| [ibelick/skills](https://github.com/ibelick/skills): baseline-ui, fixing-metadata, fixing-motion-performance, create-design-md | коммит `d6b14c3` | MIT, © 2026 Julien Thibeaut | снятие мерок с живого референса через вычисленные стили, карточка для соцсетей, safe-area и шкала `z-index`, производительность движения (скролл-таймлайны, `will-change`, размытие, паузы циклов); пересказано своими словами | `SKILL.md`, `build.md`, `motion.md` |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | коммит `e133001` | идеи, без текста | типы поверхностей, «правка сохраняет, редизайн заменяет», пол перед правкой, один раз сказать о недоступном инструменте, рецензент без истории | `SKILL.md`, `checklist.md` |
 | Наши скилы landing-craft и ui-motion-craft | — | наши | процесс (бриф, референс, спека, сборка, проверка, отчёт), режимы правок, признаки шаблонного дизайна | `SKILL.md`, `visual.md` |
 
@@ -32,7 +33,11 @@ MIT License. Copyright (c) 2026 Leonxlnx.
 
 MIT License. Copyright (c) 2026 Benji Taylor.
 
-Для всех трёх:
+### ibelick/skills
+
+MIT License. Copyright (c) 2026 Julien Thibeaut.
+
+Для всех четырёх:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
