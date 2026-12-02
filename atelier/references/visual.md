@@ -58,7 +58,8 @@ On white, strength comes from scale, type contrast, a confident accent and real 
 - **Big or not at all:** a photo on 6 of 12 columns and from 440 px, or full width. One subject per frame, tight crop. Varied proportions (4:5 next to text, 16:9 or 21:9 across, 1:1 in pairs). Generated images match the container's ratio, share light and palette across the set, one image per item.
 - **Balance:** below the first screen, photos take no more than a third of the page. Two photo sections in a row are forbidden.
 - **Text over a photo** sits in a calm spot of the frame; if needed, a 35–65 % gradient on the text side, but a frame with clean empty space beats a muddy dark full-screen veil. Contrast 4.5:1.
-- **Never:** a drawn SVG or CSS illustration of an object, plant, person or landscape bigger than an icon; a gradient block in place of an image; a row of identical icons depicting a quantity (just write the number); illustration packs and mascots, 3D blobs, isometric scenes; stock faces as proof; text baked into an image; a drawn browser or OS window with "traffic lights" and an address bar.
+- **User-requested illustrations are the exception to the list below.** When the user asks for an illustration ("draw a car on the home page", "an illustration with animation"), draw it: clean SVG or CSS, in the page's palette and line weight, large enough to carry its section, and always animated (`motion.md`, § 1). A requested illustration is a key element of the page, so give it a role (hero visual or the signature) and a motion that fits the object: wheels turn and the car rolls in, a door opens, steam rises.
+- **Never (unless the user asked for it):** a drawn SVG or CSS illustration of an object, plant, person or landscape bigger than an icon; a gradient block in place of an image; a row of identical icons depicting a quantity (just write the number); illustration packs and mascots, 3D blobs, isometric scenes; stock faces as proof; text baked into an image; a drawn browser or OS window with "traffic lights" and an address bar.
 - **Icons** from one library, one stroke weight, one size, `currentColor`, not in a colored circle. No emoji instead of icons. **Logos** only the user's own or those of clients who may be shown.
 - **Video** `autoplay muted loop playsinline` with a `poster`.
 
@@ -90,6 +91,6 @@ When the user asks for "unique", "not a template", "something of our own", or th
 - the "newspaper" style with hairline rules, italic serif and small mono captions;
 - flat bright colors with thick black borders and offset shadows;
 - gradient text; a monospace font "for a technical feel" with no code or data on the page;
-- color by niche (blue for software, green for health); paper, grain, stamps or rulers as decoration; a drawn thing instead of a real one.
+- color by niche (blue for software, green for health); paper, grain, stamps or rulers as decoration; a drawn thing instead of a real one (unless the user asked for an illustration).
 
 Check: if the style can be guessed from the product's niche alone, the decision is too predictable.
