@@ -47,7 +47,9 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 - Треки сетки с картинками `minmax(0, 1fr)`. Крупные заголовки с `overflow-wrap: break-word; min-width: 0`.
 - Высота секций в `svh` (почему, в `layout.md`, § 3).
 - Цвета страницы проникают в мелочи: `::selection`, `caret-color`, `accent-color` у чекбоксов, кольцо фокуса, `text-underline-offset` у ссылок.
-- Заданы `<title>`, описание, фавикон, `lang` у `<html>`.
+- Заданы `<title>`, описание, фавикон (и `apple-touch-icon`), `lang` у `<html>`, `theme-color` под цвет шапки.
+- **Карточка для соцсетей:** `og:title`, `og:description`, `og:image` (абсолютный URL, 1200 × 630), `og:url` совпадает с `canonical`, `twitter:card` = `summary_large_image`. Заголовок, описание, `canonical` и `og:url` говорят одно и то же. Структурированные данные (JSON-LD) только о том, что реально есть на странице: не выдумывай рейтинги, отзывы, цены и реквизиты.
+- **Фиксированные элементы** (липкая шапка, плашка с кнопкой внизу) учитывают `env(safe-area-inset-*)`. `z-index` только из короткой шкалы в токенах (например, шапка 10, оверлей 50, модалка 100), без случайных чисел.
 
 ## 3. Честное содержание
 
