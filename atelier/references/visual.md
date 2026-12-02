@@ -1,91 +1,91 @@
-# Визуальный язык: шрифт, цвет, поверхности, картинки, направление
+# Visual language: type, color, surfaces, imagery, direction
 
-Справочник к шагу 3. Всё, что здесь выбрано, сразу оформляется токенами (шаблон в `build.md`).
+Reference for step 3. Everything chosen here becomes tokens right away (template in `build.md`).
 
-## 1. Шрифты
+## 1. Type
 
-- **Максимум две гарнитуры** с понятными ролями (заголовки и текст), третья только для одной роли: знак, крупная цифра, код. Для цен, таймеров и счётчиков не нужен моноширинный шрифт: хватит `font-variant-numeric: tabular-nums` у основного.
-- **Три контрастных начертания максимум** (например 400 и 700, или 300 и 800). Промежуточные 500 и 600 рядом с 400 читаются как неуверенность.
-- **Подбор по характеру продукта, а не по первой ассоциации с нишей.** Не каждый «творческий» бриф это антиква с нейтральным гротеском: геометрический, неогротеск или выразительный гротеск часто сильнее.
-- **Крупные заголовки:** трекинг −0,02…−0,04em (узкие и жирные 0…−0,015em), межстрочный 1,0–1,15, у постерного `h1` 0,9–1,0. Ширина в `ch` на самом элементе: `h1` ~20ch, `h2` ~30ch.
-- **Текст:** от 16 px, межстрочный 1,5–1,65, строка 45–75ch (`max-width: 65ch`), `text-wrap: balance` на заголовках, `pretty` на абзацах, `font-synthesis: none`.
-- **Подписи и метки** обычным регистром (sentence case), без разрядки капсом.
-- **Знак в меню и подвале** может быть другим шрифтом: знак основным шрифтом в 600 читается как «без бренда».
+- **At most two families** with clear roles (headings and text); a third only for one role: the mark, a large number, code. Prices, timers and counters don't need a monospace font: `font-variant-numeric: tabular-nums` on the body font is enough.
+- **At most three contrasting weights** (for example 400 and 700, or 300 and 800). In-between 500 and 600 next to 400 read as indecision.
+- **Choose by the product's character, not by the first association with the niche.** Not every "creative" brief is a serif with a neutral sans: a geometric, neo-grotesque or expressive sans is often stronger.
+- **Large headings:** tracking −0.02…−0.04em (narrow and bold 0…−0.015em), line height 1.0–1.15, a poster `h1` 0.9–1.0. Width in `ch` on the element itself: `h1` ~20ch, `h2` ~30ch.
+- **Body:** from 16 px, line height 1.5–1.65, line length 45–75ch (`max-width: 65ch`), `text-wrap: balance` on headings, `pretty` on paragraphs, `font-synthesis: none`.
+- **Captions and labels** in sentence case, no tracked-out caps.
+- **The mark in the nav and footer** may use another font: a mark in the body font at 600 reads as "no brand".
 
-**Запрещены как выбор по умолчанию** (их берут первыми, поэтому они читаются как невыбранные): Inter, Roboto, Open Sans, Lato, Poppins, Source Sans, Nunito, Montserrat, Raleway, Work Sans, DM Sans, Plus Jakarta Sans, системный шрифт, Arial, Helvetica в роли голоса заголовков; Merriweather, Lora, Georgia для текста. Можно, если просит пользователь, они уже в проекте, или для основного текста рабочей поверхности, где нужен нейтральный гротеск.
+**Banned as a default choice** (they are picked first, so they read as unchosen): Inter, Roboto, Open Sans, Lato, Poppins, Source Sans, Nunito, Montserrat, Raleway, Work Sans, DM Sans, Plus Jakarta Sans, the system font, Arial, Helvetica as the voice of headings; Merriweather, Lora, Georgia for body text. Allowed if the user asks, they are already in the project, or for the body text of a working surface that needs a neutral sans.
 
-**Насыщенные** (хорошие, но это первый ответ, нужен довод): Playfair Display, Cormorant Garamond, DM Serif Display, Fraunces, Instrument Serif, Space Grotesk, Bebas Neue, Unbounded для заголовков; Geist, Instrument Sans, Mona Sans для текста.
+**Saturated** (good, but the first answer, needs a reason): Playfair Display, Cormorant Garamond, DM Serif Display, Fraunces, Instrument Serif, Space Grotesk, Bebas Neue, Unbounded for headings; Geist, Instrument Sans, Mona Sans for text.
 
-**Кириллица.** Для русского сайта сначала проверь, что у шрифта есть кириллица во всех нужных начертаниях. У многих модных латинских гарнитур (в том числе большинства шрифтов Fontshare) её нет, и браузер молча подставит запасной шрифт.
+**Cyrillic and other scripts.** For a non-Latin site, first check that the font covers the script in every weight you need. Many fashionable Latin families (including most Fontshare fonts) lack Cyrillic, and the browser silently substitutes a fallback.
 
-## 2. Цвет (OKLCH)
+## 2. Color (OKLCH)
 
-**Сцена решает тему, а не ниша.** «IT значит тёмная», «книги значит кремовая с антиквой», «детское значит пастель» это рефлексы. Напиши, кто смотрит, где и при каком свете, и выбирай из этого.
+**The scene decides the theme, not the niche.** "IT means dark", "books mean cream with a serif", "kids mean pastel" are reflexes. Write who is looking, where and in what light, and choose from that.
 
-**Поза цвета** объявляется до кода:
-- *Сдержанная*: нейтральный фон с лёгким оттенком бренда, акцент меньше 5 % любого экрана (главная кнопка, активный пункт, фокус).
-- *Уверенная*: один насыщенный цвет на 30–60 % площади крупными полями, как фон секций.
-- *Палитра*: 3–4 цвета, у каждого своя роль и площадь.
-- *Заливка*: вся поверхность в фирменном цвете.
+**Color posture** is declared before code:
+- *Restrained*: a neutral background with a slight brand tint, the accent under 5 % of any screen (main button, active item, focus).
+- *Confident*: one saturated color on 30–60 % of the area in large fields, as section backgrounds.
+- *Palette*: 3–4 colors, each with its own role and area.
+- *Flood*: the whole surface in the brand color.
 
-Для продающих страниц смелее бери уверенную позу или заливку, если ТЗ не запрещает. Цвет работает крупными полями, а не россыпью мелких акцентов. Расползание цвета без объявленной позы это ошибка.
+For selling pages, prefer the confident posture or flood unless the brief forbids it. Color works in large fields, not as a scatter of small accents. Color sprawling without a declared posture is a mistake.
 
-**Числа:**
-- Фон: светлый L 92–98 с хромой 0,005–0,015 в сторону основного оттенка; тёмный L 12–18. Текст на светлом L 16–24, на тёмном L 88–96, тоже с лёгким оттенком. 5–9 нейтралей между ними, все тонированы. Никаких чистых `#000` и `#fff`.
-- Один акцент с хромой 0,12–0,22 и парным цветом текста на нём. Фокус на оттенке акцента. Цвета статусов (ошибка, успех) только для настоящих состояний.
-- Вторичный текст берёт оттенок фона, а не серый. Тёмная панель меняет цвет текста в том же правиле; серый текст на цветном фоне запрещён.
-- Палитра фреймворка по умолчанию (indigo-500, slate-900 и т. п.) выдаёт шаблон: цвет смешивается под страницу.
+**Numbers:**
+- Background: light L 92–98 with chroma 0.005–0.015 toward the main hue; dark L 12–18. Text on light L 16–24, on dark L 88–96, also slightly tinted. 5–9 neutrals in between, all tinted. No pure `#000` or `#fff`.
+- One accent with chroma 0.12–0.22 and a paired text color on it. Focus in the accent hue. Status colors (error, success) only for real states.
+- Secondary text takes the background's hue, not gray. A dark panel changes the text color in the same rule; gray text on a colored background is forbidden.
+- A framework's default palette (indigo-500, slate-900 and the like) gives the template away: mix the color for the page.
 
-**Шире бежевого.** Модель сама тянется к кремовому с терракотой (стоит в брифе мелькнуть «ремесло», «еда», «тёплый», «винтаж») или к тёмному графиту с неоновым фиолетовым. Если бриф не просит именно этого, ищи шире: смелые цветовые блоки; глубокие тёмные цвета обжарки, леса, чернил, моря; холодный архитектурный камень и серебро; солнечная пастель; чистый галерейный свет.
+**Wider than beige.** Models reach for cream with terracotta on their own (as soon as "craft", "food", "warm", "vintage" appears in the brief) or for dark graphite with neon purple. Unless the brief asks for exactly that, look wider: bold color blocking; deep roast, forest, ink or marine darks; cool architectural stone and silver; sunlit pastels; crisp gallery light.
 
-## 3. Поверхности и глубина
+## 3. Surfaces and depth
 
-- **Лестница разделения:** воздух → тонкая линия → тонированная подложка без рамки → карточка (рамка или тень, не обе, и только для того, что интерактивно само по себе). На разных стыках разные ступени.
-- **Запрещено:** карточка в карточке; белые карточки на тонированном фоне; цветная полоска по одному краю скруглённой карточки; матовое стекло и размытие фона как украшение; светящиеся цветные ореолы вместо теней; жёсткие тени без размытия (`4px 4px 0`), если стиль не необрутализм.
-- **Тень** одна мягкая на страницу, со смещением вниз и оттенком фона, а не чёрным: `0 1px 2px oklch(20% 0.01 <hue> / 0.05)`; для одного приподнятого элемента (модалка, главная карточка) можно мягкий многослойный подъём с тем же оттенком. На тёмной теме глубину дают ступени светлоты поверхностей, а не тени.
-- **Скругление** одно на всю страницу (плюс максимум одно для кнопок). Вложенные скругления концентричные: внутреннее = внешнее − отступ.
-- Два `position: sticky; top: 0` одновременно запрещены.
+- **The separation ladder:** air → thin line → tinted panel without a border → card (border or shadow, not both, and only for something independently interactive). Different seams use different steps.
+- **Forbidden:** card inside a card; white cards on a tinted background; a colored stripe along one edge of a rounded card; frosted glass and background blur as decoration; glowing colored halos instead of shadows; hard unblurred shadows (`4px 4px 0`) unless the style is neo-brutalist.
+- **Shadow:** one soft shadow per page, offset downward and tinted with the background, not black: `0 1px 2px oklch(20% 0.01 <hue> / 0.05)`; one elevated element (modal, main card) may get a soft multi-layer lift in the same tint. On a dark theme, depth comes from surface lightness steps, not shadows.
+- **Corner radius:** one for the whole page (plus at most one for buttons). Nested radii are concentric: inner = outer − padding.
+- Two `position: sticky; top: 0` at once are forbidden.
 
-## 4. Картинки
+## 4. Imagery
 
-**Порядок источников:** фото и записи пользователя → скриншоты настоящего продукта от пользователя → продукт, собранный в HTML (§ 5), если его ещё нет → сгенерированное изображение, если в среде есть инструмент генерации картинок и пользователь не против, сохранённое в проект → свободная лицензионная фотография, только если проект разрешает внешние картинки, с указанием автора → типографика во весь рост, если страница о словах. Пустой серый прямоугольник «тут будет фото» хуже честной типографской секции. Адреса картинок не угадывай.
+**Source order:** the user's photos and footage → screenshots of the real product from the user → the product built in HTML (§ 5), if there are none yet → a generated image, if the environment has an image-generation tool and the user doesn't mind, saved into the project → a freely licensed photo, only if the project allows external images, with credit → full-height typography, if the page is about words. An empty gray box "photo goes here" is worse than an honest typographic section. Don't guess image URLs.
 
-- **Что ведёт:** место, еда, предмет, ремесло, событие, люди за работой → фотографии ведут, в первом экране фото самое крупное. Софт → ведёт интерфейс продукта, фото максимум одно-два, и каждое проходит тест удаления: убери его, и страница теряет факт. Город ночью, ноутбук на столе и офисное здание тест не проходят. Слова (документация, манифест) → шрифт и код.
-- **Крупно или никак:** фото на 6 из 12 колонок и от 440 px, или на всю ширину. Один сюжет в кадре, плотная обрезка. Разные пропорции (4:5 рядом с текстом, 16:9 или 21:9 поперёк, 1:1 в паре). У сгенерированных картинок пропорция совпадает с контейнером, свет и палитра одни на весь набор, одна картинка на один пункт.
-- **Баланс:** ниже первого экрана фото не больше трети страницы. Две фото-секции подряд запрещены.
-- **Текст поверх фото** на спокойном месте кадра; если нужно, градиент 35–65 % со стороны текста, но лучше кадр с чистым пустым местом, чем мутная тёмная вуаль на весь экран. Контраст 4,5:1.
-- **Никогда:** нарисованная SVG или CSS-иллюстрация предмета, растения, человека, пейзажа крупнее иконки; градиентный блок на месте картинки; ряд из одинаковых значков, изображающий количество (просто напиши число); наборы иллюстраций и маскоты, 3D-блобы, изометрия; стоковые лица как доказательство; текст, запечённый в картинку; нарисованное окно браузера или ОС со «светофором» и адресной строкой.
-- **Иконки** из одной библиотеки одной толщины, одного размера, `currentColor`, не в цветном кружке. Никаких эмодзи вместо иконок. **Логотипы** только свои у пользователя или клиентов, которых разрешено показывать.
-- **Видео** `autoplay muted loop playsinline` с `poster`.
+- **What leads:** a place, food, an object, a craft, an event, people at work → photos lead, the photo is the largest thing in the first screen. Software → the product's interface leads, at most one or two photos, and each passes the deletion test: remove it and the page loses a fact. A city at night, a laptop on a desk and an office building fail the test. Words (docs, manifesto) → type and code.
+- **Big or not at all:** a photo on 6 of 12 columns and from 440 px, or full width. One subject per frame, tight crop. Varied proportions (4:5 next to text, 16:9 or 21:9 across, 1:1 in pairs). Generated images match the container's ratio, share light and palette across the set, one image per item.
+- **Balance:** below the first screen, photos take no more than a third of the page. Two photo sections in a row are forbidden.
+- **Text over a photo** sits in a calm spot of the frame; if needed, a 35–65 % gradient on the text side, but a frame with clean empty space beats a muddy dark full-screen veil. Contrast 4.5:1.
+- **Never:** a drawn SVG or CSS illustration of an object, plant, person or landscape bigger than an icon; a gradient block in place of an image; a row of identical icons depicting a quantity (just write the number); illustration packs and mascots, 3D blobs, isometric scenes; stock faces as proof; text baked into an image; a drawn browser or OS window with "traffic lights" and an address bar.
+- **Icons** from one library, one stroke weight, one size, `currentColor`, not in a colored circle. No emoji instead of icons. **Logos** only the user's own or those of clients who may be shown.
+- **Video** `autoplay muted loop playsinline` with a `poster`.
 
-## 5. Продукт, собранный в HTML
+## 5. Product built in HTML
 
-Если у софта ещё нет скриншотов, первый экран и секции возможностей показывают продукт, собранный разметкой. Он должен читаться как настоящий продукт, упрощённый до того, что нужно зрителю.
+If software has no screenshots yet, the first screen and feature sections show the product built in markup. It must read as a real product, simplified to what the viewer needs.
 
-- **Пять провалов:** *слишком много* (настоящий текст в каждой строке, цифры везде: чем больше деталей, тем «сгенерированнее»); *вайрфрейм* (две серые полоски и кнопка); *коробка* (всё окно уменьшено в карточку с ровными полями, как вставленный скриншот); *плоско* (все объекты одного веса в одинаковых рамках, взгляду некуда сесть); *пресно* (серое окно без характера бренда).
-- **Как надо:** полный, структурный экран в тихих серых тонах; настоящие слова только там, о чём история (обычно 3–7 строк), остальное заглушки-полоски по краям; обрезка, которая ставит взгляд туда, где история; окно занимает не меньше двух третей сцены и уходит за край. Пустой угол или окно, парящее с воздухом со всех сторон, выглядят недоделанными.
-- **Только выдуманные данные («рыба»):** `example.com`, вымышленные имена и суммы, тестовые номера карт. Никаких реальных данных пользователя, клиентов, внутренних цифр, ключей. Формы работают только локально, ничего не отправляют. Никаких копий чужих страниц входа или оплаты.
-- **Без штампов:** никаких искорок, фиолетового и «буквы в цветном квадрате» вместо логотипа.
-- Если у пользователя установлен скил `stageshow-lite`, для сложных иллюстраций и анимированных демо продукта (окна, телефоны, бенто, курсор) следуй ему.
+- **Five failures:** *too much* (real text in every row, numbers everywhere: the more detail, the more "generated"); *wireframe* (two gray bars and a button); *boxed* (the whole window shrunk into a card with even margins, like a pasted screenshot); *flat* (every object the same weight in the same frames, nowhere for the eye to land); *bland* (a gray window with no brand character).
+- **The fix:** a full, structured screen in quiet grays; real words only where the story is (usually 3–7 strings), placeholder bars for the rest, at the edges; a crop that puts the eye where the story is; the window takes at least two thirds of the stage and runs off an edge. An empty corner or a window floating with air on all sides looks unfinished.
+- **Invented data only:** `example.com`, made-up names and amounts, test card numbers. No real data from the user, clients, internal figures or keys. Forms work locally only and send nothing. No copies of someone else's sign-in or payment pages.
+- **No clichés:** no sparkles, no purple, no "letter in a colored square" as a logo.
+- If the user has the `stageshow-lite` skill installed, follow it for complex product illustrations and animated demos (windows, phones, bento, cursor).
 
-## 6. Своё направление
+## 6. Your own direction
 
-Когда пользователь просит «уникально», «без шаблона», «что-то своё», или бриф оставляет свободу:
+When the user asks for "unique", "not a template", "something of our own", or the brief leaves room:
 
-1. **Изучи предмет.** Что есть только у этого клиента: название и что оно значит, место и как оно выглядит, что он делает одним глаголом, его настоящие числа, часы и ритуалы, что его мир делает, печатает или носит, слова его клиентов.
-2. **Отложи страницу, которую сделал бы и так**, и её очевидный «твист». Обычно это: сплит с текстом слева и картинкой справа, три пронумерованных шага, строки «подпись / значение» между линиями, финальная полоса с формой, тёмный подвал под огромным знаком, мелкие серые подписи, светлый фон с одним аккуратным акцентом. Два пункта из этого в одном плане значат, что план и есть шаблон.
-3. **Шире, потом выбирай.** Три максимально разных направления по две строки: идея, как устроена страница, как выглядит. Строй то, за которое дизайн-директор стал бы спорить, а не самое безопасное.
-4. **Идея ведёт всю страницу.** Одна мысль, верная только для этого клиента, живёт в шрифте, цвете, структуре, движении или в том, что посетитель делает. Идея, которая кончается на первом экране, это шаблон с хорошим первым экраном. Смелость первого экрана держится до подвала.
-5. **Тест конкурента:** поставь на страницу имя ближайшего конкурента. Если всё ещё работает, решение слишком общее.
+1. **Study the subject.** What only this client has: the name and what it means, the place and what it looks like, what they do in one verb, their real numbers, hours and rituals, what their world makes, prints or wears, their customers' words.
+2. **Set aside the page you would have made anyway**, and its obvious "twist". Usually: a split with text on the left and image on the right, three numbered steps, "label / value" rows between lines, a final strip with a form, a dark footer under a huge mark, small gray captions, a light background with one neat accent. Two of these in one plan mean the plan is the template.
+3. **Go wide, then choose.** Three maximally different directions of two lines each: the idea, how the page is structured, how it looks. Build the one a design director would fight for, not the safest one.
+4. **The idea runs the whole page.** One thought true only for this client lives in the type, color, structure, motion or in what the visitor does. An idea that ends at the first screen is a template with a good first screen. The first screen's boldness holds down to the footer.
+5. **Competitor test:** put the nearest competitor's name on the page. If it still works, the decision is too generic.
 
-**Направление как материал.** Тема описывается одной строкой материала (фон, чернила, шрифты, контролы, одна фактура) и задаёт палитру и поверхности, но никогда не порядок секций.
+**Direction as material.** The theme is described in one line of material (background, ink, fonts, controls, one texture) and sets the palette and surfaces, but never the order of sections.
 
-**Исчерпано, отказ с порога** (если бренд прямо не просит):
-- кремовый фон + контрастная антиква + терракотовый акцент;
-- почти чёрный фон + один неоновый акцент + свечение; фиолетово-синие и фиолетово-розовые градиенты; бирюза на тёмном; «космос» без связи с продуктом;
-- «газетный» стиль с тонкими линейками, курсивной антиквой и мелкими моноподписями;
-- плоские яркие цвета с толстыми чёрными рамками и смещёнными тенями;
-- градиентный текст; моноширинный шрифт «для техничности» без кода и данных на странице;
-- цвет по нише (синий для софта, зелёный для здоровья); бумага, зерно, штамп или шкала как украшение; нарисованная вещь вместо настоящей.
+**Exhausted, refused on sight** (unless the brand explicitly asks):
+- cream background + high-contrast serif + terracotta accent;
+- near-black background + one neon accent + glow; purple-blue and purple-pink gradients; teal on dark; "space" with no link to the product;
+- the "newspaper" style with hairline rules, italic serif and small mono captions;
+- flat bright colors with thick black borders and offset shadows;
+- gradient text; a monospace font "for a technical feel" with no code or data on the page;
+- color by niche (blue for software, green for health); paper, grain, stamps or rulers as decoration; a drawn thing instead of a real one.
 
-Проверка: если стиль можно угадать по одной нише продукта, решение слишком предсказуемое.
+Check: if the style can be guessed from the product's niche alone, the decision is too predictable.

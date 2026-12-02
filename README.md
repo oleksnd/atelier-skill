@@ -1,34 +1,34 @@
 # atelier-skill
 
-Скил **Atelier** для Claude (и других ИИ): по ТЗ и примеру собирает сайт или лендинг, который с первого раза выглядит как работа дизайнера и аккуратного фронтендера. Без Figma: роль макета играет дизайн-спека, код сразу чистовой.
+**Atelier** is a skill for Claude (and other AI assistants) that turns a brief and a few references into a website or landing page that looks designer-made on the first try. No Figma needed: a written design spec takes the place of the mockup, and the code is production-ready from the start.
 
-## Состав
+## Contents
 
 ```
 atelier/
-  SKILL.md                 процесс: правила, шаги, режимы правок, отчёт
+  SKILL.md                 the process: rules, steps, edit modes, report
   references/
-    layout.md              анатомия страницы, сетка и размеры, первый экран, композиции секций
-    visual.md              шрифты, цвет, поверхности, картинки, продукт в HTML, своё направление
-    copy.md                тексты без «нейросетевого» звучания, русская специфика
-    motion.md              анимация: когда, кривые и длительности, хореография, рецепты
-    build.md               токены, честные заглушки и форма, страница без прыжков, состояния
-    checklist.md           пол (что нельзя никогда) и проверка перед сдачей
+    layout.md              page anatomy, grid and sizes, hero layouts, section compositions
+    visual.md              type, color, surfaces, imagery, product UI in HTML, art direction
+    copy.md                copy that doesn't read as AI-written, notes for Russian-language pages
+    motion.md              animation: when to move, curves and durations, choreography, recipes
+    build.md               tokens, honest placeholders and forms, no layout shift, states
+    checklist.md           the hard floor and the pre-ship check
 ```
 
-`SKILL.md` короткий и ведёт процесс, справочники Claude читает по мере надобности, поэтому скил не забивает контекст.
+`SKILL.md` stays short and drives the process; Claude reads the references only when a step needs them, so the skill stays light on context.
 
-## Установка
+## Installation
 
-- **Claude Code:** скопировать папку `atelier` в `~/.claude/skills/` (для всех проектов) или в `.claude/skills/` проекта.
-- **claude.ai / приложение Claude:** заархивировать папку `atelier` в zip и загрузить в настройках, раздел скилов.
-- **Другие ИИ:** вставить `SKILL.md` в системные инструкции и приложить нужные файлы из `references/`.
+- **Claude Code:** copy the `atelier` folder into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project).
+- **claude.ai / Claude app:** zip the `atelier` folder and upload it in Settings, under Skills.
+- **Other AI assistants:** paste `SKILL.md` into the system instructions and attach the files you need from `references/`.
 
-## Принципы
+## Principles
 
-- Скил состоит только из Markdown-инструкций.
-- Каждое правило живёт в одном файле, остальные на него ссылаются.
+- The skill is plain Markdown instructions only.
+- Each rule lives in one file; the others link to it.
 
-## Благодарности
+## Acknowledgements
 
-При создании Atelier мы вдохновлялись работами других авторов. Список и лицензии в [CREDITS.md](CREDITS.md).
+Atelier was inspired by the work of other authors. See [CREDITS.md](CREDITS.md) for the list and licenses.

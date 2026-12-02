@@ -1,32 +1,32 @@
-# Сборка: токены, честное содержание, страница без прыжков
+# Build: tokens, honest content, no layout shift
 
-Справочник к шагу 4. Читай перед вёрсткой. В существующем проекте всё ниже переводи на его язык (Tailwind `@theme`, theme-файл, CSS-модули), не заводи вторую систему рядом.
+Reference for step 4. Read it before writing markup. In an existing project, translate everything below into its language (Tailwind `@theme`, a theme file, CSS modules); don't start a second system next to it.
 
-## 1. Токены
+## 1. Tokens
 
-Каждый цвет и каждый шрифт идут через токен. После блока токенов нет литералов цвета и `font-family`.
+Every color and every font goes through a token. After the token block there are no color literals and no `font-family`.
 
 ```css
 :root {
-  /* цвет: роли, а не названия цветов (OKLCH) */
-  --bg: ;            /* фон страницы, тонированный */
-  --surface: ;       /* подложки и приподнятые блоки */
-  --text: ;          /* основной текст */
-  --text-muted: ;    /* вторичный, оттенок фона, контраст ≥ 4.5:1 */
-  --accent: ;        /* главные действия и фокус */
-  --accent-text: ;   /* текст на акценте */
+  /* color: roles, not color names (OKLCH) */
+  --bg: ;            /* page background, tinted */
+  --surface: ;       /* panels and raised blocks */
+  --text: ;          /* main text */
+  --text-muted: ;    /* secondary, background hue, contrast ≥ 4.5:1 */
+  --accent: ;        /* main actions and focus */
+  --accent-text: ;   /* text on the accent */
   --border: ;
-  /* шрифты */
+  /* fonts */
   --font-display: ;
   --font-body: ;
-  /* размеры */
+  /* sizes */
   --fs-small: 0.875rem; --fs-body: 1rem; --fs-h3: 1.5625rem;
   --fs-h2: clamp(2.25rem, 1.2rem + 2.6vw, 3.25rem);
   --fs-h1: clamp(2.75rem, 1rem + 5.2vw, 5.25rem);
-  /* отступы */
+  /* spacing */
   --s-1: 2px; --s-2: 4px; --s-3: 8px; --s-4: 12px; --s-5: 16px;
   --s-6: 24px; --s-7: 40px; --s-8: 64px; --s-9: 96px; --s-10: 144px;
-  /* формы и движение */
+  /* shape and motion */
   --radius: ;
   --shadow: 0 1px 2px oklch(20% 0.01 <hue> / 0.05);
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -35,7 +35,7 @@
 }
 ```
 
-## 2. Каркас
+## 2. Frame
 
 ```css
 html { scrollbar-gutter: stable; overflow-x: clip; }
@@ -43,57 +43,59 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 .container { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
 ```
 
-- Ширины `100%`, никогда `100vw`. Для обрезки по горизонтали `overflow-x: clip`, не `hidden` (он ломает `sticky`).
-- Треки сетки с картинками `minmax(0, 1fr)`. Крупные заголовки с `overflow-wrap: break-word; min-width: 0`.
-- Высота секций в `svh` (почему, в `layout.md`, § 3).
-- Цвета страницы проникают в мелочи: `::selection`, `caret-color`, `accent-color` у чекбоксов, кольцо фокуса, `text-underline-offset` у ссылок.
-- Заданы `<title>`, описание, фавикон, `lang` у `<html>`.
+- Widths `100%`, never `100vw`. For horizontal clipping use `overflow-x: clip`, not `hidden` (it breaks `sticky`).
+- Grid tracks with images `minmax(0, 1fr)`. Large headings with `overflow-wrap: break-word; min-width: 0`.
+- Section heights in `svh` (why: `layout.md`, § 3).
+- The page's colors reach the details: `::selection`, `caret-color`, `accent-color` on checkboxes, the focus ring, `text-underline-offset` on links.
+- Set `<title>`, description, favicon (and `apple-touch-icon`), `lang` on `<html>`, `theme-color` matching the header.
+- **Social card:** `og:title`, `og:description`, `og:image` (absolute URL, 1200 × 630), `og:url` equal to `canonical`, `twitter:card` = `summary_large_image`. Title, description, `canonical` and `og:url` say the same thing. Structured data (JSON-LD) only about what is really on the page: don't invent ratings, reviews, prices or company details.
+- **Fixed elements** (sticky header, bottom button bar) respect `env(safe-area-inset-*)`. `z-index` only from a short scale in the tokens (for example header 10, overlay 50, modal 100), no random numbers.
 
-## 3. Честное содержание
+## 3. Honest content
 
-- **Нет факта** (цены, даты, места): текстовый слот, а не выдумка. Максимум два-три на странице, каждый в отчёте. Строку, где был бы только недостающий факт, убираем.
+- **Missing fact** (price, date, place): a text slot, not an invention. Two or three per page at most, each listed in the report. A line that would hold only the missing fact is removed.
 
 ```html
-<p>Начало в <span class="fill" data-fill="time">время уточняется</span>.</p>
+<p>Starts at <span class="fill" data-fill="time">time to be confirmed</span>.</p>
 ```
 ```css
 .fill { padding: 0 .25em; border: 1px dashed color-mix(in oklch, var(--text-muted) 70%, transparent);
   border-radius: 3px; color: var(--text-muted); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 ```
 
-- **Ссылка без адреса** ведёт на ближайшую по смыслу секцию этой страницы (`#menu`), нужный адрес называется в отчёте. Никаких `href="#"`.
-- **Раздел без содержания:** заголовок, одна строка о том, что тут будет, и один слот. Либо слить с соседом.
-- **Форма без адреса отправки** не изображает успех:
-  - `<form data-endpoint="" novalidate>`, у каждого поля `<label>`, правильные `type` и `autocomplete`, под полем заранее есть строка для ошибки с `aria-live="polite"`.
-  - На отправке: `preventDefault`, `checkValidity()`; при ошибке `aria-invalid`, понятный текст («Адрес неполный. Пример: name@example.com») и фокус в поле.
-  - Пустой `data-endpoint`: «Ничего не отправлено: форма пока не подключена». Иначе `fetch` POST и честный текст успеха или ошибки («Не получилось отправить. Попробуйте через минуту»). Никакого «Спасибо!» без запроса.
-- **Появление при скролле** прячет элементы только под классом `.js`, который ставит скрипт в `<head>` (`document.documentElement.classList.add('js')`), показывает их один раз через `IntersectionObserver`, а при `prefers-reduced-motion` сразу в конечном состоянии. Без JS всё видно.
-- **Демо-данные в макетах продукта** только выдуманные (`visual.md`, § 5).
+- **A link without an address** points to the closest section on this page (`#menu`), and the report names the address needed. No `href="#"`.
+- **A section without content:** a heading, one line about what will be there, and one slot. Or merge it with a neighbor.
+- **A form without an endpoint** never fakes success:
+  - `<form data-endpoint="" novalidate>`, every field with a `<label>`, the right `type` and `autocomplete`, and a line reserved under the field for an error with `aria-live="polite"`.
+  - On submit: `preventDefault`, `checkValidity()`; on error, `aria-invalid`, a clear message ("The address is incomplete. Example: name@example.com") and focus on the field.
+  - Empty `data-endpoint`: "Nothing was sent: the form isn't connected yet". Otherwise a `fetch` POST and an honest success or error message ("Couldn't send. Please try again in a minute"). No "Thank you!" without a request.
+- **Reveal on scroll** hides elements only under a `.js` class set by a script in `<head>` (`document.documentElement.classList.add('js')`), shows them once via `IntersectionObserver`, and under `prefers-reduced-motion` puts them straight into the final state. Without JS everything is visible.
+- **Demo data in product mockups** is invented only (`visual.md`, § 5).
 
-## 4. Страница без прыжков
+## 4. No layout shift
 
-Всё, что приходит позже, получает место заранее. Прыжок не маскируется: страница не прячется до загрузки, прыгающий блок не проявляется через fade.
+Everything that arrives later gets its space in advance. A shift is never masked: the page isn't hidden until load, and a jumping block doesn't fade in.
 
-- **Шрифты:** `font-display: swap` плюс запасной `@font-face` от системного шрифта с `size-adjust` и `ascent-override` / `descent-override` / `line-gap-override`. Значения берутся из метрик файла шрифта (их считает `next/font`, или пиши их, если знаешь точно), не на глаз. Preload одного-двух шрифтов первого экрана.
-- **Картинки и SVG:** у каждой `<img>` и inline SVG есть `width` и `height`; видео, iframe, карта и встраивания в обёртке с `aspect-ratio` или `min-height`. Главная картинка первого экрана без `loading="lazy"`, с `fetchpriority="high"`; остальные с `loading="lazy"` и `decoding="async"`.
-- **Кнопка со сменой надписи** («Отправить» → «Отправляем…») шириной с самую длинную: все надписи в одной ячейке `inline-grid` (`grid-area: 1 / 1`), неактивные `visibility: hidden`.
-- **Ховер, фокус, активная вкладка не меняют размер:** прозрачная рамка во всех состояниях или `box-shadow` / `outline`. Жирный текст при ховере только с заранее зарезервированной шириной.
-- **Скелетоны** по реальной геометрии контента (высота строки = `line-height`).
-- **Цифры, которые меняются** (таймер, счётчик, цена при переключении) с `tabular-nums`.
-- **Cookie-плашка, тост, баннер** только `position: fixed`, не в потоке.
-- Проверка, если есть браузер: DevTools, Slow 4G, кэш выключен, 390 и 1440 px, Performance → Layout Shifts.
+- **Fonts:** `font-display: swap` plus a fallback `@font-face` from a system font with `size-adjust` and `ascent-override` / `descent-override` / `line-gap-override`. The values come from the font file's metrics (`next/font` computes them, or write them if you know them exactly), not by eye. Preload one or two first-screen fonts.
+- **Images and SVG:** every `<img>` and inline SVG has `width` and `height`; video, iframe, map and embeds sit in a wrapper with `aspect-ratio` or `min-height`. The first-screen image has no `loading="lazy"` and gets `fetchpriority="high"`; the rest get `loading="lazy"` and `decoding="async"`.
+- **A button whose label changes** ("Send" → "Sending…") is as wide as the longest label: all labels in one `inline-grid` cell (`grid-area: 1 / 1`), the inactive ones `visibility: hidden`.
+- **Hover, focus and the active tab don't change size:** a transparent border in every state, or `box-shadow` / `outline`. Bold text on hover only with the width reserved in advance.
+- **Skeletons** follow the content's real geometry (line height = `line-height`).
+- **Changing numbers** (timer, counter, price on toggle) use `tabular-nums`.
+- **Cookie bar, toast, banner** only `position: fixed`, never in the flow.
+- Check, if a browser is available: DevTools, Slow 4G, cache disabled, 390 and 1440 px, Performance → Layout Shifts.
 
-## 5. Состояния и контролы
+## 5. States and controls
 
-- **Одна заливная главная кнопка** на секцию; вторая контурная или текстовая и ведёт в другое место. Высота 44–52 px, поле равно соседней кнопке по высоте. Текст кнопок и главных ссылок не переносится на ширинах 320–1920.
-- **Восемь состояний:** обычное, hover, `:focus-visible`, `:active`, disabled, загрузка, ошибка, успех. Disabled тремя каналами: `opacity: 0.55`, `cursor: not-allowed`, атрибут.
-- **Фокус** через `outline` на `:focus-visible`, контраст кольца 3:1, появляется мгновенно.
-- **Поля** не мельче 16 px шрифта (иначе iOS зумит), высота 48–56 px.
+- **One filled primary button** per section; the second is outlined or text and leads somewhere else. Height 44–52 px, a field matches the neighboring button's height. Button and main link labels don't wrap at widths 320–1920.
+- **Eight states:** default, hover, `:focus-visible`, `:active`, disabled, loading, error, success. Disabled through three channels: `opacity: 0.55`, `cursor: not-allowed`, the attribute.
+- **Focus** via `outline` on `:focus-visible`, ring contrast 3:1, appears instantly.
+- **Inputs** use a font of at least 16 px (otherwise iOS zooms), height 48–56 px.
 
-## 6. Доступность и читаемость
+## 6. Accessibility and readability
 
-- Контраст обычного текста ≥ 4.5:1, крупного (от 24 px или 19 px жирным) ≥ 3:1, у кнопок, иконок и рамок полей ≥ 3:1.
-- Семантика: один `h1`, заголовки по порядку, `<nav>`, `<main>`, `<footer>`, списки списками, таблицы таблицами, кнопки `<button>`, ссылки `<a>`.
-- У картинок осмысленный `alt` (декоративные `alt=""`), у иконок-кнопок `aria-label`.
-- Цели касания от 44 × 44 px. Всё работает с клавиатуры, порядок фокуса совпадает с визуальным.
-- Каждая анимация с вариантом для `prefers-reduced-motion: reduce`.
+- Contrast: normal text ≥ 4.5:1, large (24 px or 19 px bold and up) ≥ 3:1, buttons, icons and field borders ≥ 3:1.
+- Semantics: one `h1`, headings in order, `<nav>`, `<main>`, `<footer>`, lists as lists, tables as tables, buttons as `<button>`, links as `<a>`.
+- Meaningful `alt` on images (decorative ones `alt=""`), `aria-label` on icon buttons.
+- Touch targets from 44 × 44 px. Everything works from the keyboard, focus order matches the visual order.
+- Every animation has a `prefers-reduced-motion: reduce` variant.
