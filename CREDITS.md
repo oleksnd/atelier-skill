@@ -8,6 +8,7 @@
 - **Gemini Frontend Design**: [google-gemini/demolab](https://github.com/google-gemini/demolab), Google, лицензия Apache-2.0.
 - **Skills by Emil Kowalski**: [emilkowalski/skills](https://github.com/emilkowalski/skills), Emil Kowalski.
 - **Impeccable**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Paul Bakaus.
+- **Skills by Ibelick**: [ibelick/skills](https://github.com/ibelick/skills), Julien Thibeaut, лицензия MIT.
 
 Спасибо им за открытую работу.
 
@@ -15,7 +16,7 @@
 
 ## MIT License
 
-Применяется к материалам Hallmark (Copyright (c) the Hallmark authors), Taste Skill (Copyright (c) 2026 Leonxlnx) и Stageshow (Copyright (c) 2026 Benji Taylor).
+Применяется к материалам Hallmark (Copyright (c) the Hallmark authors), Taste Skill (Copyright (c) 2026 Leonxlnx), Stageshow (Copyright (c) 2026 Benji Taylor) и Skills by Ibelick (Copyright (c) 2026 Julien Thibeaut).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
