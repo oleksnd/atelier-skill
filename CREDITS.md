@@ -8,6 +8,7 @@ Atelier was inspired by the work of these authors, credited here in accordance w
 - **Gemini Frontend Design**: [google-gemini/demolab](https://github.com/google-gemini/demolab), Google, Apache License 2.0.
 - **Skills by Emil Kowalski**: [emilkowalski/skills](https://github.com/emilkowalski/skills), Emil Kowalski.
 - **Impeccable**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Paul Bakaus.
+- **Skills by Ibelick**: [ibelick/skills](https://github.com/ibelick/skills), Julien Thibeaut, MIT License.
 
 Thank you for sharing your work openly.
 
@@ -15,7 +16,7 @@ Thank you for sharing your work openly.
 
 ## MIT License
 
-Applies to material from Hallmark (Copyright (c) the Hallmark authors), Taste Skill (Copyright (c) 2026 Leonxlnx) and Stageshow (Copyright (c) 2026 Benji Taylor).
+Applies to material from Hallmark (Copyright (c) the Hallmark authors), Taste Skill (Copyright (c) 2026 Leonxlnx), Stageshow (Copyright (c) 2026 Benji Taylor) and Skills by Ibelick (Copyright (c) 2026 Julien Thibeaut).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

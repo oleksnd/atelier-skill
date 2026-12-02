@@ -24,8 +24,6 @@ atelier/
 - **claude.ai / Claude app:** zip the `atelier` folder and upload it in Settings, under Skills.
 - **Other AI assistants:** paste `SKILL.md` into the system instructions and attach the files you need from `references/`.
 
-The skill's instructions are written in Russian; Claude follows them in any language.
-
 ## Principles
 
 - The skill is plain Markdown instructions only.
