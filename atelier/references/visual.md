@@ -20,27 +20,31 @@ Reference for step 3. Everything chosen here becomes tokens right away (template
 
 ## 2. Color (OKLCH)
 
-**The scene decides the theme, not the niche.** "IT means dark", "books mean cream with a serif", "kids mean pastel" are reflexes. Write who is looking, where and in what light, and choose from that.
+**The background is pure white by default.** The page and every section sit on clean `#ffffff`. No cream, beige, tinted off-white, gradients, dark themes or colored section fills unless the user or the brief asks for a different background or style; then follow that request exactly where it applies. Inventing a background is the most common way a generated page goes wrong, so don't.
 
-**Color posture** is declared before code:
-- *Restrained*: a neutral background with a slight brand tint, the accent under 5 % of any screen (main button, active item, focus).
+When the user does ask for a non-white or dark theme, choose it from the scene, not the niche: "IT means dark", "books mean cream with a serif", "kids mean pastel" are reflexes.
+
+**Color posture** is declared before code. On the default white page:
+- *Restrained*: the accent under 5 % of any screen (main button, active item, focus).
+- *Palette*: 3–4 colors, each with its own role, living in buttons, imagery, illustrations of the product, type and small fills inside components, never in the page or section backgrounds.
+
+Only when the user asks for colored backgrounds or a bold style:
 - *Confident*: one saturated color on 30–60 % of the area in large fields, as section backgrounds.
-- *Palette*: 3–4 colors, each with its own role and area.
 - *Flood*: the whole surface in the brand color.
 
-For selling pages, prefer the confident posture or flood unless the brief forbids it. Color works in large fields, not as a scatter of small accents. Color sprawling without a declared posture is a mistake.
+On white, strength comes from scale, type contrast, a confident accent and real imagery, not from background color. Color sprawling without a declared posture is a mistake.
 
 **Numbers:**
-- Background: light L 92–98 with chroma 0.005–0.015 toward the main hue; dark L 12–18. Text on light L 16–24, on dark L 88–96, also slightly tinted. 5–9 neutrals in between, all tinted. No pure `#000` or `#fff`.
+- Background: pure white `#ffffff` by default. Text L 16–24 (near-black, may carry a slight tint of the accent hue), never pure `#000`. Neutrals for lines, muted text and inner panels are neutral or very lightly tinted. Only on request: a non-white light background L 92–98, or a dark one L 12–18 with text L 88–96.
 - One accent with chroma 0.12–0.22 and a paired text color on it. Focus in the accent hue. Status colors (error, success) only for real states.
-- Secondary text takes the background's hue, not gray. A dark panel changes the text color in the same rule; gray text on a colored background is forbidden.
+- Secondary text is a darker neutral that keeps 4.5:1 on white; on a colored background (only on request) it takes that background's hue, not gray. A dark panel changes the text color in the same rule; gray text on a colored background is forbidden.
 - A framework's default palette (indigo-500, slate-900 and the like) gives the template away: mix the color for the page.
 
-**Wider than beige.** Models reach for cream with terracotta on their own (as soon as "craft", "food", "warm", "vintage" appears in the brief) or for dark graphite with neon purple. Unless the brief asks for exactly that, look wider: bold color blocking; deep roast, forest, ink or marine darks; cool architectural stone and silver; sunlit pastels; crisp gallery light.
+**Wider than beige.** Models reach for cream with terracotta on their own (as soon as "craft", "food", "warm", "vintage" appears in the brief) or for dark graphite with neon purple. The default answer is a white page; for the accent and imagery, and for a background only when the user asks for one, look wider: bold color blocking; deep roast, forest, ink or marine darks; cool architectural stone and silver; sunlit pastels; crisp gallery light.
 
 ## 3. Surfaces and depth
 
-- **The separation ladder:** air → thin line → tinted panel without a border → card (border or shadow, not both, and only for something independently interactive). Different seams use different steps.
+- **The separation ladder:** air → thin line → light neutral panel without a border (inside a section, not as a section background) → card (border or shadow, not both, and only for something independently interactive). Different seams use different steps.
 - **Forbidden:** card inside a card; white cards on a tinted background; a colored stripe along one edge of a rounded card; frosted glass and background blur as decoration; glowing colored halos instead of shadows; hard unblurred shadows (`4px 4px 0`) unless the style is neo-brutalist.
 - **Shadow:** one soft shadow per page, offset downward and tinted with the background, not black: `0 1px 2px oklch(20% 0.01 <hue> / 0.05)`; one elevated element (modal, main card) may get a soft multi-layer lift in the same tint. On a dark theme, depth comes from surface lightness steps, not shadows.
 - **Corner radius:** one for the whole page (plus at most one for buttons). Nested radii are concentric: inner = outer − padding.
@@ -78,7 +82,7 @@ When the user asks for "unique", "not a template", "something of our own", or th
 4. **The idea runs the whole page.** One thought true only for this client lives in the type, color, structure, motion or in what the visitor does. An idea that ends at the first screen is a template with a good first screen. The first screen's boldness holds down to the footer.
 5. **Competitor test:** put the nearest competitor's name on the page. If it still works, the decision is too generic.
 
-**Direction as material.** The theme is described in one line of material (background, ink, fonts, controls, one texture) and sets the palette and surfaces, but never the order of sections.
+**Direction as material.** The theme is described in one line of material (ink, fonts, controls, accent, one texture; the background stays white unless asked) and sets the palette and surfaces, but never the order of sections.
 
 **Exhausted, refused on sight** (unless the brand explicitly asks):
 - cream background + high-contrast serif + terracotta accent;

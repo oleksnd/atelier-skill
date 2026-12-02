@@ -27,7 +27,8 @@ This file drives the process; the specifics live in `references/`. Read a refere
 5. **Spec first, then code.** Don't wait for the user unless they asked to approve: show the spec in your reply and start building.
 6. **Done means checked.** A page is done only after a pass through `checklist.md`. Never write "all checked" if no check happened: a made-up green status is a defect in itself.
 7. **No tool? Say so once and continue.** If you can't view the page in a browser or take a screenshot, say so in one line and check from the code. Don't retry in circles.
-8. **Order of precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
+8. **White background by default.** The page background is pure, clean white (`#ffffff`), every section included. Change it only when the user or the brief asks for another background, a dark theme or a specific style. Without such an instruction, never invent a background: no cream, beige, tinted off-white, gradients, dark themes or colored section fills. Color lives in the accent, the imagery and the type (`visual.md`, § 2).
+9. **Order of precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
 
 ## The most common case: a couple of references and "I want it like this, but about that"
 
@@ -84,16 +85,16 @@ The step is done when it's clear which system you are transferring and how the r
 
 Read `layout.md` and `visual.md`. Make the decisions and write them down briefly:
 
-1. **Scene → theme.** One sentence: who is looking, where, in what light. Choose the theme from the scene, not the niche.
-2. **Direction.** One line of material: background, ink, fonts, controls, one texture. If the user asks for "unique" or "not a template", first three different directions of two lines each, then a choice (`visual.md`, "Your own direction").
-3. **Color posture**: restrained, confident, palette or flood, and on what area the accent lives.
+1. **Background.** Pure white (`#ffffff`) unless the user or the brief asked for something else; if they did, write which background and why in one line.
+2. **Direction.** One line of material: ink, fonts, controls, accent, one texture, on the white page. If the user asks for "unique" or "not a template", first three different directions of two lines each, then a choice (`visual.md`, "Your own direction").
+3. **Color posture**: on the white page, restrained or palette (`visual.md`, § 2), and where the accent lives.
 4. **Fonts**: one or two families with roles and a reason why these and not the first that came up. For Cyrillic, support is checked.
 5. **Hero layout** and **the page's signature**: one thing people will remember.
 6. **Section plan**: a table that is the mockup.
 
 | # | Section | Why the visitor needs it | Composition | What's inside (from the brief) | Background |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Hero | understand what this is and what to do | Stage | h1, line, button, photo of the room | light |
+| 1 | Hero | understand what this is and what to do | Stage | h1, line, button, photo of the room | white |
 | 2 | … | … | … | … | … |
 
 7. **Tokens**: every value of the template in `build.md` is filled in.
@@ -123,7 +124,7 @@ Go through `checklist.md` in full. If there's a way to see the result (browser, 
 
 Short, 4–8 lines:
 1. What was done, in one sentence.
-2. Key decisions: theme, color posture, fonts, hero layout, signature.
+2. Key decisions: background (white, or what the user asked for), color posture, fonts, hero layout, signature.
 3. What was taken from the reference and what was done differently.
 4. Assumptions and slots the client needs to fill.
 5. What to check by eye first (what can't be judged from code: how the animation feels, photos on real content).

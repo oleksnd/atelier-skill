@@ -9,10 +9,10 @@ Every color and every font goes through a token. After the token block there are
 ```css
 :root {
   /* color: roles, not color names (OKLCH) */
-  --bg: ;            /* page background, tinted */
-  --surface: ;       /* panels and raised blocks */
+  --bg: #ffffff;     /* page background: pure white unless the user asked otherwise */
+  --surface: ;       /* inner panels and raised blocks, light neutral */
   --text: ;          /* main text */
-  --text-muted: ;    /* secondary, background hue, contrast ≥ 4.5:1 */
+  --text-muted: ;    /* secondary, contrast ≥ 4.5:1 on white */
   --accent: ;        /* main actions and focus */
   --accent-text: ;   /* text on the accent */
   --border: ;

@@ -17,7 +17,8 @@ Read it twice: right before writing code (the floor) and before saying "done" (t
 11. The `h1`, one line under it and the main button are fully visible at 1280 × 800 without scrolling; no strip of numbers at the bottom of the first screen.
 12. The container is bounded: at 1920 the margins grow, not the lines.
 13. A form never fakes success without a real submission (`build.md`).
-14. No lorem ipsum, "[Name]", TODO, links to `#` or markdown asterisks left on the page.
+14. The page and section backgrounds are pure white (`#ffffff`) unless the user or the brief asked for another background or style.
+15. No lorem ipsum, "[Name]", TODO, links to `#` or markdown asterisks left on the page.
 
 ## Pre-ship check
 
@@ -42,7 +43,7 @@ Read it twice: right before writing code (the floor) and before saying "done" (t
 **Color**
 - The color posture is declared and held; the accent only where it belongs.
 - Contrast: text ≥ 4.5:1, large ≥ 3:1, controls ≥ 3:1. No gray text on a colored background.
-- No pure `#000`/`#fff`, no framework default palette.
+- Background pure white by default; text never pure `#000`; no framework default palette.
 
 **Responsive** (375, 768, 1280, 1440, 1920)
 - Nothing overflows or gets cut, the mobile block order makes sense.
