@@ -1,6 +1,6 @@
 # Motion: when, how and how much
 
-Reference for step 4. Animation is the last layer: the page must be complete and clear without it. Make the call yourself, explain it in one line and write the code; don't offer a menu of options.
+Reference for step 4. A site must feel alive from the first version: interaction states and animated illustrations are part of the build, not a finishing touch. At the same time the page must stay complete and readable with motion reduced or off. Make the call yourself, explain it in one line and write the code; don't offer a menu of options.
 
 ## 1. Should it animate at all
 
@@ -9,13 +9,31 @@ Two failures, and the first is worse: animating what shouldn't move, and animati
 | How often the person sees it | Decision |
 | --- | --- |
 | Hundreds of times a day (keyboard shortcuts, command palette) | No animation. Ever |
-| Tens of times (hover, list navigation) | Barely noticeable or nothing |
+| Tens of times (hover, list navigation) | Quick and subtle; hover / focus / pressed states are always present |
 | Occasionally (modal, drawer, toast) | Standard animation |
 | Rarely, first time (landing hero, onboarding, success) | This is where delight lives |
 
 Keyboard actions don't animate. Name the purpose in one word: **feedback** (the interface heard the press), **space** (where it came from and went), **state** (the change is visible), **smoothness** (content doesn't teleport), **explanation** (show how the product works), **delight** (only for rare moments). Can't name it: don't build it. Data the person reads or works with doesn't move for style.
 
-**On a landing page:** one considered moment (the first-screen entrance or the main interactive element) and at most one "reveal on scroll" per page. Not the same "float in" on every section. No parallax, custom cursors, autoplaying carousels or idle bobbing loops. Anything that runs longer than 5 seconds has a pause.
+### The living page: required in every site
+
+These are not optional and not a later pass. They ship in the first version.
+
+1. **Every interactive element responds.** Buttons, links, nav items, cards that open something, tabs, toggles, form fields, sliders, accordions, store badges: each has
+   - **hover** (mouse only, behind `@media (hover: hover) and (pointer: fine)`): a visible change of color, background, underline, border or a small lift, 150–250 ms;
+   - **`:focus-visible`**: a clear ring in the accent hue, instant, never removed;
+   - **pressed (`:active`)**: `scale(0.97)` (0.95–0.98) or a darker fill, 100–160 ms, so a press is felt on touch too;
+   - plus disabled, loading, error and success where they apply (`build.md`, § 5).
+   A clickable thing with no hover, focus or pressed state is a defect.
+2. **Every illustration moves.** Product mockups, diagrams, hero visuals, bento tiles, icons-as-illustration and decorative graphics ship animated: a short loop that shows the product doing one thing (a row arriving, a value rolling, a cursor pressing, a chart drawing), a gentle reveal when it enters the view, or a reaction to hover. The motion has a cause and tells a small story; it is never random wobble. Photos stay still, unless the brief gives video.
+3. **The first screen has an entrance.** The headline, line and actions arrive with a short uneven cascade (§ 8), and the hero visual starts its loop.
+4. **Sections answer the scroll.** Large visuals reveal once as they enter the view (§ 8); interactive pieces (switchers, rails, pinned panels) animate their state changes.
+
+**Limits, so alive does not become noisy:**
+- One lead motion per screen; everything else is smaller or still. Not the same "float in" on every block.
+- Text the person is reading never moves once it has arrived. No parallax on text, no custom cursors, no autoplaying carousels.
+- Loops are slow and calm, pause when off screen, and anything running longer than 5 seconds has a pause control or stops after a few cycles.
+- Everything is clickable while it animates, and the page is fully usable with `prefers-reduced-motion` (§ 7): loops stop on a meaningful frame, reveals become instant.
 
 ## 2. Tool: the simplest one that works
 

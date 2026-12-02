@@ -28,7 +28,8 @@ This file drives the process; the specifics live in `references/`. Read a refere
 6. **Done means checked.** A page is done only after a pass through `checklist.md`. Never write "all checked" if no check happened: a made-up green status is a defect in itself.
 7. **No tool? Say so once and continue.** If you can't view the page in a browser or take a screenshot, say so in one line and check from the code. Don't retry in circles.
 8. **White background by default.** The page background is pure, clean white (`#ffffff`), every section included. Change it only when the user or the brief asks for another background, a dark theme or a specific style. Without such an instruction, never invent a background: no cream, beige, tinted off-white, gradients, dark themes or colored section fills. Color lives in the accent, the imagery and the type (`visual.md`, § 2).
-9. **Order of precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
+9. **Alive by default.** A site must feel alive the moment it opens. Every interactive element ships with hover, `:focus-visible` and pressed (`:active`) states in the first version, never as a later pass. Every illustration, product mockup and decorative visual ships animated. The required set and the limits are in `motion.md`, § 1; how to build each animation is in the rest of that file.
+10. **Order of precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
 
 ## The most common case: a couple of references and "I want it like this, but about that"
 
@@ -107,7 +108,7 @@ The step is done when the tokens have no blanks and every section has a composit
 
 Read `build.md` and the "Floor" section of `checklist.md` right before writing code. Write copy by `copy.md`.
 
-Order: tokens → grid and container → first screen → other sections → states → responsive → animation as the last layer (`motion.md`).
+Order: tokens → grid and container → first screen → other sections → states and interaction (hover, focus, pressed on everything interactive) → animated illustrations → responsive → entrance and scroll motion (`motion.md`).
 
 - **The first screen decides everything.** In 5 seconds it's clear: what this is, for whom and what to do. The headline, one line under it and the main button are visible at 1280 × 800 without scrolling. Next to them, visual proof: the product, the result, the place, a live fragment of the interface.
 - **Build the sections below as an argument**: each answers the visitor's next doubt. The order of questions: what is it, is it for me, why believe you, how does it work, what does it cost, what if it doesn't fit, what do I do now.
@@ -138,7 +139,7 @@ If the request is an edit rather than a new page, determine the mode from the wo
 - **Bolder** ("boring", "bland"): strengthen one part with means already on the page: bigger and more contrasting type, color over a larger area, one strong move. Don't add new fonts, colors or effects without asking. After strengthening, quiet the neighbors: if everything got louder, it got worse.
 - **Quieter** ("too bright", "overloaded"): remove extra effects, lower saturation, add air, keep one accent.
 - **Copy** ("rewrite the copy"): by `copy.md`. Don't change facts and promises without asking.
-- **Motion** ("bring it to life", "add motion", "it's janky"): by `motion.md`. Sometimes the right answer is: no animation here.
+- **Motion** ("bring it to life", "add motion", "it's janky"): by `motion.md`. Interaction states and animated illustrations are always required; for anything beyond them, sometimes the right answer is: no animation here.
 
 Show problems found in code as one table:
 
