@@ -18,7 +18,7 @@ Read it twice: right before writing code (the floor) and before saying "done" (t
 12. The container is bounded: at 1920 the margins grow, not the lines.
 13. A form never fakes success without a real submission (`build.md`).
 14. The page and section backgrounds are pure white (`#ffffff`) unless the user or the brief asked for another background or style.
-15. Every interactive element has hover (mouse), `:focus-visible` and pressed (`:active`) states; every illustration and product mockup is animated (`motion.md`, § 1).
+15. Every interactive element has hover (mouse), `:focus-visible` and pressed (`:active`) states; every illustration and product mockup the page has is animated (none added just to animate) (`motion.md`, § 1).
 16. No lorem ipsum, "[Name]", TODO, links to `#` or markdown asterisks left on the page.
 
 ## Pre-ship check
