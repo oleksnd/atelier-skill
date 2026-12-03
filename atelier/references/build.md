@@ -78,12 +78,12 @@ Everything that arrives later gets its space in advance. A shift is never masked
 
 - **Fonts:** `font-display: swap` plus a fallback `@font-face` from a system font with `size-adjust` and `ascent-override` / `descent-override` / `line-gap-override`. The values come from the font file's metrics (`next/font` computes them, or write them if you know them exactly), not by eye. Preload one or two first-screen fonts.
 - **Images and SVG:** every `<img>` and inline SVG has `width` and `height`; video, iframe, map and embeds sit in a wrapper with `aspect-ratio` or `min-height`. The first-screen image has no `loading="lazy"` and gets `fetchpriority="high"`; the rest get `loading="lazy"` and `decoding="async"`.
-- **A button whose label changes** ("Send" → "Sending…") is as wide as the longest label: all labels in one `inline-grid` cell (`grid-area: 1 / 1`), the inactive ones `visibility: hidden`.
+- **A button whose label changes** ("Send" → "Sending…") is as wide as the longest label: all labels in one `inline-grid` cell (`grid-area: 1 / 1`), the inactive ones `visibility: hidden`. A spinner lies over the hidden label instead of replacing it.
 - **Hover, focus and the active tab don't change size:** a transparent border in every state, or `box-shadow` / `outline`. Bold text on hover only with the width reserved in advance.
 - **Skeletons** follow the content's real geometry (line height = `line-height`).
-- **Changing numbers** (timer, counter, price on toggle) use `tabular-nums`.
-- **Cookie bar, toast, banner** only `position: fixed`, never in the flow.
-- Check, if a browser is available: DevTools, Slow 4G, cache disabled, 390 and 1440 px, Performance → Layout Shifts.
+- **Changing numbers** (timer, counter, price on toggle) use `tabular-nums`, and a `min-width` in `ch` when the string can grow (9 → 10, "9m" → "10m").
+- **Cookie bar, toast, banner** only `position: fixed`, never in the flow. An announcement bar at the top is in the HTML from the first paint, not inserted after load.
+- Check, if a browser is available: DevTools, Slow 4G, cache disabled, 390 and 1440 px, Performance → Layout Shifts. Then submit the form with errors and press every button whose label changes: nothing around them moves. Movement the visitor asked for (an accordion opening) is not a shift. Without a browser, say the check was done from the code.
 
 ## 5. States and controls
 
