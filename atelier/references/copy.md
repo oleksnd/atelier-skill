@@ -17,18 +17,22 @@ Professional copy uses the same devices, but its details are **true** (often a l
 These apply to everything that ends up on the page or in the product: headings, body, buttons, labels, errors, alt text, meta description, in any language. They do not apply to your notes and spec.
 
 **Punctuation**
-- **No em dash (—).** Not as a pause, not as an aside, not to join two clauses. Use a comma, a full stop, "and", "so", "because" or brackets, or split the sentence. "Built for small kitchens — no extra hardware" becomes "Built for small kitchens. It runs on the tablet you already have."
+- **No em dash (—).** Not as a pause, not as an aside, not to join two clauses. Use a comma, a full stop, "and", "so", "because", or split the sentence. Brackets are not the replacement. "Built for small kitchens — no extra hardware" becomes "Built for small kitchens. It runs on the tablet you already have."
 - **No colon inside a sentence.** "One thing changed: the oven" becomes "One thing changed, the oven" or "We changed one thing. The oven." Often the honest fix is to drop the drama: "We got a new oven."
+- **Few brackets.** At most one aside in brackets per section. If the aside matters, make it its own sentence; if not, cut it.
+- **Quotes only for real quotes and names.** No scare quotes around ordinary words. On a Russian site the quotes are «ёлочки» (that is correct typesetting for a page, not a tell); just use them rarely.
 - **A colon only introduces a list** (bullets, steps, a row of items). Times (14:00), ratios and label–value pairs in UI ("Hours", "Address" rows in a contacts block, data fields) are not sentences and stay as they are.
 - **Ranges** use an en dash without spaces (10–12, Mon–Fri). That is not the long dash.
 - **No exclamation marks** in body copy.
 
 **Phrasing**
 - **No lofty words.** Not "craft", "curate", "journey", "embark", "realm", "a testament to", "at the intersection of", "elevate your experience", "where X meets Y". In Russian not «воплощение», «истинное искусство», «философия бренда», «пространство, где…», «погрузитесь», «является», «осуществляем», «данный», «в рамках». Use the word a person would use at the counter.
-- **No explanatory filler.** Cut every phrase that announces or summarizes instead of saying: "this means that", "from this we can conclude", "it's worth noting", "it's important to understand", "in other words", "simply put", "the key is", "here's the thing", "as a result", "that's why". In Russian «из этого можно сделать вывод», «стоит отметить», «важно понимать», «другими словами», «иными словами», «таким образом», «именно поэтому», «не секрет, что», «по сути». Say the thing itself.
+- **No explanatory filler.** Cut every phrase that announces or summarizes instead of saying: "this means that", "from this we can conclude", "it's worth noting", "it's important to understand", "in other words", "simply put", "the key is", "here's the thing", "as a result", "that's why". In Russian «из этого можно сделать вывод», «стоит отметить», «важно понимать», «другими словами», «иными словами», «таким образом», «именно поэтому», «не секрет, что», «по сути», «стоит учитывать», «ключевой момент», «подводя итог», «в современном мире», and in English "to sum up", "the key point", "in today's world". Say the thing itself.
 - **No corporate fog.** "Solutions", "approaches", "strategies", "processes", "opportunities" stand where an action should be. In Russian «решения», «подходы», «стратегии», «процессы», «возможности», «реализация», «оптимизация». Name what actually happens: "We fix the leak the same day", not "effective plumbing solutions".
 - **No fake intimacy.** "Honestly", "I'll admit", "to be frank", "this surprised me", "let's be real". In Russian «признаюсь», «честно говоря», «если честно», «меня это удивило», «скажу прямо». A brand page has no confession to make; if a person really speaks, it's a quote from the brief with their name.
 - **Every sentence adds something new.** If a sentence repeats the previous one in other words, cut it. No closing paragraph that retells the section, no "in summary".
+- **No vague authorities.** "Many companies", "experts say", "studies show", «многие компании», «эксперты считают», «исследования показывают». Name the study, the source and the year from the brief, or drop the line.
+- **Have a position.** A page that is polite and smooth everywhere and commits to nothing reads as generated. Say who it is not for, admit a limit, name the habit you replace (§ 1, "A limit", "An enemy").
 - **Talk like a person.** Read the line aloud. If you wouldn't say it to a customer standing in front of you, rewrite it. Short common words, the verb up front, one idea per sentence.
 
 These rules are absolute. They are not a device with a budget (§ 7): zero em dashes and zero in-sentence colons on every page.
@@ -185,6 +189,7 @@ None is banned; each works once.
 | Number-pair heading "Four X, one Y" | 0–1 |
 | Negation run "No X. No Y." | 1, only if each item can be checked |
 | Contrast "X, not Y", "instead of", "without the" | 2 for all forms together |
+| «Не X, а Y», «не просто X, а Y», «не только… но и…», «с одной стороны… с другой стороны» | 0 in the hero and headings; in body they count toward the contrast budget above |
 | Dry closing line on a paragraph | 2, never in a row |
 | Pun on the name | 1, never in the `h1` |
 | Sign-off line in the footer | 0 |
@@ -196,7 +201,7 @@ None is banned; each works once.
 
 ## 8. Tells and how to fix them
 
-One tell proves little; the signal is clusters and repetition. Slop is the sum: little meaning, a lot of template, no specifics and nobody accountable. The strongest signs are content, not form: no names, dates or figures the reader could check; paragraphs that say the same thing twice; numbers nobody counted; nobody behind the page. Fix those first, punctuation second.
+One tell proves little; the signal is clusters and repetition. Slop is the sum: little meaning, a lot of template, no specifics and nobody accountable. The strongest signs are content, not form: no names, dates or figures the reader could check; paragraphs that say the same thing twice; numbers nobody counted; nobody behind the page. Fix those first, punctuation second. The giveaway combination: em dashes, "not X but Y", lists of three, no specifics and an even rhythm all on one page.
 
 **Words** (each stands in for a fact): delve, tapestry, elevate, unlock, unleash, empower, seamless, effortless, cutting-edge, revolutionary, transformative, holistic, next-level, world-class, game-changing, robust, powerful, leverage, reimagine, innovative, unique, one-stop shop, turnkey solutions, team of professionals, years of experience (without the number), affordable prices, your reliable partner.
 
@@ -204,7 +209,7 @@ One tell proves little; the signal is clusters and repetition. Slop is the sum: 
 
 **Shapes:** an -ing rider tacked onto a fact (", ensuring a smooth start"); a question answered at once ("The result? Three hours back."); the colon reveal ("One thing changed: X") and any other colon or em dash inside a sentence (see "Plain speech"); "serves as", "stands as" where "is" would do; the page talking about itself ("This section shows", "Below you'll find"); residue like "[Company Name]", `{{tokens}}`, markdown asterisks on the page; exclamation marks in body copy; emoji as bullets; an arrow after every link; dead metaphors (ecosystem, journey, "the world of X", "in the heart of"); a stale year in the copyright.
 
-**Second generation:** one voice for everyone; invented specifics; a strip of three figures under the hero; virtue words (honest, calm, careful, genuinely, simply); the default cast of example names and companies; the same skeleton in every section; three polished testimonials with a number and a punchline; "Most popular" on the middle plan by habit; perfect evenness (every card the same length, every sentence the same rhythm); three adjectives in a row; every section a bulleted list or split into sub-headings when two plain sentences would do; the template arc of intro, list, then a summary that restates the list.
+**Second generation:** one voice for everyone; invented specifics; a strip of three figures under the hero; virtue words (honest, calm, careful, genuinely, simply); the default cast of example names and companies; the same skeleton in every section; three polished testimonials with a number and a punchline; "Most popular" on the middle plan by habit; perfect evenness (every card the same length, every sentence the same rhythm, every paragraph the same length and the same pattern); three adjectives in a row; every section a bulleted list or split into sub-headings when two plain sentences would do; the template arc of intro, list, then a summary that restates the list.
 
 **Over-correction** (what the rules themselves breed): no dashes or colons → a drumbeat of short sentences (vary the length, join with "and", "so", "because", a comma); no "not X but Y" → "instead of", "without the" (count them together); no hype words → calm virtue words (put a fact instead); "be specific" → invented numbers (the fact sheet, or a plainer line); "short and punchy" → a drumbeat of fragments; "add personality" → a joke in every section.
 
