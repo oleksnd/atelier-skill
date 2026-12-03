@@ -5,6 +5,9 @@
 ## Contents
 
 ```
+.claude-plugin/
+  marketplace.json         marketplace listing, so Claude Code can install the plugin from this repo
+  plugin.json              plugin manifest
 atelier/
   SKILL.md                 the process: rules, steps, edit modes, report
   references/
@@ -20,7 +23,26 @@ atelier/
 
 ## Installation
 
-- **Claude Code:** copy the `atelier` folder into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project).
+### Claude Code plugin (recommended)
+
+This repository is a Claude Code plugin marketplace. In Claude Code, run:
+
+```
+/plugin marketplace add oleksnd/atelier-skill
+/plugin install atelier@atelier-skill
+```
+
+On Claude Code 2.1.275 or later, one line does both:
+
+```
+/plugin install atelier --marketplace oleksnd/atelier-skill
+```
+
+To get new versions later, run `/plugin marketplace update atelier-skill`. The plugin contains only the Markdown skill: no scripts, hooks, commands or MCP servers.
+
+### Other ways
+
+- **Claude Code without the plugin:** copy the `atelier` folder into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project).
 - **claude.ai / Claude app:** zip the `atelier` folder and upload it in Settings, under Skills.
 - **Other AI assistants:** paste `SKILL.md` into the system instructions and attach the files you need from `references/`.
 

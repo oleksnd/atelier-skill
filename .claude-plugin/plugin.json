@@ -1,0 +1,14 @@
+{
+  "name": "atelier",
+  "displayName": "Atelier",
+  "description": "Design and build websites and landing pages that look designer-made on the first try, from a brief and references, without Figma. Plain Markdown skill: no scripts, hooks or commands.",
+  "author": {
+    "name": "oleksnd",
+    "url": "https://github.com/oleksnd"
+  },
+  "homepage": "https://github.com/oleksnd/atelier-skill",
+  "repository": "https://github.com/oleksnd/atelier-skill",
+  "license": "Apache-2.0",
+  "keywords": ["landing-page", "website", "web-design", "frontend", "design", "copywriting", "animation", "skill"],
+  "skills": ["./"]
+}
