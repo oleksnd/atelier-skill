@@ -17,16 +17,22 @@ Professional copy uses the same devices, but its details are **true** (often a l
 These apply to everything that ends up on the page or in the product: headings, body, buttons, labels, errors, alt text, meta description, in any language. They do not apply to your notes and spec.
 
 **Punctuation**
-- **No em dash (—).** Not as a pause, not as an aside, not to join two clauses. Use a comma, a full stop, "and", "so", "because" or brackets, or split the sentence. "Built for small kitchens — no extra hardware" becomes "Built for small kitchens. It runs on the tablet you already have."
+- **No em dash (—).** Not as a pause, not as an aside, not to join two clauses. Use a comma, a full stop, "and", "so", "because", or split the sentence. Brackets are not the replacement. "Built for small kitchens — no extra hardware" becomes "Built for small kitchens. It runs on the tablet you already have."
 - **No colon inside a sentence.** "One thing changed: the oven" becomes "One thing changed, the oven" or "We changed one thing. The oven." Often the honest fix is to drop the drama: "We got a new oven."
+- **Brackets:** at most one aside per section. An aside that matters becomes its own sentence.
+- **Quotes** only around real quotes and names, never as scare quotes. On Russian pages they stay «ёлочки», which is correct typesetting.
 - **A colon only introduces a list** (bullets, steps, a row of items). Times (14:00), ratios and label–value pairs in UI ("Hours", "Address" rows in a contacts block, data fields) are not sentences and stay as they are.
 - **Ranges** use an en dash without spaces (10–12, Mon–Fri). That is not the long dash.
 - **No exclamation marks** in body copy.
 
 **Phrasing**
-- **No lofty words.** Not "craft", "curate", "journey", "embark", "realm", "a testament to", "at the intersection of", "elevate your experience", "where X meets Y". In Russian not «воплощение», «истинное искусство», «философия бренда», «пространство, где…», «погрузитесь», «является», «осуществляем», «данный», «в рамках». Use the word a person would use at the counter.
-- **No explanatory filler.** Cut every phrase that announces or summarizes instead of saying: "this means that", "from this we can conclude", "it's worth noting", "it's important to understand", "in other words", "simply put", "the key is", "here's the thing", "as a result", "that's why". In Russian «из этого можно сделать вывод», «стоит отметить», «важно понимать», «другими словами», «иными словами», «таким образом», «именно поэтому», «не секрет, что», «по сути». Say the thing itself.
-- **Talk like a person.** Read the line aloud. If you wouldn't say it to a customer standing in front of you, rewrite it. Short common words, the verb up front, one idea per sentence.
+- **No lofty words.** "Craft", "curate", "journey", "realm", "a testament to", "where X meets Y"; «воплощение», «философия бренда», «пространство, где…», «погрузитесь», «является», «осуществляем», «данный», «в рамках». Use the word a person would use at the counter.
+- **No filler that announces instead of saying.** "It's worth noting", "it's important to understand", "in other words", "the key point", "to sum up", "in today's world"; «стоит отметить», «важно понимать», «из этого можно сделать вывод», «другими словами», «таким образом», «ключевой момент», «подводя итог», «в современном мире». Delete the phrase and keep what follows it.
+- **No corporate fog.** "Solutions", "approaches", "strategies", "opportunities"; «решения», «подходы», «стратегии», «возможности», «реализация». Name what happens: "We fix the leak the same day", not "effective plumbing solutions".
+- **No fake intimacy.** "Honestly", "I'll admit", "this surprised me"; «честно говоря», «признаюсь», «меня это удивило». A brand has nothing to confess. A real person speaks only in a named quote from the brief.
+- **No vague authorities.** "Experts say", "studies show", "many companies"; «эксперты считают», «исследования показывают». Name the source from the brief or drop the line.
+- **No repeats.** A sentence that restates the one before it goes. So does a closing paragraph that retells the section.
+- **Talk like a person.** Read it aloud. If you wouldn't say it to a customer at the counter, rewrite it: common words, the verb early, one idea per sentence.
 
 These rules are absolute. They are not a device with a budget (§ 7): zero em dashes and zero in-sentence colons on every page.
 
@@ -100,7 +106,8 @@ The reader asks roughly in this order: what is this, is it for me, why believe y
 - **The mechanism in verb-led steps:** "Forward the invoice. The app reads the total and the due date. It pays on the day you choose." How it works persuades more than how good it is.
 - **The outcome first, the feature as its proof:** "Nobody misses a shift", then how the reminder works.
 - **A moment, not a use case:** "Your drummer cancels at six; the stand-in gets the set list at 6:01."
-- **One admission per page**, plainly, from the brief: "Android comes next year; today it's iPhone only."
+- **Take a position.** One admission per page, plainly, from the brief ("Android comes next year; today it's iPhone only"), and say who it's not for. A page that is smooth everywhere and commits to nothing reads as generated.
+- **Someone answers for the page:** the company's real name, a way to reach a person, a source beside every figure ("by our 2025 orders").
 - **Proof next to the claim**, from named people in the brief. No proof: a strip of plain facts from the brief, or nothing.
 - **Numbers in sentences, with units**, uneven where they are real (212, 38 %, "4.5 hours a week").
 - **Repeat the product's name** instead of cycling "the platform, the tool, the solution".
@@ -180,7 +187,7 @@ None is banned; each works once.
 | Two-fragment heading "X. Y." | 1 |
 | Number-pair heading "Four X, one Y" | 0–1 |
 | Negation run "No X. No Y." | 1, only if each item can be checked |
-| Contrast "X, not Y", "instead of", "without the" | 2 for all forms together |
+| Contrast: "X, not Y", "instead of", "without the", "not only… but also", "on one hand… on the other"; «не X, а Y», «не только… но и», «с одной стороны… с другой» | 2 for all forms together, never in the hero or a heading |
 | Dry closing line on a paragraph | 2, never in a row |
 | Pun on the name | 1, never in the `h1` |
 | Sign-off line in the footer | 0 |
@@ -192,15 +199,15 @@ None is banned; each works once.
 
 ## 8. Tells and how to fix them
 
-One tell proves little; the signal is clusters and repetition.
+One tell proves little; slop is the sum of many. Content gives it away first (nothing the reader could check, repeated points, uncounted numbers, nobody behind the page), so fix that before punctuation. The classic cluster is em dashes, "not X but Y", lists of three, no specifics and an even rhythm on one page.
 
 **Words** (each stands in for a fact): delve, tapestry, elevate, unlock, unleash, empower, seamless, effortless, cutting-edge, revolutionary, transformative, holistic, next-level, world-class, game-changing, robust, powerful, leverage, reimagine, innovative, unique, one-stop shop, turnkey solutions, team of professionals, years of experience (without the number), affordable prices, your reliable partner.
 
-**Stock lines:** "In today's fast-paced world", "The future of X is here", "Say goodbye to", "in just a few clicks", "It's not just X, it's Y", "Imagine a world where", "Ready to transform your X?", "Look no further".
+**Stock lines:** "In today's fast-paced world", "The future of X is here", "Say goodbye to", "in just a few clicks", "It's not just X, it's Y", "Imagine a world where", "Ready to transform your X?", "Look no further", "In this article we'll look at", "More on that below", "Let's break it down". In Russian «В этой статье мы рассмотрим», «Подробнее ниже», «Давайте разберёмся», «Это не просто X, а Y».
 
 **Shapes:** an -ing rider tacked onto a fact (", ensuring a smooth start"); a question answered at once ("The result? Three hours back."); the colon reveal ("One thing changed: X") and any other colon or em dash inside a sentence (see "Plain speech"); "serves as", "stands as" where "is" would do; the page talking about itself ("This section shows", "Below you'll find"); residue like "[Company Name]", `{{tokens}}`, markdown asterisks on the page; exclamation marks in body copy; emoji as bullets; an arrow after every link; dead metaphors (ecosystem, journey, "the world of X", "in the heart of"); a stale year in the copyright.
 
-**Second generation:** one voice for everyone; invented specifics; a strip of three figures under the hero; virtue words (honest, calm, careful, genuinely, simply); the default cast of example names and companies; the same skeleton in every section; three polished testimonials with a number and a punchline; "Most popular" on the middle plan by habit; perfect evenness (every card the same length).
+**Second generation:** one voice for everyone; invented specifics; a strip of three figures under the hero; virtue words (honest, calm, careful, genuinely, simply); the default cast of example names and companies; the same skeleton in every section; three polished testimonials with a number and a punchline; "Most popular" on the middle plan by habit; perfect evenness (cards, sentences and paragraphs all the same length and pattern); three adjectives in a row; bullets or sub-headings where two plain sentences would do; the arc of intro, list, then a summary that restates the list.
 
 **Over-correction** (what the rules themselves breed): no dashes or colons → a drumbeat of short sentences (vary the length, join with "and", "so", "because", a comma); no "not X but Y" → "instead of", "without the" (count them together); no hype words → calm virtue words (put a fact instead); "be specific" → invented numbers (the fact sheet, or a plainer line); "short and punchy" → a drumbeat of fragments; "add personality" → a joke in every section.
 
