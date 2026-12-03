@@ -12,6 +12,38 @@ The old clichés ("seamless", "elevate") are mostly gone. The new ones look like
 
 Professional copy uses the same devices, but its details are **true** (often a little inconvenient), each device is used **once**, where it lands hardest, every brand has its **own voice**, it **takes risks** (names an enemy, admits a limit) and it is **uneven** (it leaves out what has nothing true to say). The cause of the template is missing input. **The fix is facts and decisions, never synonyms:** a word swapped for its synonym becomes the next cliché.
 
+## Plain speech: the rules for every line
+
+These apply to everything that ends up on the page or in the product: headings, body, buttons, labels, errors, alt text, meta description, in any language. They do not apply to your notes and spec.
+
+**Punctuation**
+- **No em dash (—).** Not as a pause, not as an aside, not to join two clauses. Use a comma, a full stop, "and", "so", "because" or brackets, or split the sentence. "Built for small kitchens — no extra hardware" becomes "Built for small kitchens. It runs on the tablet you already have."
+- **No colon inside a sentence.** "One thing changed: the oven" becomes "One thing changed, the oven" or "We changed one thing. The oven." Often the honest fix is to drop the drama: "We got a new oven."
+- **A colon only introduces a list** (bullets, steps, a row of items). Times (14:00), ratios and label–value pairs in UI ("Hours", "Address" rows in a contacts block, data fields) are not sentences and stay as they are.
+- **Ranges** use an en dash without spaces (10–12, Mon–Fri). That is not the long dash.
+- **No exclamation marks** in body copy.
+
+**Phrasing**
+- **No lofty words.** Not "craft", "curate", "journey", "embark", "realm", "a testament to", "at the intersection of", "elevate your experience", "where X meets Y". In Russian not «воплощение», «истинное искусство», «философия бренда», «пространство, где…», «погрузитесь», «является», «осуществляем», «данный», «в рамках». Use the word a person would use at the counter.
+- **No explanatory filler.** Cut every phrase that announces or summarizes instead of saying: "this means that", "from this we can conclude", "it's worth noting", "it's important to understand", "in other words", "simply put", "the key is", "here's the thing", "as a result", "that's why". In Russian «из этого можно сделать вывод», «стоит отметить», «важно понимать», «другими словами», «иными словами», «таким образом», «именно поэтому», «не секрет, что», «по сути». Say the thing itself.
+- **Talk like a person.** Read the line aloud. If you wouldn't say it to a customer standing in front of you, rewrite it. Short common words, the verb up front, one idea per sentence.
+
+These rules are absolute. They are not a device with a budget (§ 7): zero em dashes and zero in-sentence colons on every page.
+
+## No copy yet, or raw copy
+
+**No copy yet (building UI and there's nothing to put in it).** Write a real draft, never lorem ipsum and never "Heading goes here".
+- Build the fact sheet (§ 1) from whatever the brief gives, pick the voice (§ 2), then write every line as if it were final: the real words for this product, at the real length. Layout is tuned to text length, so a too-short draft breaks the page when the real copy arrives.
+- The draft is yours, the facts are not. Prices, numbers, dates, addresses, names, quotes, client logos and awards come from the brief or become slots (`build.md`, § 3). The wording around them is yours to write.
+- Demo data inside a product UI (tasks in a mock dashboard, invoices in a table, chat messages in an app screen) should be plausible and ordinary for this domain: believable names, realistic amounts and dates, uneven lists. No "John Doe", "Acme", "Item 1", "Lorem". It shows how the product looks in use and is never presented as a claim about the client (not a testimonial, not a statistic).
+- In the report, say the copy is a draft and list what the client must confirm or supply.
+
+**Raw copy (the client has text, but it's weak).** Improve it, don't replace the client.
+- Keep every fact, number, name, promise and limit. Add no new claims. If a line promises something the brief can't back ("the best in the city"), turn it into the fact behind it or flag it in the report; don't silently keep or drop it.
+- Keep the client's good phrases word for word, especially customer words and odd true details. Those are the parts no model can write.
+- Then fix: cut filler and lofty words, apply the plain-speech rules above, put facts where adjectives were (§ 4), fit each section to its word budget, give the main action one wording.
+- Show the main changes as a Before / After / Why table (SKILL.md, "Edit modes").
+
 ## 1. Fact sheet
 
 Before the first sentence, write down from the brief, the client's files or the old site, word for word where you can:
@@ -98,13 +130,13 @@ The reader's state of mind, an enemy, product news never take the `h1`, but may 
 
 **Proof.** Only from the brief: quotes word for word with name and role or town, figures with their source, logos that may be shown. Let others say the superlatives. A rule instead of a claim: "Every frame is brazed by the person who measured you". No testimonials is fine.
 
-**Prices, FAQ, booking: the plain zone.** The tone drops to facts. Perks priced and literal: "Late checkout until 14:00 for 15 euros". Limits admitted in the FAQ. The real objection and a flat answer: "Can I take my data out? Yes: every table exports as CSV, any time."
+**Prices, FAQ, booking: the plain zone.** The tone drops to facts. Perks priced and literal: "Late checkout until 14:00 for 15 euros". Limits admitted in the FAQ. The real objection and a flat answer: "Can I take my data out? Yes, every table exports as CSV, any time."
 
 **Buttons and the close.** A verb plus what the visitor gets, 1–5 words: "Book a trial class", "Order a cake", "Get a quote", "Start free". Never "Submit", "Learn more", "Read more", "Click here". Literal even when the voice plays. The main action has one wording in the nav, the hero, the close and the mobile bar. A second button leads somewhere specific and says where ("See the rooms first"). The close restates the hero's promise with one new fact, and the main action word for word.
 
 **Microcopy: where the voice is most welcome.** A stock form error under a hand-tuned hero gives everything away.
 - A field label says what goes in ("Arrival date"), not a question, and is not replaced by a placeholder.
-- An error names the field and what to enter: "We're closed on Mondays: choose a day from Tuesday to Sunday."
+- An error names the field and what to enter: "We're closed on Mondays. Choose a day from Tuesday to Sunday."
 - Sent: what exactly, in the button's words: "Your table request is in. We reply before noon the next day" (the time from the brief).
 - Empty state, 404, subscription confirmation: short, to the point, with a fact.
 
@@ -166,17 +198,17 @@ One tell proves little; the signal is clusters and repetition.
 
 **Stock lines:** "In today's fast-paced world", "The future of X is here", "Say goodbye to", "in just a few clicks", "It's not just X, it's Y", "Imagine a world where", "Ready to transform your X?", "Look no further".
 
-**Shapes:** an -ing rider tacked onto a fact (", ensuring a smooth start"); a question answered at once ("The result? Three hours back."); the colon reveal ("One thing changed: X"); "serves as", "stands as" where "is" would do; the page talking about itself ("This section shows", "Below you'll find"); residue like "[Company Name]", `{{tokens}}`, markdown asterisks on the page; exclamation marks in body copy; emoji as bullets; an arrow after every link; dead metaphors (ecosystem, journey, "the world of X", "in the heart of"); a stale year in the copyright.
+**Shapes:** an -ing rider tacked onto a fact (", ensuring a smooth start"); a question answered at once ("The result? Three hours back."); the colon reveal ("One thing changed: X") and any other colon or em dash inside a sentence (see "Plain speech"); "serves as", "stands as" where "is" would do; the page talking about itself ("This section shows", "Below you'll find"); residue like "[Company Name]", `{{tokens}}`, markdown asterisks on the page; exclamation marks in body copy; emoji as bullets; an arrow after every link; dead metaphors (ecosystem, journey, "the world of X", "in the heart of"); a stale year in the copyright.
 
 **Second generation:** one voice for everyone; invented specifics; a strip of three figures under the hero; virtue words (honest, calm, careful, genuinely, simply); the default cast of example names and companies; the same skeleton in every section; three polished testimonials with a number and a punchline; "Most popular" on the middle plan by habit; perfect evenness (every card the same length).
 
-**Over-correction** (what the rules themselves breed): no dashes → only full stops and commas; no "not X but Y" → "instead of", "without the" (count them together); no hype words → calm virtue words (put a fact instead); "be specific" → invented numbers (the fact sheet, or a plainer line); "short and punchy" → a drumbeat of fragments; "add personality" → a joke in every section.
+**Over-correction** (what the rules themselves breed): no dashes or colons → a drumbeat of short sentences (vary the length, join with "and", "so", "because", a comma); no "not X but Y" → "instead of", "without the" (count them together); no hype words → calm virtue words (put a fact instead); "be specific" → invented numbers (the fact sheet, or a plainer line); "short and punchy" → a drumbeat of fragments; "add personality" → a joke in every section.
 
 **Not tells, leave them alone:** perfect grammar; plain "is" and "has"; a lone transition word; one "no card needed" when it's true; a narrow superlative the brief proves; a deliberate refrain; a list of three when there are three things; copy the client wrote; selling on a sales page, as long as it stands on facts.
 
 ## 9. Russian-language pages
 
-- **The dash is grammar in Russian** («Москва — столица»). Don't remove it; avoid only the dash as a dramatic pause in every sentence.
+- **No em dash in Russian either**, even where grammar would put one («Москва — столица»). Rebuild the sentence with a verb, a comma or a full stop: «Пекарня — с 7:30» becomes «Пекарня открывается в 7:30», «Наш адрес — Мельничная, 4» becomes «Мы на Мельничной, 4», «Доставка — бесплатно» becomes «Доставка бесплатная». Ranges keep the short dash: «10–12», «пн–пт».
 - **Russian clichés** (each stands in for a fact): инновационный, уникальный, революционный, комплексный подход, индивидуальный подход к каждому клиенту, решения под ключ, высокое качество, команда профессионалов, многолетний опыт (without the number), широкий ассортимент, доступные / выгодные цены, ваш надёжный партнёр, мы предлагаем, качественно и в срок, с любовью к своему делу, погрузитесь в мир…, откройте для себя…, идеальное решение для…
 - **Buttons:** an infinitive or imperative with its object («Записаться на пробный урок», «Заказать торт», «Рассчитать стоимость»), never «Отправить», «Подробнее», «Узнать больше».
 - **Prices and units** as Russian readers expect them: «от 1 490 ₽», «14:00», «45 минут», with a non-breaking space between number and unit. Quotes «ёлочки», with „лапки“ inside.
@@ -184,9 +216,10 @@ One tell proves little; the signal is clusters and repetition.
 
 ## 10. Checking the copy
 
-1. Count tells and devices (§ 7, § 8), fix what is over budget, or keep it on purpose and say why.
-2. **The competitor's name:** put it into the `h1`, the sub-line and every heading. A line that is still true says nothing about this client: rewrite it from the fact sheet.
-3. **Sameness across pages:** if this session wrote other pages, lay their first headings side by side. A shared cadence or joke is a tic.
-4. **Read it aloud as the client.** Cut every sentence they wouldn't say about themselves.
-5. **Over-correction:** after the fixes, look for the habit that replaced the one you removed.
-6. Read only the headings and the first screen: if the story is clear, the length is right.
+1. Search the copy for "—" and for ":" inside sentences; remove every one ("Plain speech"). Then strike lofty words and explanatory filler.
+2. Count tells and devices (§ 7, § 8), fix what is over budget, or keep it on purpose and say why.
+3. **The competitor's name:** put it into the `h1`, the sub-line and every heading. A line that is still true says nothing about this client: rewrite it from the fact sheet.
+4. **Sameness across pages:** if this session wrote other pages, lay their first headings side by side. A shared cadence or joke is a tic.
+5. **Read it aloud as the client.** Cut every sentence they wouldn't say about themselves.
+6. **Over-correction:** after the fixes, look for the habit that replaced the one you removed.
+7. Read only the headings and the first screen: if the story is clear, the length is right.

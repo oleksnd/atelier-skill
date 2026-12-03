@@ -13,7 +13,7 @@ This file drives the process; the specifics live in `references/`. Read a refere
 | --- | --- | --- |
 | `references/layout.md` | page anatomy by the visitor's job, grid and sizes, hero layouts, section compositions, nav and footer | step 3, when laying out sections |
 | `references/visual.md` | type, color, surfaces and shadows, imagery, art direction, exhausted styles | step 3, when choosing the direction |
-| `references/copy.md` | copy: fact sheet, voice, moves for each section, tells of AI-written text | step 1 and whenever writing any text |
+| `references/copy.md` | copy: plain-speech rules, drafting when there's no copy, fixing raw copy, fact sheet, voice, moves for each section, tells of AI-written text | step 1 and whenever writing any text |
 | `references/motion.md` | animation: whether to animate, curve and duration, group choreography, recipes | step 4, as the last layer |
 | `references/build.md` | code: tokens, honest placeholders and forms, no layout shift, states, accessibility | step 4, before writing markup |
 | `references/checklist.md` | the floor (never break) and the pre-ship check | right before coding and before shipping |
@@ -29,7 +29,8 @@ This file drives the process; the specifics live in `references/`. Read a refere
 7. **No tool? Say so once and continue.** If you can't view the page in a browser or take a screenshot, say so in one line and check from the code. Don't retry in circles.
 8. **White background by default.** The page background is pure, clean white (`#ffffff`), every section included. Change it only when the user or the brief asks for another background, a dark theme or a specific style. Without such an instruction, never invent a background: no cream, beige, tinted off-white, gradients, dark themes or colored section fills. Color lives in the accent, the imagery and the type (`visual.md`, § 2).
 9. **Alive by default.** A site must feel alive the moment it opens. Every interactive element ships with hover, `:focus-visible` and pressed (`:active`) states in the first version, never as a later pass. Every illustration, product mockup and decorative visual the page already has ships animated; never add visuals just to animate them. The required set and the limits are in `motion.md`, § 1; how to build each animation is in the rest of that file.
-10. **Order of precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
+10. **Copy reads like a person wrote it.** No copy yet: write a realistic draft for this product from the brief, at its final length, never lorem ipsum; missing facts become slots (rule 4). Raw copy: keep its facts and meaning, rewrite it plainly. In all page copy, in any language: no em dashes (—); no colon inside a sentence (use a comma or a full stop, a colon only introduces a list); no lofty phrasing; no explanatory filler ("this means that", "from this we can conclude", "it's worth noting"). Say it directly, the way a person would say it out loud. Details: `copy.md`, "Plain speech" and "No copy yet, or raw copy".
+11. **Order of precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
 
 ## The most common case: a couple of references and "I want it like this, but about that"
 
@@ -138,7 +139,7 @@ If the request is an edit rather than a new page, determine the mode from the wo
 - **Polish** ("finish it", "polish it"): don't change the concept. Go through `checklist.md`, fix spacing, alignment, states, contrast, details. If the concept is fundamentally weak, say so instead of silently redoing it.
 - **Bolder** ("boring", "bland"): strengthen one part with means already on the page: bigger and more contrasting type, color over a larger area, one strong move. Don't add new fonts, colors or effects without asking. After strengthening, quiet the neighbors: if everything got louder, it got worse.
 - **Quieter** ("too bright", "overloaded"): remove extra effects, lower saturation, add air, keep one accent.
-- **Copy** ("rewrite the copy"): by `copy.md`. Don't change facts and promises without asking.
+- **Copy** ("rewrite the copy", "improve the texts", raw copy from the client): by `copy.md`, "No copy yet, or raw copy". Don't change facts and promises without asking.
 - **Motion** ("bring it to life", "add motion", "it's janky"): by `motion.md`. Interaction states and animated illustrations are always required; for anything beyond them, sometimes the right answer is: no animation here.
 
 Show problems found in code as one table:
