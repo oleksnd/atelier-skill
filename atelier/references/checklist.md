@@ -57,6 +57,7 @@ Read it twice: right before writing code (the floor) and before saying "done" (t
 
 **Copy**
 - Buttons name the action; the main action has one wording everywhere.
+- No em dashes and no colon inside a sentence anywhere in page copy; no lofty phrasing or explanatory filler (`copy.md`, "Plain speech").
 - Tells and devices within budget (`copy.md`, § 7–8); each fact printed once and the same way.
 - All slots and assumptions listed for the report.
 

@@ -67,7 +67,7 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 - **A section without content:** a heading, one line about what will be there, and one slot. Or merge it with a neighbor.
 - **A form without an endpoint** never fakes success:
   - `<form data-endpoint="" novalidate>`, every field with a `<label>`, the right `type` and `autocomplete`, and a line reserved under the field for an error with `aria-live="polite"`.
-  - On submit: `preventDefault`, `checkValidity()`; on error, `aria-invalid`, a clear message ("The address is incomplete. Example: name@example.com") and focus on the field.
+  - On submit: `preventDefault`, `checkValidity()`; on error, `aria-invalid`, a clear message ("The address is incomplete. It should look like name@example.com") and focus on the field.
   - Empty `data-endpoint`: "Nothing was sent: the form isn't connected yet". Otherwise a `fetch` POST and an honest success or error message ("Couldn't send. Please try again in a minute"). No "Thank you!" without a request.
 - **Reveal on scroll** hides elements only under a `.js` class set by a script in `<head>` (`document.documentElement.classList.add('js')`), shows them once via `IntersectionObserver`, and under `prefers-reduced-motion` puts them straight into the final state. Without JS everything is visible.
 - **Demo data in product mockups** is invented only (`visual.md`, § 5).
