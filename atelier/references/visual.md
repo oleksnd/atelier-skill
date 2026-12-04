@@ -4,7 +4,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 
 ## 1. Type
 
-- **At most two families** with roles (headings, text), close in x-height so mixed lines don't jump; a third only for one role (the mark, a big number, code). Prices and timers need `tabular-nums`, not a monospace font.
+- **At most two families** with roles (headings, text), close in x-height and letter shape (round geometric with condensed square jars) so mixed lines don't jump; a third only for one role (the mark, a big number, code). Prices and timers need `tabular-nums`, not a monospace font.
 - **At most three contrasting weights** (400 and 700, or 300 and 800); 500 and 600 beside 400 read as indecision.
 - **Choose by the product's character**, not the niche's first association: a "creative" brief is not automatically serif plus neutral sans.
 - **Line height falls as size grows**, always unitless (`%` and px inherit as a fixed height): poster `h1` 0.9–1.0, large headings 1.0–1.15, `h3` 1.2–1.3, body 1.5–1.65, small text 1.4–1.5, one-line controls (buttons, nav, tags) 1–1.2. Large x-height or longer lines take the upper end. Headings get width in `ch` on the element (`h1` ~20ch, `h2` ~30ch).
@@ -24,7 +24,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 
 **Declare the color posture before code.** On white:
 - *Restrained*: accent under 5 % of any screen (main button, active item, focus).
-- *Palette*: 3–4 colors with roles, in buttons, imagery, product illustrations, type and small fills inside components, never in page or section backgrounds.
+- *Palette*: 3–4 colors with roles, in buttons, imagery, product illustrations, type and small fills inside components, never in page or section backgrounds. Each color appears at least twice at different sizes (one larger area, smaller echoes); a color used once reads as an accident.
 
 Only when colored backgrounds or a bold style are asked: *Confident* (one saturated color on 30–60 % of the area as section fields) or *Flood* (the whole surface). On white, strength comes from scale, type contrast, a confident accent and real imagery.
 
@@ -36,7 +36,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 
 ## 3. Surfaces and depth
 
-- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps.
+- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. A box means a group: never one container around unrelated things, never one group split across two.
 - **Forbidden**: card inside a card; white cards on a tinted background; a colored stripe on one edge of a rounded card; glass and backdrop blur as decoration; colored glow instead of shadow; hard offset shadows (`4px 4px 0`) outside neo-brutalism; two `position: sticky; top: 0` at once.
 - **One soft shadow per page**, downward and tinted, not black: `0 1px 2px oklch(20% 0.01 <hue> / 0.05)`; one elevated element (modal, main card) may get a soft multi-layer lift in the same tint. Dark themes use lightness steps, not shadows.
 - **One radius** for the page (plus at most one for buttons); nested radii concentric (inner = outer − padding).
@@ -46,7 +46,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 **Source order**: the user's photos and footage → the user's product screenshots → the product built in HTML (§ 5) → a generated image, if the environment can and the user doesn't mind, saved into the project → a freely licensed photo, if the project allows external images, credited → full-height typography. An empty gray "photo here" box is worse than an honest type section. Never guess image URLs.
 
 - **What leads**: a place, food, object, craft, event, people at work → photos, the largest thing on the first screen. Software → the interface; at most one or two photos, each passing the deletion test (remove it and the page loses a fact; a night city or a laptop on a desk fails). Words (docs, manifesto) → type and code.
-- **Big or nothing**: from 6 of 12 cols and 440 px, or full width; one subject, tight crop; varied ratios (4:5 by text, 16:9–21:9 across, 1:1 in pairs). Generated images match their container's ratio and share light and palette.
+- **Big or nothing**: from 6 of 12 cols and 440 px, or full width; one subject, tight crop, the subject near a third line via `object-position`, never cut by text; varied ratios (4:5 by text, 16:9–21:9 across, 1:1 in pairs). Generated images match their container's ratio and share light and palette.
 - Below the first screen photos take at most a third of the page; never two photo sections in a row.
 - **Text on a photo** sits in a calm spot; if needed a 35–65 % gradient on the text side, never a muddy full veil; contrast 4.5:1.
 - **Requested illustrations** ("draw a car on the home page") are drawn: clean SVG or CSS in the page's palette and line weight, large, with a role (hero visual or signature) and always animated (`motion.md`, § 1).

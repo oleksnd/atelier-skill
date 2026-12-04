@@ -26,7 +26,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 ## 2. Canvas and sizes (at 1440 × 900)
 
 - **Container** 1440 px, 64 px margins, content 1312. At 1920 only margins grow.
-- **12 columns**, 32 px gutter: 1 col 80, 4 cols 416, 6 cols 640, 8 cols 864. Left edges align from nav to footer.
+- **12 columns**, 32 px gutter: 1 col 80, 4 cols 416, 6 cols 640, 8 cols 864. Left edges align from nav to footer; each screen's elements start on 3–4 shared vertical lines at most (a break in them reads as a new section), items in a row share a top edge or baseline.
 - The section's outer element owns background and vertical padding; the inner `.container` owns width and `padding-inline`.
 
 | Role | Size at 1440 |
@@ -39,14 +39,18 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 | Caption, meta, table header | 14 px |
 
 - `h1` ≈ 1.5× `h2`, `h2` ≈ 2× `h3`. Below the first screen at most four sizes (`h2`, `h3`, body, caption); separate subheads, buttons and labels by weight and color. Nothing under 13 px in the first screen.
+- **Different clearly or identical**: neighboring levels differ by size ×1.2 or more, a weight jump of 300 or a text-color step (main vs muted), or they are made the same. A near-miss (17 vs 18 px, gaps of 24 and 32 side by side, two close grays) reads as a mistake. The same role looks identical everywhere (cards, buttons, captions, links; links in running text underlined).
+- **Focal point by exception**: in a group of like items the one to see first breaks exactly one property (size, fill, color, position). One exception per group, otherwise nothing leads.
 - Heading to its line 16–24 px; heading block to content 48–64; card padding 32–40.
-- **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. Less inside a group, more between; more above a heading than below.
+- **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. The gap between groups is at least 2× the gap inside them; a label or caption sits closer to its own thing than to the next (8 px to its field, 24+ to the next). Spacing outweighs color and shape, so fix grouping with gaps first; more above a heading than below.
 - **Between sections** mix 120, 144 and 176 px (64 where a requested colored background changes). Cure emptiness with mass, not smaller gaps.
+- **Fluid, not jumps**: sizes and large gaps glide by `clamp()` between their 375 and 1440 values. Large things shrink most, small ones not at all: at 375 section gaps are about half (64–96) and heading-to-content gaps about two thirds, while gaps of 16 px and under, body and captions stay the same; headings shrink so the size ratio between levels drops from ~1.33 to ~1.2.
 - **6–9 sections** with hero and footer, 5 on a thin brief, no fewer; about 80 words per screen.
 
 **Section rules**
 - **Heading block**: `h2` up to six words, at most one lead line, on columns 1–6/1–7, or split (heading 1–5, line 7–12, baselines aligned). Centered only over a symmetric body, and less often than left.
 - **The body takes the width**: the widest row reaches 10 of 12 columns. A narrow text column with an empty right half marks a sparse page.
+- **Balance each screen**: weight is area × darkness, not item count. Symmetric about the center for calm (reading, booking), or asymmetric with a counterweight (a big image against a large type block, a dark mass against wider air); never all weight on one side and nothing opposite. Empty space is a shape: gather it into one or two large calm areas, never spread evenly as crumbs around every element.
 - **The body has mass**: a visual from 360 px, or 3–4 items across, or a list / table of 3+ rows across 10 columns, or a working control on the brief's facts, or a statement at `h2` size+. A heading with a paragraph is not a section.
 - At most two neighbors with the same "heading, then block" skeleton. Height follows content, usually 520–900 px; under 360 only for a strip, at most twice.
 
