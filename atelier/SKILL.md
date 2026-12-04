@@ -15,7 +15,7 @@ This file drives the process; the specifics live in `references/`. Read a refere
 | `references/visual.md` | type, color, surfaces and shadows, imagery, art direction, exhausted styles | step 3, when choosing the direction |
 | `references/copy.md` | copy: plain-speech rules, drafting when there's no copy, fixing raw copy, fact sheet, voice, moves for each section, tells of AI-written text | step 1 and whenever writing any text |
 | `references/motion.md` | animation: whether to animate, curve and duration, group choreography, recipes | step 4, as the last layer |
-| `references/build.md` | code: tokens, honest placeholders and forms, no layout shift, states, accessibility | step 4, before writing markup |
+| `references/build.md` | code: tokens, honest placeholders and forms, no layout shift, states, accessibility, UI kit (shadcn/ui by default) | step 4, before writing markup |
 | `references/checklist.md` | the floor (never break) and the pre-ship check | right before coding and before shipping |
 
 ## Hard rules
@@ -59,7 +59,7 @@ Keep it current at every turn, not only at check-ins. Anything the user says tha
 2. **Preferences** in the user's words: what they like, what they dislike, styles they named, what they said no to.
 3. **References**: each link or screenshot, what we take, what we do our way (step 2).
 4. **Competitors**: each one, what they do, where they are weak, what they have that we lack, how we beat them (step 2).
-5. **Mini design system**: background; colors with hex and roles; fonts with roles and sizes; radius, spacing and container; imagery style; motion level. It becomes the tokens in `build.md`.
+5. **Mini design system**: background; colors with hex and roles; fonts with roles and sizes; radius, spacing and container; UI kit (shadcn/ui unless the project or the user has another, `build.md`, § 7); imagery style; motion level. It becomes the tokens in `build.md`.
 6. **Decisions**: each key decision, marked "confirmed" or "our pick", with a reason of a few words.
 7. **Notes**: whatever the user added that fits nowhere above but matters for the design.
 

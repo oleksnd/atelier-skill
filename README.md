@@ -15,7 +15,7 @@ atelier/
     visual.md              type, color, surfaces, imagery, product UI in HTML, art direction
     copy.md                copy that doesn't read as AI-written, notes for Russian-language pages
     motion.md              animation: when to move, curves and durations, choreography, recipes
-    build.md               tokens, honest placeholders and forms, no layout shift, states
+    build.md               tokens, honest placeholders and forms, no layout shift, states, UI kit
     checklist.md           the hard floor and the pre-ship check
 ```
 
