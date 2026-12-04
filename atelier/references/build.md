@@ -35,17 +35,18 @@ Every color and font goes through a token; after this block, no color literals a
 ## 2. Frame
 
 ```css
-html { scrollbar-gutter: stable; overflow-x: clip; }
+html { scrollbar-gutter: stable; overflow-x: clip; -webkit-text-size-adjust: 100%; }
 body { overflow-x: clip; background: var(--bg); color: var(--text); font-family: var(--font-body); font-kerning: normal; }
 .container { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
 ```
 
 - Widths `100%`, never `100vw`; clip with `overflow-x: clip`, not `hidden` (it breaks `sticky`).
-- Image grid tracks `minmax(0, 1fr)`; large headings `overflow-wrap: break-word; min-width: 0`. Section heights in `svh` (`layout.md`, § 3).
+- Image grid tracks `minmax(0, 1fr)`. Section heights in `svh` (`layout.md`, § 3).
+- **Long content** (built against the worst real copy, not the kind demo): large headings `overflow-wrap: break-word; min-width: 0`; emails and URLs `overflow-wrap: anywhere`. In a flex row the text column gets `min-width: 0`, avatars, icons, badges and trailing buttons `flex-shrink: 0`; once text can wrap, the avatar top-aligns. No fixed height on a text box (200 % zoom clips it). A missing optional field (photo, role) drops its line, never shows `—`. Prices and numbers never truncate.
 - Page colors reach the details: `::selection`, `caret-color`, `accent-color`, the focus ring, `text-underline-offset`.
 - `<title>`, description, favicon and `apple-touch-icon`, `lang` on `<html>`, `theme-color` matching the header; `color-scheme: dark` on `<html>` for a requested dark theme. Sections reached by anchor get `scroll-margin-top` equal to the sticky nav height.
 - **Social card**: `og:title`, `og:description`, `og:image` (absolute, 1200 × 630), `og:url` = `canonical`, `twitter:card` = `summary_large_image`; all say the same thing. JSON-LD only about what's on the page, never invented ratings, reviews, prices or company details.
-- Fixed elements respect `env(safe-area-inset-*)`; `z-index` only from the token scale.
+- Fixed elements respect `env(safe-area-inset-*)`; it is `0` without `viewport-fit=cover` in the viewport meta, and with it the gutter becomes `max(var(--gutter), env(safe-area-inset-left))`. `z-index` only from the token scale.
 
 ## 3. Honest content
 
@@ -82,8 +83,8 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - **Eight states**: default, hover, `:focus-visible`, `:active`, disabled, loading, error, success. Disabled via `opacity: 0.55`, `cursor: not-allowed` and the attribute.
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
 - **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler; each state moves one step down the same neutral or accent scale (fill: rest → hover +1 → active +2; borders likewise). Solid neutrals by default; alpha only for overlays and shadows.
-- **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Submit stays enabled until sending starts; errors sit by their field, focus goes to the first. A checkbox or radio and its label are one hit target.
-- **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback.
+- **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` and `autocapitalize="none"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Submit stays enabled until sending starts; errors sit by their field, focus goes to the first. A checkbox or radio and its label are one hit target.
+- **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap` (`x mandatory`, slides `start`), not a JS swipe; a JS swipe gets `touch-action: pan-y`.
 - **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.
 
 ## 6. Accessibility

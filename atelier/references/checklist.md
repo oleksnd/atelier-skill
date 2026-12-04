@@ -36,7 +36,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Diagrams**: no line through a box or label, one connector language, arrowheads level and evenly spaced, labels ≥ 12 px on phones (`visual.md`, § 4).
 
-**Responsive** (375, 768, 1280, 1440, 1920): nothing overflows or is cut, mobile order as in `layout.md`, § 4, targets ≥ 44 px, input font ≥ 16 px, long words and real copy don't break the layout.
+**Responsive** (375, 768, 1280, 1440, 1920): nothing overflows or is cut, mobile order as in `layout.md`, § 4, targets ≥ 44 px, input font ≥ 16 px, the worst real content holds: the longest heading and name, a label a third longer (translation), a missing photo or role, 1 and 7+ items in a repeated block, a long email; also at 200 % zoom.
 
 **States and shifts**: buttons and links have hover, active, focus, disabled; forms have error, sending, success; images have size or `aspect-ratio` and `alt`; fonts have a tuned fallback; `scrollbar-gutter: stable`; bars are `fixed` (`build.md`, § 4–5).
 
