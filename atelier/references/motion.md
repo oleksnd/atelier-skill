@@ -19,6 +19,13 @@ For step 4. The page is alive in its first version, and stays complete and reada
 - One lead motion per screen; the rest smaller or still. Not the same float-in on every block.
 - Text being read never moves once arrived: no parallax on text, no custom cursors, no autoplaying carousels.
 - Loops take 2 s or more per cycle, pause off screen (`IntersectionObserver` → `animation-play-state: paused`), and anything over 5 s gets a pause control or stops after a few cycles.
+- **Ambient loops** (float, sway, breathing, a slow turn) are quiet and seamless:
+  - small: float 4–8 px, sway 1–3°, scale up to 1.03; 3–8 s per cycle;
+  - the last keyframe equals the first (`0%, 100%`) or the loop runs `alternate`; `ease-in-out` for anything that turns back, so it slows at the ends; `linear` only for constant rotation and marquees (content duplicated, shifted exactly `-50%`). No spring or bounce in a loop: nothing pushed it;
+  - sway pivots at the physical hinge (`transform-origin: top center` for something hanging, `bottom center` for something growing);
+  - several loopers never move in step: durations that aren't multiples (5.2 s, 6.8 s) and negative `animation-delay`, which also starts them mid-cycle without a jump;
+  - the loop starts after the entrance, from its final pose, on a separate wrapper so the two `transform`s don't overwrite each other.
+- **Attention loops** (a hand that taps, an icon that nudges toward an action): first run after ~2.5 s, then every ~6 s; stop while the person interacts, resume only after the reset has finished.
 - Everything stays clickable while animating.
 
 **Frequency decides beyond the minimum:** hundreds of times a day (shortcuts, command palette) → no animation, keyboard actions never animate; tens (hover, list navigation) → 150–250 ms, one property; occasional (modal, drawer, toast) → the § 4 table; rare (hero, onboarding, success) → up to 800 ms, the only place for multi-step sequences. Name the purpose in one word (feedback, space, state, smoothness, explanation, delight); no purpose, no animation. Data people read or work with doesn't move for style.
@@ -89,6 +96,7 @@ Mostly: cut extra motion, run the rest in parallel, sequence only where order me
 3. **Uneven cascade**, gaps shrinking (0, 120, 200 ms). Product UI 30–80 ms steps, ~300 ms total; a landing hero 100–150 ms steps on 0.5–0.6 s entrances. Headline and first paragraph start together; in long lists only the first few cascade.
 4. **No cascade** on frequent UI (menus, tabs, list rows).
 5. A leaving element frees its space at once; swapping views is a crossfade. Exits are simultaneous, shorter, no reverse cascade. Re-triggering interrupts instead of stacking.
+6. **Direction follows the action**: Next / forward enters from the right and leaves left, Back the reverse; a leaving view keeps the direction it was sent with.
 
 Write the timeline before code:
 
@@ -130,6 +138,18 @@ Every animation has a `prefers-reduced-motion: reduce` variant meaning "fewer an
 .js .reveal[data-visible] { clip-path: inset(0 0 0 0); }
 @media (prefers-reduced-motion: reduce) { .js .reveal { clip-path: none; transition: none; } }
 ```
+
+**Ambient float and sway:**
+
+```css
+.float { animation: float var(--dur, 6s) ease-in-out var(--delay, 0s) infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.sway { transform-origin: top center; animation: sway 5s ease-in-out -2.5s infinite alternate; }
+@keyframes sway { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
+@media (prefers-reduced-motion: reduce) { .float, .sway { animation: none; } }
+```
+
+Give each looper its own `--dur` and negative `--delay`; the `-2.5s` on sway (half its cycle) starts it at rest, not with a jump.
 
 **Button:**
 
