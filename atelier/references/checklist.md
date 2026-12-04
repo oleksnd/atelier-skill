@@ -34,6 +34,8 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Color**: posture declared and held, accent only in the roles the posture names; contrast 4.5:1 text, 3:1 large text and controls; no gray text on color; text never `#000`; no framework default palette.
 
+**Diagrams**: no line through a box or label, one connector language, arrowheads level and evenly spaced, labels ≥ 12 px on phones (`visual.md`, § 4).
+
 **Responsive** (375, 768, 1280, 1440, 1920): nothing overflows or is cut, mobile order as in `layout.md`, § 4, targets ≥ 44 px, input font ≥ 16 px, long words and real copy don't break the layout.
 
 **States and shifts**: buttons and links have hover, active, focus, disabled; forms have error, sending, success; images have size or `aspect-ratio` and `alt`; fonts have a tuned fallback; `scrollbar-gutter: stable`; bars are `fixed` (`build.md`, § 4–5).
