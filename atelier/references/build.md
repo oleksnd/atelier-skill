@@ -83,60 +83,53 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - **Eight states**: default, hover, `:focus-visible`, `:active`, disabled, loading, error, success; hover and press values in `motion.md`, § 1. Disabled via `opacity: 0.55`, `cursor: not-allowed` and the attribute.
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
 - **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler; each state moves one step down the same neutral or accent scale (fill: rest → hover +1 → active +2; borders likewise). Solid neutrals by default; alpha only for overlays and shadows.
-- **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` and `autocapitalize="none"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Submit stays enabled until sending starts; errors sit by their field, focus goes to the first. A checkbox or radio and its label are one hit target.
+- **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` and `autocapitalize="none"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Labels, errors and submit: § 6.
 - **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap` (`x mandatory`, slides `start`), not a JS swipe; a JS swipe gets `touch-action: pan-y`.
 - **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.
 
 ## 6. Forms and modal forms
 
-**Inherit before drawing.** In an existing product find its own input, select, checkbox, radio, button and dialog (in code, or on the screen around the form) and copy their radius, border, height, type, label style and button pair; the form adds nothing the product doesn't already have. A field takes its radius from the product's fields, else from its cards and panels, never from pill buttons, chips, filters or tags: a pill marks an action, not a place to type, and a field must look unlike any button. One field style per form, never filled and outlined side by side. The submit is a copy of the product's main button (often the one that opened the form): same shape, fill, and a height from the product's own button sizes (the large one of the page, or the row-action one), never a new in-between size; both footer buttons share it; a swap, with fields in the button's shape and buttons in a new one, is the classic miss. Read fill versus stroke too: a product that separates things by gray fills, not borders, gets filled fields without a border, one fill step off the surface they sit on (light gray on white; on a gray card, white or the next step), so they stay visible. The product's values beat the numbers in § 5, except the floors: input font 16 px, targets 44 px, borders 3:1. The report names what was inherited and from where.
+**Inherit first** (`SKILL.md`, rule 11). Copy the product's own input, select, checkbox, radio, button and dialog: radius, border or fill, height, type, label style. A field never takes the shape of a pill button, chip or filter (a pill marks an action) and must look unlike any button: no field of the product → take it from its cards and rows. One field style per form. Fill versus stroke: a product that separates things by fills gets filled, borderless fields one fill step off their surface (light gray on white; white or the next step on a gray card). The submit copies the product's main button, often the one that opened the form, at one of the product's button heights; Cancel is its quiet button or a text link at the same height. The classic miss is the swap: fields in the button's shape, buttons in a new one. Product values beat § 5, except the floors: input font 16 px, targets 44 px, borders 3:1. The report says what was inherited from where.
 
-**The look of a good form** (SpaceX, Vercel, Ashby):
-- Quiet fields: a plain box in the product's field treatment (a thin border, or a light fill), the same for every field; only focus changes it. The one filled, colored thing is the submit.
-- The answer is the brightest text: labels small, regular weight, muted; typed values in the text color; placeholders paler still.
-- Air instead of lines: questions separated by space, not a card or box per field; at most one divider, between the form's header and its fields.
-- One left edge, widths on the grid (full or half), never ragged.
-- No decoration: no icons in fields unless they act or inform (show password, a phone flag, upload), no colored chips, no gradient or glowing buttons.
+**The look**: quiet fields, all alike, changed only by focus; the submit is the one filled, colored thing. Typed answers are the brightest text, labels small and muted, placeholders paler. Questions separated by air, not a box per field; at most one divider, under the form's header. One left edge, widths full or half. No decoration: icons in a field only when they act or inform (show password, phone flag, upload).
 
 **Control by the answer:**
 
 | The answer | Control |
 | --- | --- |
-| one of a few options | radio group: labels of 1–3 words flow in rows (24 px between options, 16 px between rows), sentence-long options stack one per row; on a phone all stack |
-| more than ~3 rows of options, or a known list (country, timezone) | `<select>` whose empty state reads "Choose…", never a blank box; a searchable combobox past ~15 |
+| one of a few options | radio group: 1–3-word labels flow in rows (24 px between options, 16 px between rows), sentence-long ones stack; on a phone all stack |
+| more than ~3 rows of options, or a known list (country) | `<select>` with "Choose…" when empty; a searchable combobox past ~15 |
 | several of a few | checkboxes |
-| yes or no, or a statement to confirm, applied on submit | one checkbox, never a lone radio (it can't be unticked); a switch only for a setting that applies at once |
-| free text with a format | input with `type`, `inputmode`, `autocomplete` |
+| yes or no, or a statement to confirm, applied on submit | one checkbox, never a lone radio (it can't be unticked); a switch only when it applies at once |
+| free text with a format | input with `type`, `inputmode`, `autocomplete`; a fixed part as prefix or suffix (`linkedin.com/in/`, `+39`, `$`, `@company.com`) |
+| two sentences or more | `<textarea>` tall enough to invite it |
 
-- A segmented control switches what is shown right now (a view, a period, a filter). For a form value it is the exception: 2–5 one-word parallel options (15 % · 20 % · 30 %), never yes or no, and only when the product's kit already has one.
-- A question the person must answer has no preselected radio (a default gets submitted unread); a setting with a safe common value does. Offer "None" or "Not sure" when it is a real answer: a radio can't be unset.
-- A document that can fill the form (a résumé, an invoice) is offered first, above the fields, as "Autofill from résumé".
-- Prefill only what is known for sure (the country from the locale, a signed-in email), always editable; consent to marketing is its own checkbox and starts unticked.
-- A fixed part of the value sits in the field as a prefix or suffix (`linkedin.com/in/`, the phone country code, `$`, `kg`, `@company.com`), so the person types only their part. An answer of two sentences or more gets a `<textarea>` tall enough to invite it, never a one-line input. A file field states format and size limit before the upload.
-- A follow-up question ("Region" after "Remote") appears under the option that needs it, aligned with its label: one simple field, never a block of them, never anything but a question.
+- A segmented control switches a view, period or filter. As a form value only for 2–5 one-word parallel options (15 % · 20 % · 30 %), never yes or no, and only if the product's kit has one.
+- No preselected answer to a question the person must answer (a default gets submitted unread); a setting with a safe value has one. "None" or "Not sure" when it is a real answer. Prefill only what is known for sure (country from the locale, a signed-in email); marketing consent is its own unticked checkbox.
+- A document that can fill the form (a résumé) is offered first: "Autofill from résumé". A file field states format and size limit before the upload.
+- A follow-up question ("Region" after "Remote") appears under the option that needs it, aligned with its label: one simple field with its own label.
 
 **Anatomy and rhythm:**
-- Every control has its own visible label; a group gets `<fieldset>` with `<legend>`, which is the question as a full sentence ("Will you need visa sponsorship?"), never a question in a loose `<p>` that a screen reader won't tie to the options. No label-less field tucked under another control.
-- One rhythm for every field, radio groups included: label → control 8 px, control → help or error 4–8 px, field → next field 24–32 px, question → its options 16 px, a radio question → the next 40–48 px, group → group 40 px or a divider. A control under 16 px from the next field is a bug.
-- Mark the minority: "(optional)" in the label when most fields are required, "(required)" when most are optional; one style per form, never in the placeholder or help.
-- A label names the thing ("Email"), no verb ("Enter your email"). Help (format, expected length: "Two sentences") sits in one place for the whole form, best between the label and the field, read before typing; an error takes its line, never pushes the field below, and carries an icon besides the color. A placeholder is a real example or nothing: "Type here…" is noise, and it never carries what the person must know.
-- Buttons: on a page, left-aligned under the fields, primary first, Cancel a text link; in a dialog, right-aligned (below); a sign-in, centered. The primary repeats the heading's verb ("Create schema" → "Create"). No reset button, no third action.
-- One column by default; two fields share a row only when both are short and belong together (first and last name, city and postcode), never more than two on a phone. Field width hints at answer length. No length limit on names and addresses. `autofocus` only where the form is the screen's whole job (a dialog, a sign-in, an app's create screen), never on a page where the form sits below content: it skips the context and jumps the page on a phone.
-- Radios and checkboxes are native inputs (`accent-color`, or styled on the input itself), the control to the left, top-aligned with the first line of a wrapping label; the whole row with its label is one 44 px target. Choosing never navigates. Every `<button>` in a form that doesn't send it has `type="button"`.
+- Every control has a visible label naming the thing ("Email", not "Enter your email"); a group is a `<fieldset>` whose `<legend>` is the question as a sentence, never a loose `<p>`.
+- One rhythm: label → field 8 px, field → help or error 4–8 px, field → field 24–32 px, question → options 16 px, question → question 40–48 px, group → group 40 px or a divider. A control under 16 px from the next field is a bug.
+- Mark the minority: "(optional)" when most fields are required, "(required)" when most are optional, never in placeholder or help.
+- Help (format, length: "Two sentences") sits in one place for the whole form, best between label and field; an error takes its line without pushing the layout and carries an icon besides the color. A placeholder is a real example or nothing, never "Type here…".
+- One column; two fields share a row only when short and related (first and last name, city and postcode), and never on a phone. Field width hints at answer length; no length limit on names and addresses.
+- Radios and checkboxes are native inputs (`accent-color` or styled on the input), control left and top-aligned with a wrapping label, the whole row one 44 px target; choosing never navigates. A `<button>` that doesn't send the form has `type="button"`.
+- Buttons: under a page form left-aligned, primary first; in a dialog right-aligned, primary last; a sign-in centered. The primary repeats the heading's verb ("Post a job" → "Post job"). No reset, no third action.
+- `autofocus` only where the form is the screen's whole job (a dialog, a sign-in, a create screen), never on a page with content above it.
 
-**Validation timing:**
-- An empty field is flagged only on submit; a format error when the person leaves a non-empty field; while they fix it, the error disappears the moment the value is right. Live while typing only for a password rule, a username check or a character count.
-- On submit: focus the first field with an error; a form taller than one screen also gets a summary at its top ("There is a problem", each error a link to its field, worded as at the field), focused instead. Errors show inside the form, never in a new dialog or an alert; a server's errors land at their fields and clear when the field changes.
-- While sending, fields and submit are locked and the button shows progress (§ 4); typed input survives a failed send and a reload (`sessionStorage`).
-- A long form splits into steps of fields that belong together, with progress shown and saved, or reveals fields only when an answer needs them.
+**Validation:**
+- Empty fields are flagged only on submit; a format error when the person leaves a non-empty field; the error goes the moment the value is right. Live only for a password rule, a username check, a character count.
+- Submit stays enabled: on submit focus the first error; a form taller than a screen also gets a summary at its top ("There is a problem", each error a link to its field, worded the same), focused instead. Errors stay in the form, never in a new dialog; server errors land at their fields and clear on change.
+- While sending, fields and submit lock and the button shows progress (§ 4); input survives a failed send and a reload (`sessionStorage`). A long form splits into steps with saved progress, or reveals fields only when an answer needs them.
 
-**Modal form** (`<dialog>` opened with `showModal()`, or the kit's dialog):
-- A dialog holds one short step started by the person: up to ~6 fields. Multi-step, long, or needing the page behind for reference → a page or a side sheet. One dialog at a time, never one opened from another.
-- Title in the words of the button that opened it ("Post a job"). Header (title, close button) / body / footer with actions; the body scrolls, header and footer stay: `max-height: calc(100dvh - 80px)`. One left edge for all three; padding and radius from the product's cards, 24–32 px padding if it has none.
-- Width 480 px for one column, 640 for two. Under 600 px: docked to the bottom, 16 px from the screen edges, above the keyboard when it opens; safe areas respected.
-- Footer: on wide screens primary last on the right, its label the title's verb ("Post job"), Cancel a quiet text button beside it; under 600 px full-width buttons stacked, primary above Cancel, never side by side. A form keeps a text Cancel even with the ×: an icon doesn't say the input will be lost. Primary stays enabled until sending starts (§ 5): an incomplete submit shows the errors, a gray button explains nothing.
-- Focus on open goes to the first field, or to the title (`tabindex="-1"`) when the body is longer than the screen; Tab stays inside, the page behind is inert and doesn't scroll (`overflow: hidden` on `html`; `scrollbar-gutter: stable` prevents the shift); Esc, Cancel and × close; focus returns to the trigger. A backdrop click never throws away typed input.
-- On success the dialog closes and the result is visible (the new item in the list, or a toast in the button's words); never a silent close.
+**Modal form** (`<dialog>` with `showModal()`, or the kit's dialog):
+- One short step the person started, up to ~6 fields; multi-step, long, or needing the page behind → a page or side sheet. Never a dialog from a dialog.
+- Title in the words of the button that opened it. Header (title, ×) / scrolling body / footer that stays: `max-height: calc(100dvh - 80px)`; one left edge; padding and radius of the product's cards (24–32 px padding if none).
+- Width 480 px, 640 for two columns. Under 600 px: docked to the bottom, 16 px from the edges, above the keyboard; footer buttons full width, primary above Cancel. A text Cancel stays beside the ×: an icon doesn't say the input will be lost.
+- Focus goes to the first field, or the title (`tabindex="-1"`) when the body is taller than the screen; Tab stays inside, the page behind is inert and still (`overflow: hidden` on `html`); Esc, Cancel and × close; focus returns to the trigger. A backdrop click never discards typed input.
+- On success it closes and the result shows (the new item in the list, or a toast in the button's words).
 
 ## 7. Accessibility
 
