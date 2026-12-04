@@ -87,14 +87,46 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap` (`x mandatory`, slides `start`), not a JS swipe; a JS swipe gets `touch-action: pan-y`.
 - **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.
 
-## 6. Accessibility
+## 6. Forms and modal forms
+
+**Inherit before drawing.** In an existing product find its own input, select, checkbox, radio, button and dialog (in code, or on the screen around the form) and copy their radius, border, height, type, label style and button pair; the form adds nothing the product doesn't already have. A field takes its radius from the product's fields, else from its cards and panels, never from pill chips, filters or tags. The product's values beat the numbers in § 5, except the floors: input font 16 px, targets 44 px, borders 3:1. The report names what was inherited and from where.
+
+**Control by the answer:**
+
+| The answer | Control |
+| --- | --- |
+| one of 2–5 short options | radio group, all options visible; preselect only a safe common answer |
+| one of 6+, or a known list (country, timezone) | `<select>`; a searchable combobox past ~15 |
+| several of a few | checkboxes |
+| yes or no that applies on submit | one checkbox; a switch only for a setting that applies at once |
+| free text with a format | input with `type`, `inputmode`, `autocomplete` |
+
+A segmented control switches what is shown right now (a view, a period, a filter); a value sent with the form is a radio group, unless the product's kit already uses segments for form values.
+
+**Anatomy and rhythm:**
+- Every control has its own visible label; a group gets `<fieldset>` with `<legend>`. No label-less field tucked under another control: a follow-up field ("Region" after "Remote") is a field with its own label and the same gap as the rest.
+- One rhythm for every field, radio groups included: label → control 8 px, control → help or error 4–8 px, field → next field 24 px, group → group 40 px or a divider. A control glued to the next field (under 16 px) is a bug.
+- Mark the minority: "(optional)" in the label when most fields are required, else an asterisk with its legend. Never in the placeholder.
+- Help sits in one place for the whole form; an error takes the help's slot, never pushes the field below.
+- One column by default; two fields share a row only when both are short and belong together (first and last name, city and postcode). Field width hints at answer length.
+- Radios and checkboxes are native inputs (`accent-color`, or styled on the input itself), inline when 2–3 short options, else stacked; each row a 44 px hit target with its label.
+
+**Modal form** (`<dialog>` opened with `showModal()`, or the kit's dialog):
+- Only for a short task in context, up to ~6 fields; longer is a page or a drawer.
+- Header (title naming the action, close button) / body / footer with actions. Body scrolls, header and footer stay: `max-height: calc(100dvh - 2 * var(--gutter))`. One left edge for all three; padding and radius from the product's cards, 24–32 px padding if it has none.
+- Width 480–560 px for one column, 640–720 for two. Under 640 px viewport: full width, docked to the bottom or full screen, safe areas respected.
+- Footer: primary last on the right, the title's verb ("Post a job" → "Post job"); Cancel quiet beside it. Primary stays enabled until sending starts (§ 5): an incomplete submit shows the errors, a gray button explains nothing.
+- Focus on open goes to the first field; Tab stays inside, the page behind is inert and doesn't scroll (`overflow: hidden` on `html`; `scrollbar-gutter: stable` prevents the shift); Esc and the close button close; focus returns to the trigger. A backdrop click doesn't throw away typed input.
+- On success the dialog closes and the result is visible (the new item in the list, or a toast in the button's words); never a silent close.
+
+## 7. Accessibility
 
 - Contrast: text ≥ 4.5:1, large (24 px, or 19 px bold) ≥ 3:1, buttons, icons and field borders ≥ 3:1.
 - A "Skip to content" link first in the tab order. One `h1`, headings in order, `<nav>`, `<main>`, `<footer>`, real lists and tables, `<button>` for actions, `<a>` for links.
 - `alt` says what the image shows that the text doesn't (decorative `alt=""`), `aria-label` on icon buttons.
 - Touch targets ≥ 44 × 44 px; everything works by keyboard, focus order matches visual order.
 
-## 7. UI kit: shadcn/ui by default
+## 8. UI kit: shadcn/ui by default
 
 A kit the project already uses, or one the user named, comes first. Otherwise default to **shadcn/ui** (MIT): its CLI copies component source into the project (`components/ui/`), on accessible primitives (Radix, or Base UI) with semantic CSS variables; docs index for agents at `ui.shadcn.com/llms.txt`.
 

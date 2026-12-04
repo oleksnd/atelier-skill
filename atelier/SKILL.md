@@ -14,7 +14,7 @@ Read a reference when a step reaches it, not all at once.
 | `references/layout.md` | page anatomy by the visitor's job, grid and sizes, hero layouts, section compositions, nav, footer | step 3 |
 | `references/visual.md` | type, color, surfaces, imagery, product UI in HTML, own direction, exhausted styles | step 3 |
 | `references/copy.md` | plain speech, drafting and fixing copy, fact sheet, voice, section moves, AI tells | step 1 and any text |
-| `references/build.md` | tokens, honest slots and forms, no layout shift, states, accessibility, UI kit | step 4, before markup; any form or control |
+| `references/build.md` | tokens, honest slots, no layout shift, states, forms and modal forms, accessibility, UI kit | step 4, before markup; any form or control |
 | `references/motion.md` | the living-page minimum, tools, curves, popovers, tooltips, toasts, drag, choreography, recipes | step 4; any hover, press or UI motion |
 | `references/checklist.md` | the floor and the pre-ship check | before code and before "done" |
 
@@ -58,7 +58,7 @@ Update it at every turn: anything the user says that could shape the design goes
 2. **Preferences** in the user's words: likes, dislikes, named styles, refusals.
 3. **References**: each one, what we take, what we do our way.
 4. **Competitors**: each one, what they do, where they are weak, what they have that we lack, how we beat them.
-5. **Mini design system**: background; colors with hex and roles; fonts with roles and sizes; radius, spacing, container; UI kit (`build.md`, § 7); imagery style; motion level. It becomes the tokens.
+5. **Mini design system**: background; colors with hex and roles; fonts with roles and sizes; radius, spacing, container; UI kit (`build.md`, § 8); imagery style; motion level. It becomes the tokens.
 6. **Decisions**: each key one marked "confirmed" or "our pick", with a few-word reason.
 7. **Notes**: anything else that matters for the design.
 
@@ -130,7 +130,7 @@ Check-ins matter most here: the first asks for the product and the one action if
 A refinement preserves, a redesign replaces: change only the named part.
 
 - **Critique** ("rate it", "what's wrong"): change nothing. Score 1–5: first screen, hierarchy, type, color, rhythm, copy, responsive, proof, motion. Top 5 problems: where, why it hurts, the fix. Ask what to fix.
-- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec; the project's tokens or `build.md`, § 1. Read `build.md`, § 3–6 and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines. A native mobile app keeps the same design rules, written in its platform's stack and conventions.
+- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec; the project's tokens or `build.md`, § 1. Read `build.md`, § 3–7 (forms and modals: § 6) and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines. A native mobile app keeps the same design rules, written in its platform's stack and conventions.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
 - **Bolder** ("boring"): one strong move with what's already there (`h1` up a size step, more accent area or the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
 - **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.
