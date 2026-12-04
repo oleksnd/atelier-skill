@@ -40,6 +40,8 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Forms**: fields, radios and buttons look like the product's own, not a new style; each control fits its answer (stacked radios for a short choice, segments for views); every field labeled, 24 px between fields, a follow-up field under its option; empty fields flagged only on submit, errors cleared as soon as fixed; a modal has a fixed header and footer, a text Cancel, scrolls in the body, traps and returns focus, closes on Esc, keeps submit enabled (`build.md`, § 6).
 
+**Consistency** (SKILL.md, rule 11): every button, field, card, chip and dialog matches its twin elsewhere in shape, radius, height, fill and type size; no new size between the existing ones; no role wearing another role's shape (a field shaped like a button).
+
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.
 
 **Motion**: alive on open (entrance, animated illustrations, states); one lead motion per screen, not one float-in everywhere; reading text still; durations and curves from `motion.md`. Interface: hover gated to mouse, press `scale(0.97)`, nothing from `scale(0)` or with `ease-in`, popovers from their trigger (modals centered), keyboard actions not animated, UI motion under 300 ms except modal, drawer, toast, exit faster than entry.
