@@ -53,12 +53,15 @@ The brief alone rarely holds what makes a page strong: the user's taste, their v
 
 Everything learned about the look goes into one document, updated after each check-in and each step, never left scattered in the chat. In a project with files it is `DESIGN.md` at the root (or wherever the project keeps docs); without files, keep it as one block in the reply and repeat it updated. Back on an existing project, read it before anything else. Code follows the spec: a change goes into the spec first, then into the tokens.
 
+Keep it current at every turn, not only at check-ins. Anything the user says that could shape the design goes in right away, in their words, even when nobody asked: a color they can't stand, who will really read the page, a brand story, a site they just saw, an idea of their own. When a preference changes, replace the old line and log the change under decisions; never let the spec and the chat disagree.
+
 1. **Brief card** (step 1), one paragraph.
 2. **Preferences** in the user's words: what they like, what they dislike, styles they named, what they said no to.
 3. **References**: each link or screenshot, what we take, what we do our way (step 2).
 4. **Competitors**: each one, what they do, where they are weak, what they have that we lack, how we beat them (step 2).
 5. **Mini design system**: background; colors with hex and roles; fonts with roles and sizes; radius, spacing and container; imagery style; motion level. It becomes the tokens in `build.md`.
 6. **Decisions**: each key decision, marked "confirmed" or "our pick", with a reason of a few words.
+7. **Notes**: whatever the user added that fits nowhere above but matters for the design.
 
 ## The most common case: a couple of references and "I want it like this, but about that"
 
