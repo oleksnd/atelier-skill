@@ -51,7 +51,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 - **Text on a photo** sits in a calm spot; if needed a 35–65 % gradient on the text side, never a muddy full veil; contrast 4.5:1.
 - **Requested illustrations** ("draw a car on the home page") are drawn: clean SVG or CSS in the page's palette and line weight, large, with a role (hero visual or signature) and always animated (`motion.md`, § 1).
 - **Never, unless asked**: a drawn object, plant, person or landscape bigger than an icon; a gradient block instead of an image; a row of identical icons for a quantity (write the number); illustration packs, mascots, 3D blobs, isometric scenes; stock faces as proof; text baked into an image; a drawn browser or OS window with traffic lights.
-- **Icons**: only where they speed recognition, at text size; one library, one stroke, one size, `currentColor`, no colored circles, no emoji. **Logos**: only the user's own and clients who may be shown. **Video**: `autoplay muted loop playsinline` with a `poster`.
+- **Icons**: only where they speed recognition, at text size, stroke matched to the text weight beside them; one library, one stroke, one size, `currentColor`, no colored circles, no emoji. **Logos**: only the user's own and clients who may be shown. **Video**: `autoplay muted loop playsinline` with a `poster`.
 
 ## 5. Product built in HTML
 

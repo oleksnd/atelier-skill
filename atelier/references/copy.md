@@ -170,6 +170,8 @@ One tell proves little; slop is the sum. Fix content tells first (nothing checka
 - **Over-correction**: no dashes → a drumbeat of short sentences (vary, join with "and", "so", a comma); no "not X but Y" → "instead of" (count together); no hype → calm virtue words; "be specific" → invented numbers; "add personality" → a joke per section.
 - **Not tells, leave alone**: perfect grammar, plain "is", a lone transition, a true "no card needed", a proven narrow superlative, a deliberate refrain, copy the client wrote, selling on facts.
 
+**Typesetting in any language**: typographic quotes, the … character instead of three dots, a non-breaking space inside glued terms (10&nbsp;MB, ⌘&nbsp;K, product names), numerals for counts, one currency format per page (0 or 2 decimals, never mixed).
+
 ## 9. Russian-language pages
 
 - No em dash even where grammar puts one: rebuild with a verb, comma or full stop («Пекарня — с 7:30» → «Пекарня открывается в 7:30», «Доставка — бесплатно» → «Доставка бесплатная»). Ranges keep the short dash («10–12», «пн–пт»).

@@ -43,7 +43,7 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 - Widths `100%`, never `100vw`; clip with `overflow-x: clip`, not `hidden` (it breaks `sticky`).
 - Image grid tracks `minmax(0, 1fr)`; large headings `overflow-wrap: break-word; min-width: 0`. Section heights in `svh` (`layout.md`, § 3).
 - Page colors reach the details: `::selection`, `caret-color`, `accent-color`, the focus ring, `text-underline-offset`.
-- `<title>`, description, favicon and `apple-touch-icon`, `lang` on `<html>`, `theme-color` matching the header.
+- `<title>`, description, favicon and `apple-touch-icon`, `lang` on `<html>`, `theme-color` matching the header; `color-scheme: dark` on `<html>` for a requested dark theme. Sections reached by anchor get `scroll-margin-top` equal to the sticky nav height.
 - **Social card**: `og:title`, `og:description`, `og:image` (absolute, 1200 × 630), `og:url` = `canonical`, `twitter:card` = `summary_large_image`; all say the same thing. JSON-LD only about what's on the page, never invented ratings, reviews, prices or company details.
 - Fixed elements respect `env(safe-area-inset-*)`; `z-index` only from the token scale.
 
@@ -81,12 +81,15 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - **One filled primary button** per section; a second is outlined or text and goes elsewhere. Height 44–52 px, fields match the neighboring button. Button and main-link labels never wrap at 320–1920.
 - **Eight states**: default, hover, `:focus-visible`, `:active`, disabled, loading, error, success. Disabled via `opacity: 0.55`, `cursor: not-allowed` and the attribute.
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
-- **Inputs**: font ≥ 16 px (else iOS zooms), height 48–56 px.
+- **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler.
+- **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Submit stays enabled until sending starts; errors sit by their field, focus goes to the first. A checkbox or radio and its label are one hit target.
+- **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback.
+- **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.
 
 ## 6. Accessibility
 
 - Contrast: text ≥ 4.5:1, large (24 px, or 19 px bold) ≥ 3:1, buttons, icons and field borders ≥ 3:1.
-- One `h1`, headings in order, `<nav>`, `<main>`, `<footer>`, real lists and tables, `<button>` for actions, `<a>` for links.
+- A "Skip to content" link first in the tab order. One `h1`, headings in order, `<nav>`, `<main>`, `<footer>`, real lists and tables, `<button>` for actions, `<a>` for links.
 - Meaningful `alt` (decorative `alt=""`), `aria-label` on icon buttons.
 - Touch targets ≥ 44 × 44 px; everything works by keyboard, focus order matches visual order.
 
