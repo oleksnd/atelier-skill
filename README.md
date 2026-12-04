@@ -1,6 +1,6 @@
 # atelier-skill
 
-**Atelier** is a skill for Claude (and other AI assistants) that turns a brief and a few references into a website or landing page that looks designer-made on the first try. No Figma needed: a written design spec takes the place of the mockup, and the code is production-ready from the start.
+**Atelier** is a skill for Claude (and other AI assistants) that turns a brief and a few references into an interface that looks designer-made (a landing page, website, web app, admin panel, dashboard or mobile screen) on the first try. No Figma needed: a written design spec takes the place of the mockup, and the code is production-ready from the start.
 
 ## Contents
 

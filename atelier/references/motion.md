@@ -33,6 +33,8 @@ For step 4. The page is alive in its first version, and stays complete and reada
 | Programmatic control | Web Animations API (`element.animate()`) |
 | Springs, layout and exit animations, gestures | Motion, only if the project has it or the user agreed |
 
+In Motion before 14.2, `x` / `y` / `scale` run on the main thread and drop frames under load: animate a `transform` string instead.
+
 No library for a fade. A drawer, dropdown or toast is an accessible component from the project's stack, not a bare `<div>`.
 
 ## 3. Properties
@@ -64,12 +66,16 @@ Entering or leaving: ease-out. Moving or morphing on screen: ease-in-out. Hover 
 | Modal, drawer | 200–500 ms |
 | Hero entrance, explanatory animation | 400–800 ms |
 
-Other UI stays under 300 ms. Exit is 60–75 % of entry. Slow where the person decides (hold to confirm), fast where the system answers. A spring (bounce 0.1–0.3, usually none) only for momentum drags, interruptible gestures and cursor-following.
+Other UI stays under 300 ms. Exit is 60–75 % of entry. Slow where the person decides (hold to confirm), fast where the system answers. A spring only for momentum drags, interruptible gestures and cursor-following (`{ type: "spring", duration: 0.5, bounce: 0.2 }`, bounce 0.1–0.3 or none): it keeps its velocity when interrupted, where keyframes restart from zero.
 
 ## 5. Feedback and details
 
 - One hover signal per element, on the container; images don't zoom.
-- Tooltips wait 800–1000 ms on hover, 0 on focus; once one is open, neighbors open instantly without animation.
+- **Popovers, menus, tooltips** enter from `scale(0.95–0.97)` plus `opacity: 0`, with `transform-origin` from the kit (Base UI `var(--transform-origin)`, Radix `var(--radix-popover-content-transform-origin)`) or the trigger's side. Tooltips wait 800–1000 ms on hover, 0 on focus; once one is open, neighbors open instantly without animation.
+- **Mount without JS state**: `@starting-style { opacity: 0; transform: translateY(8px); }` inside the rule replaces the `useEffect` → `mounted` flag.
+- **Toasts** enter and leave from the same edge (`translateY(100%)`); their timers pause on hover and while the tab is hidden (`visibilitychange`); a pseudo-element fills the gaps in a stack so hover isn't lost between toasts.
+- **clip-path patterns**: tabs whose active color slides (a duplicate list styled active, clipped to the active tab, the clip animated); hold to confirm (an overlay from `inset(0 100% 0 0)` to `inset(0)` over 2 s linear on `:active`, back in 200 ms ease-out); a before/after slider (the top image clipped at the drag position).
+- **Drag**: the element follows the pointer 1:1 with no transition, captures the pointer (`setPointerCapture`) and ignores extra touches once started; release dismisses on distance or on speed (over ~0.11 px/ms, a flick is enough) and animates on from the current position; past an edge it slows with friction instead of hitting a wall.
 - Rapidly repeated things (toasts, toggles) use transitions, not keyframes, so they pick up from the current position.
 - Exit the way you entered. A crossfade that won't settle gets `filter: blur(2px)` during the swap.
 - Animation is never the only signal of a state: text and color change too.
