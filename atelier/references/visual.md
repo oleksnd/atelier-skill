@@ -8,7 +8,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 - **At most three contrasting weights** (400 and 700, or 300 and 800); 500 and 600 beside 400 read as indecision.
 - **Choose by the product's character**, not the niche's first association: a "creative" brief is not automatically serif plus neutral sans.
 - **Line height falls as size grows**, always unitless (`%` and px inherit as a fixed height): poster `h1` 0.9–1.0, large headings 1.0–1.15, `h3` 1.2–1.3, body 1.5–1.65, small text 1.4–1.5, one-line controls (buttons, nav, tags) 1–1.2. Large x-height or longer lines take the upper end. Headings get width in `ch` on the element (`h1` ~20ch, `h2` ~30ch).
-- **Tracking** in `em`, never px: large headings −0.02…−0.04em (narrow bold 0…−0.015em), body 0, text under 14 px and light weights (300 and below) under 24 px +0.01…0.02em, all caps +0.05…0.1em (caps only where justified, such as the mark or an abbreviation).
+- **Tracking** in `em`, never px: large headings −0.02…−0.04em (narrow bold 0…−0.015em), body 0, text under 14 px, light weights (300 and below) under 24 px and light text on dark +0.01…0.02em, all caps +0.05…0.1em (caps only where justified, such as the mark or an abbreviation).
 - **Body** from 16 px, 45–65ch per line (`max-width: 65ch`); `text-wrap: balance` on headings, `pretty` on paragraphs; `font-synthesis: none`. Captions and labels in sentence case, no tracked caps.
 - **The mark** in nav and footer may use another font: a mark in the body font at 600 reads as "no brand".
 
