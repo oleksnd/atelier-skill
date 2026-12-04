@@ -68,7 +68,7 @@ Update it at every turn: anything the user says that could shape the design goes
 
 - **Visitor**: who, from where (ad, search, referral), what they already know.
 - **One target action**, real (a working form, a button with a clear result), never "learn more".
-- **Surface type** sets the range: *selling* (landing, promo, pricing) any hero and the full motion layer; *working* (dashboard, calculator, booking) no hero entrance, motion only for feedback and state; *reading* (article, docs) a masthead, never a full-screen hero, body at 65ch; *showcase* (portfolio) the work is the largest thing on each screen.
+- **Surface type** sets how bold you can be: *selling* (landing, promo, pricing) bold, any hero, the full motion layer; *working* (dashboard, calculator, booking) no hero entrance, motion only for feedback and state; *reading* (article, docs) a masthead, never a full-screen hero, body at 65ch; *showcase* (portfolio) the work is largest on each screen.
 - **What the visitor must believe** and **what proof exists**.
 - **Fact sheet** (`copy.md`, § 1).
 - **Constraints**: brand guide, colors, fonts, stack, languages (check Cyrillic font support now), what not to do.
@@ -131,7 +131,7 @@ A refinement preserves, a redesign replaces: change only the named part.
 
 - **Critique** ("rate it", "what's wrong"): change nothing. Score 1–5: first screen, hierarchy, type, color, rhythm, copy, responsive, proof, motion. Top 5 problems: where, why it hurts, the fix. Ask what to fix.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
-- **Bolder** ("boring"): strengthen one part with what's already there (`h1` up a size step, more accent area, the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
+- **Bolder** ("boring"): one strong move with what's already there (`h1` up a size step, more accent area or the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
 - **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.
 - **Copy**: `copy.md`, "No copy yet, or raw copy". Facts and promises change only with the user's yes.
 - **Motion** ("bring it to life", "janky"): `motion.md`. States and animated illustrations are required; beyond them, "no animation here" can be the answer.
