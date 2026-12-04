@@ -68,7 +68,7 @@ Update it at every turn: anything the user says that could shape the design goes
 
 - **Visitor**: who, from where (ad, search, referral), what they already know.
 - **One target action**, real (a working form, a button with a clear result), never "learn more".
-- **Surface type**, it sets how bold you can be: *selling* (landing, promo, pricing) bold; *working* (dashboard, calculator, booking) clarity over effects; *reading* (article, docs) comfort first, no full-screen hero; *showcase* (portfolio) the work leads.
+- **Surface type** sets the range: *selling* (landing, promo, pricing) any hero and the full motion layer; *working* (dashboard, calculator, booking) no hero entrance, motion only for feedback and state; *reading* (article, docs) a masthead, never a full-screen hero, body at 65ch; *showcase* (portfolio) the work is the largest thing on each screen.
 - **What the visitor must believe** and **what proof exists**.
 - **Fact sheet** (`copy.md`, § 1).
 - **Constraints**: brand guide, colors, fonts, stack, languages (check Cyrillic font support now), what not to do.
@@ -100,7 +100,7 @@ Read `layout.md` and `visual.md`, then write into the spec:
 
 7. **Tokens**: the `build.md` template with no blanks.
 
-**Score the plan** 1–5 on position, hierarchy, execution, specificity, restraint, variety; below 3, redo. Name the weakest axis and the fix. **Mirror test:** would a neighboring request in the niche get the same plan? Then change one decision and say which. On a thin brief, name the obvious page for the niche to yourself first and move away from it.
+**Test the plan**, pass or fail: each row holds a brief fact; each screen has one first thing; no composition twice in a row; one signature, one accent. Fix fails before code. **Mirror test:** would a neighboring request in the niche get the same plan? Then change one decision and say which.
 
 ### Step 4. Build
 
@@ -110,12 +110,12 @@ Order: tokens → grid and container → first screen → other sections → hov
 
 - **First screen**: in 5 seconds, what this is, for whom, what to do; `h1`, its line and the main button visible at 1280 × 800, with visual proof beside them.
 - **Sections as an argument**, each answering the next doubt (`copy.md`, § 3). Dense alternates with quiet, no composition twice in a row, gaps vary.
-- **Hold the level to the footer**: the second half is as dense and precise as the first screen, not three icon cards.
+- **Hold the level to the footer**: every section below the fold has mass (`layout.md`, § 2), not three icon cards.
 - **Existing project**: its framework, tokens and components; never a second system beside them.
 
 ### Step 5. Check
 
-Go through `checklist.md` in full. If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side. Fix, then recheck the affected items.
+Go through `checklist.md` in full. If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
 
 ### Step 6. Report
 
@@ -123,7 +123,7 @@ Go through `checklist.md` in full. If you can see the result, look at 375, 768, 
 
 ## Short request ("make it beautiful")
 
-Check-ins matter most here: the first asks for the product and the one action if missing. Then the same steps, compressed: a 5–7 line spec, strong picks the user can steer with a few words, copy on whatever facts exist with slots for the rest, the full check, and a report listing every decision you made for them.
+Check-ins matter most here: the first asks for the product and the one action if missing. Then the same steps, compressed: a 5–7 line spec, picks the user can steer with a few words, copy on whatever facts exist with slots for the rest, the full check, and a report listing every decision you made for them.
 
 ## Edit modes
 
@@ -131,8 +131,8 @@ A refinement preserves, a redesign replaces: change only the named part.
 
 - **Critique** ("rate it", "what's wrong"): change nothing. Score 1–5: first screen, hierarchy, type, color, rhythm, copy, responsive, proof, motion. Top 5 problems: where, why it hurts, the fix. Ask what to fix.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
-- **Bolder** ("boring"): strengthen one part with what's already there (bigger type, more color area, one strong move), no new fonts, colors or effects without asking; then quiet the neighbors.
-- **Quieter** ("overloaded"): drop effects, lower saturation, add air, keep one accent.
+- **Bolder** ("boring"): strengthen one part with what's already there (`h1` up a size step, more accent area, the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
+- **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.
 - **Copy**: `copy.md`, "No copy yet, or raw copy". Facts and promises change only with the user's yes.
 - **Motion** ("bring it to life", "janky"): `motion.md`. States and animated illustrations are required; beyond them, "no animation here" can be the answer.
 

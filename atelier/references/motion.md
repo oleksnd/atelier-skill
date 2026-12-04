@@ -8,7 +8,7 @@ For step 4. The page is alive in its first version, and stays complete and reada
 
 1. **Every interactive element responds** (buttons, links, nav items, clickable cards, tabs, toggles, fields, sliders, accordions, store badges):
    - **hover**, mouse only (`@media (hover: hover) and (pointer: fine)`): a visible change of color, background, underline, border or a small lift, 150–250 ms;
-   - **`:focus-visible`**: a clear accent ring, instant, never removed;
+   - **`:focus-visible`**: a 2 px accent outline, 2 px offset, instant, never removed;
    - **`:active`**: `scale(0.97)` (0.95–0.98) or a darker fill, 100–160 ms, so a press is felt on touch;
    - disabled, loading, error, success where they apply (`build.md`, § 5).
 2. **Every illustration the page has moves.** A requested one gets motion that fits the object (wheels turn, the car rolls in, steam rises) and the lead motion on its screen. Mockups, diagrams, hero visuals, bento tiles and decorative graphics get a short loop showing one thing (a row arriving, a value rolling, a cursor pressing, a chart drawing), a reveal on entry or a hover reaction. The motion has a cause, never random wobble. Photos stay still. **Never add a visual just to animate it**: with no illustrations, states and the entrance are enough.
@@ -18,10 +18,10 @@ For step 4. The page is alive in its first version, and stays complete and reada
 **Limits:**
 - One lead motion per screen; the rest smaller or still. Not the same float-in on every block.
 - Text being read never moves once arrived: no parallax on text, no custom cursors, no autoplaying carousels.
-- Loops are slow, pause off screen (`IntersectionObserver` → `animation-play-state: paused`), and anything over 5 s gets a pause control or stops after a few cycles.
+- Loops take 2 s or more per cycle, pause off screen (`IntersectionObserver` → `animation-play-state: paused`), and anything over 5 s gets a pause control or stops after a few cycles.
 - Everything stays clickable while animating.
 
-**Frequency decides beyond the minimum:** hundreds of times a day (shortcuts, command palette) → no animation, keyboard actions never animate; tens (hover, list navigation) → quick and subtle; occasional (modal, drawer, toast) → standard; rare (hero, onboarding, success) → this is where delight lives. Name the purpose in one word (feedback, space, state, smoothness, explanation, delight); no purpose, no animation. Data people read or work with doesn't move for style.
+**Frequency decides beyond the minimum:** hundreds of times a day (shortcuts, command palette) → no animation, keyboard actions never animate; tens (hover, list navigation) → 150–250 ms, one property; occasional (modal, drawer, toast) → the § 4 table; rare (hero, onboarding, success) → up to 800 ms, the only place for multi-step sequences. Name the purpose in one word (feedback, space, state, smoothness, explanation, delight); no purpose, no animation. Data people read or work with doesn't move for style.
 
 ## 2. Tool: the simplest that works
 

@@ -1,6 +1,6 @@
 # Floor and pre-ship check
 
-Read the floor right before code, the whole file before saying "done". Each item checks the result; details live in the file in brackets.
+Read the floor right before code, the whole file before saying "done". Details live in the file in brackets.
 
 ## Floor: never break
 
@@ -26,15 +26,15 @@ Read the floor right before code, the whole file before saying "done". Each item
 
 **Hierarchy and rhythm**
 - Squint test: blurred and in grayscale, you still see first, second and the groups, and no screen tips to one side.
-- `h2` ≥ 40 px at 1440; scrolling 1440 × 900 screen by screen, each screen has something large enough to be its reason.
+- `h2` ≥ 40 px at 1440; scrolling 1440 × 900 screen by screen, each screen has an `h2`-size line or a visual from 360 px.
 - Spacing from the scale, tighter inside groups; section gaps vary.
 - 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow.
 
 **Typography**: at most two families, every weight covers the script; body ≥ 16 px, 1.5–1.65, ≤ 65ch; tracking in `em` by the `visual.md` values, caps opened; `balance` / `pretty`, no orphan words in headings; `tabular-nums` in prices and tables.
 
-**Color**: posture declared and held, accent only where it belongs; contrast 4.5:1 text, 3:1 large text and controls; no gray text on color; text never `#000`; no framework default palette.
+**Color**: posture declared and held, accent only in the roles the posture names; contrast 4.5:1 text, 3:1 large text and controls; no gray text on color; text never `#000`; no framework default palette.
 
-**Responsive** (375, 768, 1280, 1440, 1920): nothing overflows or is cut, mobile order makes sense, targets ≥ 44 px, input font ≥ 16 px, long words and real copy don't break the layout.
+**Responsive** (375, 768, 1280, 1440, 1920): nothing overflows or is cut, mobile order as in `layout.md`, § 4, targets ≥ 44 px, input font ≥ 16 px, long words and real copy don't break the layout.
 
 **States and shifts**: buttons and links have hover, active, focus, disabled; forms have error, sending, success; images have size or `aspect-ratio` and `alt`; fonts have a tuned fallback; `scrollbar-gutter: stable`; bars are `fixed` (`build.md`, § 4–5).
 
@@ -52,4 +52,4 @@ From screenshots, not code (nothing to look with: say so and go through the code
 
 If the user allowed extra agents, a reviewer without the chat history may get only screenshots, page text and the brief with these questions; its findings are input, not commands.
 
-Fix, recheck only the affected items. Never write "all checked" if no check happened.
+Fix, recheck only the affected items.

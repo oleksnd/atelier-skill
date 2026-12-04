@@ -1,6 +1,6 @@
 # Layout: anatomy, grid, first screen, sections
 
-For step 3. Content first, composition second: a section is one piece of real content shown at its best.
+For step 3. Content first, composition second: pick the section's real content, then the composition that shows it largest.
 
 ## 1. Anatomy by the visitor's job
 
@@ -26,7 +26,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 ## 2. Canvas and sizes (at 1440 × 900)
 
 - **Container** 1440 px, 64 px margins, content 1312. At 1920 only margins grow.
-- **12 columns**, 32 px gutter: 1 col 80, 4 cols 416, 6 cols 640, 8 cols 864. Left edges align from nav to footer; each screen's elements start on 3–4 shared vertical lines at most (a break in them reads as a new section), items in a row share a top edge or baseline. Nothing sits where it happened to land; optical fixes of 1–2 px where the eye beats geometry (a play triangle, a round icon, an opening quote hung into the margin).
+- **12 columns**, 32 px gutter: 1 col 80, 4 cols 416, 6 cols 640, 8 cols 864. Left edges align from nav to footer; each screen's elements start on 3–4 shared vertical lines at most (a break in them reads as a new section), items in a row share a top edge or baseline. Optical fixes of 1–2 px where the eye beats geometry (a play triangle, a round icon, an opening quote hung into the margin).
 - The section's outer element owns background and vertical padding; the inner `.container` owns width and `padding-inline`.
 
 | Role | Size at 1440 |
@@ -40,13 +40,13 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 
 - `h1` ≈ 1.5× `h2`, `h2` ≈ 2× `h3`. Below the first screen at most four sizes (`h2`, `h3`, body, caption); separate subheads, buttons and labels by weight and color. Nothing under 13 px in the first screen.
 - **Different clearly or identical**: neighboring levels differ by size ×1.2 or more, a weight jump of 300 or a text-color step (main vs muted), or they are made the same. A near-miss (17 vs 18 px, gaps of 24 and 32 side by side, two close grays) reads as a mistake. The same role looks identical everywhere (cards, buttons, captions, links; links in running text underlined).
-- **Chrome recedes**: what orients (nav links, footer links, breadcrumbs, meta, icons) sits a step quieter than the content, in muted color and smaller size; only the mark and the action word stay strong. Nothing competes for attention it hasn't earned.
+- **Chrome recedes**: what orients (nav links, footer links, breadcrumbs, meta, icons) sits a step quieter than the content, in muted color and smaller size; only the mark and the action word stay strong.
 - **Focal point by exception**: in a group of like items the one to see first breaks exactly one property (size, fill, color, position). One exception per group, otherwise nothing leads.
 - Heading to its line 16–24 px; heading block to content 48–64; card padding 32–40.
 - **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. The gap between groups is at least 2× the gap inside them; a label or caption sits closer to its own thing than to the next (8 px to its field, 24+ to the next). Spacing outweighs color and shape, so fix grouping with gaps first; more above a heading than below.
 - **Between sections** mix 120, 144 and 176 px (64 where a requested colored background changes). Cure emptiness with mass, not smaller gaps.
 - **Fluid, not jumps**: sizes and large gaps glide by `clamp()` between their 375 and 1440 values. Large things shrink most, small ones not at all: at 375 section gaps are about half (64–96) and heading-to-content gaps about two thirds, while gaps of 16 px and under, body and captions stay the same; headings shrink so the size ratio between levels drops from ~1.33 to ~1.2.
-- **6–9 sections** with hero and footer, 5 on a thin brief, no fewer; about 80 words per screen.
+- **6–9 sections** with hero and footer, 5 on a thin brief, no fewer.
 
 **Section rules**
 - **Heading block**: `h2` up to six words, at most one lead line, on columns 1–6/1–7, or split (heading 1–5, line 7–12, baselines aligned). Centered only over a symmetric body, and less often than left.
@@ -67,7 +67,7 @@ Choose by the visitor's job and vary between projects. Text left / image right /
 | **Banner** | 50–60 % | the first section shows above the fold; directories, docs, utilities |
 | **Ledge** | full | a tall field on top, headline on the bottom edge |
 | **Corridor** | full | one central column up to 44ch, larger headline |
-| **Poster** | 92–100svh | full-width photo or canvas from the top under a transparent nav; text in the calmest spot |
+| **Poster** | 92–100svh | full-width photo or canvas from the top under a transparent nav; text on its area with least detail |
 | **Depth** | full | giant letters behind a cut-out object, headline and button at the bottom |
 | **Counter** | full | the action is the visual: subscribe field with the latest issue, slots, purchase block |
 | **Contents** | full | the content is the visual: lineup, menu, episodes, small headline on top |
@@ -77,7 +77,7 @@ Choose by the visitor's job and vary between projects. Text left / image right /
 - **The visual is large**: 6–7 cols and from 60 % height (520 px at 900), or a vertical object at 75 % across 4–5 cols. Text and visual centers within 60 px, 48–120 px apart. No visual: headline 84 px+ across 8–12 cols, or Banner with the first section before 640 px.
 - **Headline length**: up to 20 characters at full size, line height 0.9–1.0; 21–50 normal large; 51–90 smaller or broken by meaning (check at 375); over 90 rewrite. Under it one line of 12–25 words, one main button, an optional quiet second.
 - No strip of numbers or badges at the bottom of the first screen, no rule under it.
-- **Signature**: one memorable thing, the strongest real thing from the brief at its best (the place, the product at work, the price huge because it is the offer, a control you can touch), on the first screen.
+- **Signature**: one memorable thing, the strongest real thing from the brief, the largest element on the first screen (the place, the product at work, the price huge because it is the offer, a control you can touch), on the first screen.
 - **Nav over hero**: the hero background runs under a borderless nav to the top; a sticky nav gains a backing once scrolling starts, and text never shows through the links.
 
 ## 4. Section compositions
@@ -87,7 +87,7 @@ Use 3–6 per page, never the same twice in a row; dense (grid, table, bento, li
 1. **Split**: text beside a visual on cols 6–12 or 7–12, from 440 px, 4:3–4:5. Switch sides at most once; two splits differ in proportion (5/7, 4/8, 6/6). No zigzag.
 2. **Showcase**: a heading, one visual across 12 cols, 16:9–21:9, from 560 px; below at most two smaller (8+4, 7+5), never three equal.
 3. **Grid**: 3–4 items (or 2 × 2), each with a photo, large number or prominent heading and one line; equal height from 240 px. No empty frames, stock faces or icons in circles.
-4. **Bento**: 4–6 tiles of different sizes (8+4 over 4+4+4), rows 280–360 px, two or more with a visual, one clearly main.
+4. **Bento**: 4–6 tiles of different sizes (8+4 over 4+4+4), rows 280–360 px, two or more with a visual, the 8-col tile is the main one.
 5. **Rows**: 3–5 full-width rows on thin lines, 72–120 px; heading 1–5, line or number 6–12. FAQ, pricing, timelines.
 6. **Table**: full width, 4–5 rows of 56–72 px, `tabular-nums`, name column one weight bolder, horizontal lines only.
 7. **Numbers**: 3–4 real numbers from the brief, large, with unit and caption, vertical dividers.

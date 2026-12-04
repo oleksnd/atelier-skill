@@ -61,7 +61,7 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 
 - **A link without an address** points to the nearest section (`#menu`), the report names the address needed; never `href="#"`.
 - **A section without content**: heading, one line on what will be there, one slot. Or merge it.
-- **A form without an endpoint never fakes success**: `<form data-endpoint="" novalidate>`, every field with a `<label>`, the right `type` and `autocomplete`, a reserved error line with `aria-live="polite"`. On submit: `preventDefault`, `checkValidity()`; on error, `aria-invalid`, a clear message and focus on the field. Empty endpoint: "Nothing was sent: the form isn't connected yet". Otherwise `fetch` POST and an honest success or error ("Couldn't send. Please try again in a minute"). No "Thank you!" without a request.
+- **A form without an endpoint never fakes success**: `<form data-endpoint="" novalidate>`, every field with a `<label>`, the right `type` and `autocomplete`, a reserved error line with `aria-live="polite"`. On submit: `preventDefault`, `checkValidity()`; on error, `aria-invalid`, a message naming the field and what to enter, focus on it. Empty endpoint: "Nothing was sent: the form isn't connected yet". Otherwise `fetch` POST and an honest success or error ("Couldn't send. Please try again in a minute"). No "Thank you!" without a request.
 - **Reveal on scroll** hides elements only under a `.js` class set in `<head>` (`document.documentElement.classList.add('js')`), shows them once via `IntersectionObserver`, and under reduced motion puts them in the final state. Without JS everything is visible.
 
 ## 4. No layout shift
@@ -90,7 +90,7 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 - Contrast: text ≥ 4.5:1, large (24 px, or 19 px bold) ≥ 3:1, buttons, icons and field borders ≥ 3:1.
 - A "Skip to content" link first in the tab order. One `h1`, headings in order, `<nav>`, `<main>`, `<footer>`, real lists and tables, `<button>` for actions, `<a>` for links.
-- Meaningful `alt` (decorative `alt=""`), `aria-label` on icon buttons.
+- `alt` says what the image shows that the text doesn't (decorative `alt=""`), `aria-label` on icon buttons.
 - Touch targets ≥ 44 × 44 px; everything works by keyboard, focus order matches visual order.
 
 ## 7. UI kit: shadcn/ui by default
