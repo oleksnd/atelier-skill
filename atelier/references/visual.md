@@ -4,7 +4,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 
 ## 1. Type
 
-- **At most two families** with roles (headings, text), close in x-height and letter shape (round geometric with condensed square jars) so mixed lines don't jump; a third only for one role (the mark, a big number, code). Prices and timers need `tabular-nums`, not a monospace font.
+- **At most two families** with roles (headings, text), close in x-height and letter shape (round geometric with condensed square jars) so mixed lines don't jump; a third only for one role (the mark, a big number, code); mono beside text set ~0.9em, since it reads larger. Prices and timers need `tabular-nums`, not a monospace font.
 - **At most three contrasting weights** (400 and 700, or 300 and 800); 500 and 600 beside 400 read as indecision.
 - **Choose by the product's character**, not the niche's first association: a "creative" brief is not automatically serif plus neutral sans.
 - **Line height falls as size grows**, always unitless (`%` and px inherit as a fixed height): poster `h1` 0.9–1.0, large headings 1.0–1.15, `h3` 1.2–1.3, body 1.5–1.65, small text 1.4–1.5, one-line controls (buttons, nav, tags) 1–1.2. Large x-height or longer lines take the upper end. Headings get width in `ch` on the element (`h1` ~20ch, `h2` ~30ch).
@@ -28,7 +28,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 
 Only when colored backgrounds or a bold style are asked: *Confident* (one saturated color on 30–60 % of the area as section fields) or *Flood* (the whole surface). On white, strength comes from scale, type contrast, a confident accent and real imagery.
 
-- Text L 16–24 (near-black, may carry a hint of the accent hue), never `#000`. Lines, muted text and inner panels neutral or barely tinted. On request only: light non-white background L 92–98, dark L 12–18 with text L 88–96.
+- Text L 16–24 (near-black, may carry a hint of the accent hue), never `#000`. Lines, muted text and inner panels neutral or barely tinted (chroma ≤ 0.015; warmer reads muddy sooner than cooler). On request only: light non-white background L 92–98, dark L 12–18 with text L 88–96.
 - One accent, chroma 0.12–0.22, with a paired text color; focus in the accent hue; status colors only for real states.
 - Secondary text is a darker neutral keeping 4.5:1. On a colored background it takes that hue, never gray.
 - No framework default palette (indigo-500, slate-900): mix the page's own colors.
@@ -36,7 +36,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 
 ## 3. Surfaces and depth
 
-- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. A box means a group: never one container around unrelated things, never one group split across two.
+- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. Structure is felt, not seen: a line only where air can't do the job, dividers soft (about L 90 on white; control borders still 3:1). Each border is drawn once: adjacent cells share one line, never a doubled seam or overlapping translucent edges. A box means a group: never one container around unrelated things, never one group split across two.
 - **Forbidden**: card inside a card; white cards on a tinted background; a colored stripe on one edge of a rounded card; glass and backdrop blur as decoration; colored glow instead of shadow; hard offset shadows (`4px 4px 0`) outside neo-brutalism; two `position: sticky; top: 0` at once.
 - **One soft shadow per page**, downward and tinted, not black: `0 1px 2px oklch(20% 0.01 <hue> / 0.05)`; one elevated element (modal, main card) may get a soft multi-layer lift in the same tint. Dark themes use lightness steps, not shadows.
 - **One radius** for the page (plus at most one for buttons); nested radii concentric (inner = outer − padding).
@@ -51,7 +51,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 - **Text on a photo** sits in a calm spot; if needed a 35–65 % gradient on the text side, never a muddy full veil; contrast 4.5:1.
 - **Requested illustrations** ("draw a car on the home page") are drawn: clean SVG or CSS in the page's palette and line weight, large, with a role (hero visual or signature) and always animated (`motion.md`, § 1).
 - **Never, unless asked**: a drawn object, plant, person or landscape bigger than an icon; a gradient block instead of an image; a row of identical icons for a quantity (write the number); illustration packs, mascots, 3D blobs, isometric scenes; stock faces as proof; text baked into an image; a drawn browser or OS window with traffic lights.
-- **Icons**: one library, one stroke, one size, `currentColor`, no colored circles, no emoji. **Logos**: only the user's own and clients who may be shown. **Video**: `autoplay muted loop playsinline` with a `poster`.
+- **Icons**: only where they speed recognition, at text size, stroke matched to the text weight beside them; one library, one stroke, `currentColor`, no colored circles, no emoji. **Logos**: only the user's own and clients who may be shown. **Video**: `autoplay muted loop playsinline` with a `poster`.
 
 ## 5. Product built in HTML
 
@@ -74,4 +74,4 @@ For "unique", "not a template", or a brief with room:
 
 Direction is one line of material (ink, fonts, controls, accent, one texture; background white unless asked). It sets palette and surfaces, never the section order.
 
-**Exhausted, refused on sight** unless the brand asks: cream + high-contrast serif + terracotta; near-black + one neon + glow; purple-blue or purple-pink gradients; teal on dark; "space" unrelated to the product; the "newspaper" look (hairlines, italic serif, mono captions); flat brights with thick black borders and offset shadows; gradient text; mono "for a technical feel" with no code on the page; color by niche (blue software, green health); paper, grain, stamps or rulers as decoration. If the style can be guessed from the niche alone, it's too predictable.
+**Exhausted, refused on sight** unless the brand asks: cream + high-contrast serif + terracotta; near-black + one neon + glow; purple-blue or purple-pink gradients; teal on dark; "space" unrelated to the product; the "newspaper" look (hairlines, italic serif, mono captions); flat brights with thick black borders and offset shadows; gradient text; mono "for a technical feel" with no code on the page; color by niche (blue software, green health); paper, grain, stamps or rulers as decoration; visible grid guides with plus marks at the crossings. If the style can be guessed from the niche alone, it's too predictable.

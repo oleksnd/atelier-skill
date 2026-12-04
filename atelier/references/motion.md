@@ -41,6 +41,7 @@ No library for a fade. A drawer, dropdown or toast is an accessible component fr
 - **Never from `scale(0)`**: start at `scale(0.95)` (0.9–0.97) with `opacity: 0`.
 - **Popovers and menus grow from their trigger** (`transform-origin`); a modal stays centered.
 - `translate()` percentages are relative to the element itself.
+- **SVG parts**: animate a `<g>` wrapper with `transform-box: fill-box; transform-origin: center`, or rotation and scale pivot off the canvas corner (Safari worst).
 - Set `transform` on the element; don't drive children through a parent CSS variable every frame.
 - **Scroll-linked**: `animation-timeline: view()` / `scroll()` inside `@supports`, final state without support. Never move things from a `scroll` handler.
 - `will-change` only during the animation. Blur at most 8 px, once, on a small element; never animate `blur` or `backdrop-filter` on large surfaces or loops.
