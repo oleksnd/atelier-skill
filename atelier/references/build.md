@@ -81,7 +81,7 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - **One filled primary button** per section; a second is outlined or text and goes elsewhere. Height 44–52 px, fields match the neighboring button. Button and main-link labels never wrap at 320–1920.
 - **Eight states**: default, hover, `:focus-visible`, `:active`, disabled, loading, error, success. Disabled via `opacity: 0.55`, `cursor: not-allowed` and the attribute.
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
-- **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler.
+- **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler; each state moves one step down the same neutral or accent scale (fill: rest → hover +1 → active +2; borders likewise). Solid neutrals by default; alpha only for overlays and shadows.
 - **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Submit stays enabled until sending starts; errors sit by their field, focus goes to the first. A checkbox or radio and its label are one hit target.
 - **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback.
 - **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.

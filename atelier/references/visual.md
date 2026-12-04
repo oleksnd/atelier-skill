@@ -4,7 +4,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 
 ## 1. Type
 
-- **At most two families** with roles (headings, text), close in x-height and letter shape (round geometric with condensed square jars) so mixed lines don't jump; a third only for one role (the mark, a big number, code). Prices and timers need `tabular-nums`, not a monospace font.
+- **At most two families** with roles (headings, text), close in x-height and letter shape (round geometric with condensed square jars) so mixed lines don't jump; a third only for one role (the mark, a big number, code); mono beside text set ~0.9em, since it reads larger. Prices and timers need `tabular-nums`, not a monospace font.
 - **At most three contrasting weights** (400 and 700, or 300 and 800); 500 and 600 beside 400 read as indecision.
 - **Choose by the product's character**, not the niche's first association: a "creative" brief is not automatically serif plus neutral sans.
 - **Line height falls as size grows**, always unitless (`%` and px inherit as a fixed height): poster `h1` 0.9–1.0, large headings 1.0–1.15, `h3` 1.2–1.3, body 1.5–1.65, small text 1.4–1.5, one-line controls (buttons, nav, tags) 1–1.2. Large x-height or longer lines take the upper end. Headings get width in `ch` on the element (`h1` ~20ch, `h2` ~30ch).
@@ -36,7 +36,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 
 ## 3. Surfaces and depth
 
-- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. Structure is felt, not seen: a line only where air can't do the job, dividers soft (about L 90 on white; control borders still 3:1). A box means a group: never one container around unrelated things, never one group split across two.
+- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. Structure is felt, not seen: a line only where air can't do the job, dividers soft (about L 90 on white; control borders still 3:1). Each border is drawn once: adjacent cells share one line, never a doubled seam or overlapping translucent edges. A box means a group: never one container around unrelated things, never one group split across two.
 - **Forbidden**: card inside a card; white cards on a tinted background; a colored stripe on one edge of a rounded card; glass and backdrop blur as decoration; colored glow instead of shadow; hard offset shadows (`4px 4px 0`) outside neo-brutalism; two `position: sticky; top: 0` at once.
 - **One soft shadow per page**, downward and tinted, not black: `0 1px 2px oklch(20% 0.01 <hue> / 0.05)`; one elevated element (modal, main card) may get a soft multi-layer lift in the same tint. Dark themes use lightness steps, not shadows.
 - **One radius** for the page (plus at most one for buttons); nested radii concentric (inner = outer − padding).
@@ -74,4 +74,4 @@ For "unique", "not a template", or a brief with room:
 
 Direction is one line of material (ink, fonts, controls, accent, one texture; background white unless asked). It sets palette and surfaces, never the section order.
 
-**Exhausted, refused on sight** unless the brand asks: cream + high-contrast serif + terracotta; near-black + one neon + glow; purple-blue or purple-pink gradients; teal on dark; "space" unrelated to the product; the "newspaper" look (hairlines, italic serif, mono captions); flat brights with thick black borders and offset shadows; gradient text; mono "for a technical feel" with no code on the page; color by niche (blue software, green health); paper, grain, stamps or rulers as decoration. If the style can be guessed from the niche alone, it's too predictable.
+**Exhausted, refused on sight** unless the brand asks: cream + high-contrast serif + terracotta; near-black + one neon + glow; purple-blue or purple-pink gradients; teal on dark; "space" unrelated to the product; the "newspaper" look (hairlines, italic serif, mono captions); flat brights with thick black borders and offset shadows; gradient text; mono "for a technical feel" with no code on the page; color by niche (blue software, green health); paper, grain, stamps or rulers as decoration; visible grid guides with plus marks at the crossings. If the style can be guessed from the niche alone, it's too predictable.
