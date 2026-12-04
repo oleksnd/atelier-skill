@@ -36,7 +36,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 
 ## 3. Surfaces and depth
 
-- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps.
+- **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. A box means a group: never one container around unrelated things, never one group split across two.
 - **Forbidden**: card inside a card; white cards on a tinted background; a colored stripe on one edge of a rounded card; glass and backdrop blur as decoration; colored glow instead of shadow; hard offset shadows (`4px 4px 0`) outside neo-brutalism; two `position: sticky; top: 0` at once.
 - **One soft shadow per page**, downward and tinted, not black: `0 1px 2px oklch(20% 0.01 <hue> / 0.05)`; one elevated element (modal, main card) may get a soft multi-layer lift in the same tint. Dark themes use lightness steps, not shadows.
 - **One radius** for the page (plus at most one for buttons); nested radii concentric (inner = outer − padding).
