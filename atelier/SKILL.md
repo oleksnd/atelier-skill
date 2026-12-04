@@ -1,6 +1,6 @@
 ---
 name: atelier
-description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try, not only landing pages: websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса).
+description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса).
 ---
 
 # Atelier
