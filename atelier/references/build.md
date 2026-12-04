@@ -95,28 +95,35 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 | The answer | Control |
 | --- | --- |
-| one of 2–5 short options | radio group, all options visible; preselect only a safe common answer |
+| one of 2–5 options | radio group, stacked; side by side only for two short options |
 | one of 6+, or a known list (country, timezone) | `<select>`; a searchable combobox past ~15 |
 | several of a few | checkboxes |
 | yes or no that applies on submit | one checkbox; a switch only for a setting that applies at once |
 | free text with a format | input with `type`, `inputmode`, `autocomplete` |
 
-A segmented control switches what is shown right now (a view, a period, a filter); a value sent with the form is a radio group, unless the product's kit already uses segments for form values.
+- A segmented control switches what is shown right now (a view, a period, a filter). For a form value it is the exception: 2–5 one-word parallel options (15 % · 20 % · 30 %), never yes or no, and only when the product's kit already has one.
+- A question the person must answer has no preselected radio (a default gets submitted unread); a setting with a safe common value does. Offer "None" or "Not sure" when it is a real answer: a radio can't be unset.
+- A follow-up question ("Region" after "Remote") appears under the option that needs it, aligned with its label: one simple field, never a block of them, never anything but a question.
 
 **Anatomy and rhythm:**
-- Every control has its own visible label; a group gets `<fieldset>` with `<legend>`. No label-less field tucked under another control: a follow-up field ("Region" after "Remote") is a field with its own label and the same gap as the rest.
-- One rhythm for every field, radio groups included: label → control 8 px, control → help or error 4–8 px, field → next field 24 px, group → group 40 px or a divider. A control glued to the next field (under 16 px) is a bug.
-- Mark the minority: "(optional)" in the label when most fields are required, else an asterisk with its legend. Never in the placeholder.
-- Help sits in one place for the whole form; an error takes the help's slot, never pushes the field below.
-- One column by default; two fields share a row only when both are short and belong together (first and last name, city and postcode). Field width hints at answer length.
-- Radios and checkboxes are native inputs (`accent-color`, or styled on the input itself), inline when 2–3 short options, else stacked; each row a 44 px hit target with its label.
+- Every control has its own visible label; a group gets `<fieldset>` with `<legend>`, usually the question. No label-less field tucked under another control.
+- One rhythm for every field, radio groups included: label → control 8 px, control → help or error 4–8 px, field → next field 24 px, group → group 40 px or a divider. A control under 16 px from the next field is a bug.
+- Mark the minority: "(optional)" in the label when most fields are required, "(required)" when most are optional; one style per form, never in the placeholder or help.
+- Help sits in one place for the whole form; an error takes the help's slot, never pushes the field below. A placeholder is only an example and never carries what the person must know.
+- One column by default; two fields share a row only when both are short and belong together (first and last name, city and postcode), never more than two on a phone. Field width hints at answer length. No length limit on names and addresses.
+- Radios and checkboxes are native inputs (`accent-color`, or styled on the input itself), the control to the left, top-aligned with the first line of a wrapping label; the whole row with its label is one 44 px target. Choosing never navigates.
+
+**Validation timing:**
+- An empty field is flagged only on submit; a format error when the person leaves a non-empty field; while they fix it, the error disappears the moment the value is right. Live while typing only for a password rule, a username check or a character count.
+- On submit: focus the first field with an error; a form taller than one screen also gets a summary at its top ("There is a problem", each error a link to its field, worded as at the field), focused instead. Errors show inside the form, never in a new dialog or an alert.
+- While sending, fields and submit are locked and the button shows progress (§ 4); on failure everything typed is still there.
 
 **Modal form** (`<dialog>` opened with `showModal()`, or the kit's dialog):
-- Only for a short task in context, up to ~6 fields; longer is a page or a drawer.
-- Header (title naming the action, close button) / body / footer with actions. Body scrolls, header and footer stay: `max-height: calc(100dvh - 2 * var(--gutter))`. One left edge for all three; padding and radius from the product's cards, 24–32 px padding if it has none.
-- Width 480–560 px for one column, 640–720 for two. Under 640 px viewport: full width, docked to the bottom or full screen, safe areas respected.
-- Footer: primary last on the right, the title's verb ("Post a job" → "Post job"); Cancel quiet beside it. Primary stays enabled until sending starts (§ 5): an incomplete submit shows the errors, a gray button explains nothing.
-- Focus on open goes to the first field; Tab stays inside, the page behind is inert and doesn't scroll (`overflow: hidden` on `html`; `scrollbar-gutter: stable` prevents the shift); Esc and the close button close; focus returns to the trigger. A backdrop click doesn't throw away typed input.
+- A dialog holds one short step started by the person: up to ~6 fields. Multi-step, long, or needing the page behind for reference → a page or a side sheet. One dialog at a time, never one opened from another.
+- Title in the words of the button that opened it ("Post a job"). Header (title, close button) / body / footer with actions; the body scrolls, header and footer stay: `max-height: calc(100dvh - 80px)`. One left edge for all three; padding and radius from the product's cards, 24–32 px padding if it has none.
+- Width 480 px for one column, 640 for two. Under 600 px: docked to the bottom, 16 px from the screen edges, above the keyboard when it opens; safe areas respected.
+- Footer: on wide screens primary last on the right, its label the title's verb ("Post job"), Cancel a quiet text button beside it; under 600 px full-width buttons stacked, primary above Cancel, never side by side. A form keeps a text Cancel even with the ×: an icon doesn't say the input will be lost. Primary stays enabled until sending starts (§ 5): an incomplete submit shows the errors, a gray button explains nothing.
+- Focus on open goes to the first field, or to the title (`tabindex="-1"`) when the body is longer than the screen; Tab stays inside, the page behind is inert and doesn't scroll (`overflow: hidden` on `html`; `scrollbar-gutter: stable` prevents the shift); Esc, Cancel and × close; focus returns to the trigger. A backdrop click never throws away typed input.
 - On success the dialog closes and the result is visible (the new item in the list, or a toast in the button's words); never a silent close.
 
 ## 7. Accessibility

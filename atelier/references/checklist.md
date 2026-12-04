@@ -38,7 +38,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **States and shifts**: buttons and links have hover, active, focus, disabled; forms have error, sending, success; images have size or `aspect-ratio` and `alt`; fonts have a tuned fallback; `scrollbar-gutter: stable`; bars are `fixed` (`build.md`, § 4–5).
 
-**Forms**: fields, radios and buttons look like the product's own, not a new style; each control fits its answer (radios for a short choice, segments only for views); every field labeled, 24 px between fields with no control glued to the next; a modal has a fixed header and footer, scrolls in the body, traps and returns focus, closes on Esc, keeps submit enabled (`build.md`, § 6).
+**Forms**: fields, radios and buttons look like the product's own, not a new style; each control fits its answer (stacked radios for a short choice, segments for views); every field labeled, 24 px between fields, a follow-up field under its option; empty fields flagged only on submit, errors cleared as soon as fixed; a modal has a fixed header and footer, a text Cancel, scrolls in the body, traps and returns focus, closes on Esc, keeps submit enabled (`build.md`, § 6).
 
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.
 
