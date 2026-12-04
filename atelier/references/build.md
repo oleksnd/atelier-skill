@@ -95,8 +95,8 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 | The answer | Control |
 | --- | --- |
-| one of 2–5 options | radio group, stacked; side by side only for two short options |
-| one of 6+, or a known list (country, timezone) | `<select>` whose empty state reads "Choose…", never a blank box; a searchable combobox past ~15 |
+| one of a few options | radio group: labels of 1–3 words flow in rows (24 px between options, 16 px between rows), sentence-long options stack one per row; on a phone all stack |
+| more than ~3 rows of options, or a known list (country, timezone) | `<select>` whose empty state reads "Choose…", never a blank box; a searchable combobox past ~15 |
 | several of a few | checkboxes |
 | yes or no, or a statement to confirm, applied on submit | one checkbox, never a lone radio (it can't be unticked); a switch only for a setting that applies at once |
 | free text with a format | input with `type`, `inputmode`, `autocomplete` |
@@ -108,8 +108,8 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - A follow-up question ("Region" after "Remote") appears under the option that needs it, aligned with its label: one simple field, never a block of them, never anything but a question.
 
 **Anatomy and rhythm:**
-- Every control has its own visible label; a group gets `<fieldset>` with `<legend>`, usually the question. No label-less field tucked under another control.
-- One rhythm for every field, radio groups included: label → control 8 px, control → help or error 4–8 px, field → next field 24–32 px, group → group 40 px or a divider. A control under 16 px from the next field is a bug.
+- Every control has its own visible label; a group gets `<fieldset>` with `<legend>`, which is the question as a full sentence ("Will you need visa sponsorship?"), never a question in a loose `<p>` that a screen reader won't tie to the options. No label-less field tucked under another control.
+- One rhythm for every field, radio groups included: label → control 8 px, control → help or error 4–8 px, field → next field 24–32 px, question → its options 16 px, a radio question → the next 40–48 px, group → group 40 px or a divider. A control under 16 px from the next field is a bug.
 - Mark the minority: "(optional)" in the label when most fields are required, "(required)" when most are optional; one style per form, never in the placeholder or help.
 - Help sits in one place for the whole form; an error takes the help's slot, never pushes the field below. A placeholder is only an example and never carries what the person must know.
 - One column by default; two fields share a row only when both are short and belong together (first and last name, city and postcode), never more than two on a phone. Field width hints at answer length. No length limit on names and addresses. `autofocus` only inside a dialog, never on a page form: it skips the page's context and jumps the page on a phone.

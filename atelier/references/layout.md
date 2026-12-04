@@ -94,7 +94,7 @@ Use 3–6 per page, never the same twice in a row; dense (grid, table, bento, li
 8. **Steps**: 3–4 stages as a real `<ol>`, only for a real process; no "01" above headings.
 9. **Statement**: one sentence across 8–10 cols, 2–3 lines, 52–84 px. Once per page.
 10. **Strip**: a full-width band set off by thin rules or air (a color fill only on request) holding what the job needs: slots, purchase, store buttons, date and address. Not email by default.
-11. **Form**: fields on 6–7 cols beside a heading and 2–4 facts, or beside who the form is for and the other path for the rest ("Smaller team? Start in the console"); fields 48–56 px, one main button worded like the nav's; anatomy in `build.md`, § 6.
+11. **Form**: fields on 6–7 cols beside a heading and 2–4 facts, or beside who the form is for and the other path for the rest ("Smaller team? Start in the console"); fields 48–56 px, one main button worded like the nav's. A long form (an application) sits on one surface: title, one line naming what it is for, a divider, then the fields; anatomy in `build.md`, § 6.
 12. **Rail**: a horizontal row past the container edge, 5+ items, the next one cut, scrollable by finger and keyboard, with snap.
 13. **Pinned**: a visual sticks on 6–7 cols while 3–4 short panels pass and change it. Unpinned on mobile.
 14. **Switcher**: one area, 2–5 real states behind a segmented control; the first visible without JS. Modes and filters use segments, tabs or radios, not scattered buttons; a value sent with a form is a radio group (`build.md`, § 6).
