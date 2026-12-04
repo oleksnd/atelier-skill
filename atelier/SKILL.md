@@ -1,6 +1,6 @@
 ---
 name: atelier
-description: Design and build websites and landing pages that look designer-made on the first try, from a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, motion and a pre-ship check. Use for a landing page, website, page from a brief, "make it like this example", redesign, polish, page critique, site copy, web animation (лендинг, сайт, страница по ТЗ, «сделай как на примере», редизайн).
+description: Design and build websites, landing pages and web UI that look designer-made on the first try, from a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for a landing page, website, page from a brief, "make it like this example", redesign, polish, page critique, site copy, web animation, and for UI on any web page or app: forms, buttons, menus, popovers, tooltips, toasts, hover and press states, micro-interactions (лендинг, сайт, страница по ТЗ, «сделай как на примере», редизайн, форма, кнопка, состояния, анимация интерфейса).
 ---
 
 # Atelier
@@ -14,8 +14,8 @@ Read a reference when a step reaches it, not all at once.
 | `references/layout.md` | page anatomy by the visitor's job, grid and sizes, hero layouts, section compositions, nav, footer | step 3 |
 | `references/visual.md` | type, color, surfaces, imagery, product UI in HTML, own direction, exhausted styles | step 3 |
 | `references/copy.md` | plain speech, drafting and fixing copy, fact sheet, voice, section moves, AI tells | step 1 and any text |
-| `references/build.md` | tokens, honest slots and forms, no layout shift, states, accessibility, UI kit | step 4, before markup |
-| `references/motion.md` | the living-page minimum, tools, curves, choreography, recipes | step 4 |
+| `references/build.md` | tokens, honest slots and forms, no layout shift, states, accessibility, UI kit | step 4, before markup; any form or control |
+| `references/motion.md` | the living-page minimum, tools, curves, popovers, tooltips, toasts, drag, choreography, recipes | step 4; any hover, press or UI motion |
 | `references/checklist.md` | the floor and the pre-ship check | before code and before "done" |
 
 ## Hard rules
@@ -28,7 +28,7 @@ Read a reference when a step reaches it, not all at once.
 6. **Done means checked** against `checklist.md`. Never report "all checked" without a check: a made-up green status is a defect.
 7. **No tool? Say so once and continue.** Can't view the page: say it in one line and check from the code. A reference or competitor site won't open: try another browser you have (e.g. the built-in browser of the Claude app); still blocked, ask the user to allow the site through the environment's access request, and meanwhile ask for screenshots. No retry loops.
 8. **White background by default:** `#ffffff` for the page and every section. Another background, a dark theme or a style only when the user or brief asks. Never invent one (cream, beige, tinted, gradient, dark, colored fills). Color lives in the accent, imagery and type (`visual.md`, § 2).
-9. **Alive by default.** Every interactive element ships with hover, `:focus-visible` and `:active` in the first version; every illustration and mockup the page has ships animated; nothing is added just to animate (`motion.md`, § 1).
+9. **Alive by default.** Every interactive element ships in the first version with hover only for a mouse (`@media (hover: hover) and (pointer: fine)`, 150–250 ms), an instant 2 px `:focus-visible` outline and a felt press (`:active` `scale(0.97)`, 160 ms `var(--ease-out)`); every illustration and mockup the page has ships animated; nothing is added just to animate (`motion.md`, § 1).
 10. **Copy reads like a person wrote it.** No copy: write a realistic draft at final length, never lorem ipsum, missing facts as slots. Raw copy: keep its facts, rewrite plainly. On the page, in any language: no em dashes, no colon inside a sentence, no lofty words, filler, corporate fog, fake intimacy or repeats (`copy.md`, "Plain speech").
 11. **Precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
 
@@ -130,6 +130,7 @@ Check-ins matter most here: the first asks for the product and the one action if
 A refinement preserves, a redesign replaces: change only the named part.
 
 - **Critique** ("rate it", "what's wrong"): change nothing. Score 1–5: first screen, hierarchy, type, color, rhythm, copy, responsive, proof, motion. Top 5 problems: where, why it hurts, the fix. Ask what to fix.
+- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec; the project's tokens or `build.md`, § 1. Read `build.md`, § 3–6 and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
 - **Bolder** ("boring"): one strong move with what's already there (`h1` up a size step, more accent area or the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
 - **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.

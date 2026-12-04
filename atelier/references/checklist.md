@@ -40,7 +40,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.
 
-**Motion**: alive on open (entrance, animated illustrations, states); one lead motion per screen, not one float-in everywhere; reading text still; durations and curves from `motion.md`.
+**Motion**: alive on open (entrance, animated illustrations, states); one lead motion per screen, not one float-in everywhere; reading text still; durations and curves from `motion.md`. Interface: hover gated to mouse, press `scale(0.97)`, nothing from `scale(0)` or with `ease-in`, popovers from their trigger (modals centered), keyboard actions not animated, UI motion under 300 ms except modal, drawer, toast, exit faster than entry.
 
 ## Fresh eyes
 
