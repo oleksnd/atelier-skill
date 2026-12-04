@@ -21,7 +21,7 @@ Applies to everything visible: headings, body, buttons, labels, errors, alt text
 - **No fake intimacy** (honestly, I'll admit; «честно говоря», «признаюсь»). A real person speaks only in a named quote from the brief.
 - **No vague authorities** (experts say, studies show; «эксперты считают»). Name the source from the brief or drop the line.
 - **No repeats**: a sentence restating the previous one goes, so does a closing paragraph retelling the section.
-- **Say it as at the counter**: common words, verb early, one idea per sentence. Read it aloud.
+- **Say it as at the counter**: common words, verb early, one idea per sentence.
 
 ## No copy yet, or raw copy
 
@@ -64,7 +64,7 @@ Never: virtue words about ourselves, a pun on the name, a strip of claims
 ```
 
 - **Nine-trades test:** if the voice would suit nine other trades, push it toward this client.
-- **Voice holds, tone moves:** the hero and story carry the most voice; prices, FAQ, booking and forms are plainer; errors and confirmations short and kind.
+- **Voice holds, tone moves:** the hero and story carry the most voice; prices, FAQ, booking and forms are plainer; errors and confirmations one sentence, no blame.
 
 ## 3. Shape from the reader's questions
 
@@ -82,7 +82,6 @@ A section exists only if the brief has true material for it: five full sections 
 - **Someone answers for the page**: the real company name, a way to reach a person, a source beside every figure.
 - **Proof next to the claim**, from named people in the brief.
 - **Numbers in sentences, with units**, uneven where real (212, 38 %, "4.5 hours a week"). Repeat the product's name instead of cycling "the platform, the tool".
-- **Length follows meaning**: a short sentence lands a point, a long one explains.
 - **Words per screen**: 35–50 on a product, service or place page, 60–80 on software (UI mocks and code excluded). Cut in order: the second sentence under a heading, card bodies to one sentence of 12–18 words, the fourth card, a list the picture already shows.
 
 ## 5. Moves by section
@@ -112,7 +111,7 @@ Mood, an enemy or product news never take the `h1`; they may open the sub-line o
 
 **Buttons**: a verb plus what the visitor gets, 1–5 words ("Book a trial class", «Записаться на пробный урок»). Never Submit, Learn more, Click here, «Отправить», «Подробнее». The main action has one wording in nav, hero, close and mobile bar; a second button says where it leads ("See the rooms first"). **The close** restates the hero's promise with one new fact and the main action word for word.
 
-**Microcopy**: a label says what goes in ("Arrival date") and is not replaced by a placeholder. An error names the field and what to enter ("We're closed on Mondays. Choose Tuesday to Sunday."). A confirmation says what happened in the button's words, with the timing from the brief. Empty states and 404s are short, with a fact.
+**Microcopy**: a label says what goes in ("Arrival date") and is not replaced by a placeholder. An error names the field and what to enter ("We're closed on Mondays. Choose Tuesday to Sunday."). A confirmation says what happened in the button's words, with the timing from the brief. Empty states and 404s are one sentence with a fact and a link.
 
 **Footer**: brand, current year, legal, contacts, hours for a place. No sign-off line, no pun.
 
