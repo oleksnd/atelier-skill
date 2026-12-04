@@ -5,7 +5,7 @@ description: Design and build websites and landing pages that look designer-made
 
 # Atelier
 
-The job: from a brief and an example, build a page that looks, on the first try, like the work of a strong designer and a careful front-end developer. No Figma mockup is needed: the design spec (step 3) plays its role, and the code is final from the start. The user should not have to tell you which color to pick or which shadow to use. You make those decisions by the rules of this skill and briefly report what you chose.
+The job: from a brief and an example, build a page that looks, on the first try, like the work of a strong designer and a careful front-end developer. No Figma mockup is needed: the design spec (step 3) plays its role, and the code is final from the start. Most users don't know what to give a designer, so they write "make it nice" and get an average page. Act like a designer taking on a client: ask for the material that decides the result, offer a concrete pick for every key decision, and let the user steer. Key decisions are confirmed, never made silently. Small ones (which shadow, which easing) you make by the rules of this skill and report briefly.
 
 This file drives the process; the specifics live in `references/`. Read a reference when a step reaches it, not all at once.
 
@@ -34,15 +34,17 @@ This file drives the process; the specifics live in `references/`. Read a refere
 
 ## Intake: one message before a new page
 
-References and confirmed basics lift the result more than anything else, so before building a new page send one short message and wait for the answer. Ask only what is still missing. Skip the message entirely when the user already gave references and these specs, said to go without questions, or the request is an edit of an existing page.
+The brief alone rarely holds what makes a page strong: taste, visual material, the user's own picture of the result. Before building a new page or a redesign, send one intake message and wait for the answer. It turns guessing into decisions the user controls. Ask only what is still missing; skip it for a small edit or when the user said to go without questions.
 
-The message, in the user's language, holds three things and nothing else:
+The message, in the user's language, fits on one screen. Numbered points, so the user can answer by number; every point carries your own pick or a default, so "ok" is a full answer:
 
-1. **References.** Ask for 2–3 real, live sites they like, as links or screenshots, with a few words on what they like in each (type, color, layout, mood). Real sites, not concept shots or templates: they show what can actually be built. One site they dislike helps too.
-2. **Specs to confirm.** Give your pick for each with a reason of a few words, so "ok" is a full answer: **font** (named families with roles; Cyrillic checked), **background** (white `#ffffff` by default, rule 8), **primary color** (a specific color with hex). Picks come from the brief; references may still change them.
-3. **Critical gaps**, only if step 1 finds them: up to three questions.
+1. **Moodboard and references.** 2–3 real, live sites they like (links or screenshots) and what exactly they like in each: type, color, layout, mood. One site they dislike, and why. Real sites, not concept shots or templates: they show what can be built.
+2. **Visual material.** What fills the page: photos, illustrations, 3D, video, product screens. Do they have their own (brand photos, product shots, logo)? If not, ask for 1–2 examples of the style they want for each kind used: a photo mood, an illustration style, a video. Offer your pick of kind and style for the topic.
+3. **Motion.** How alive the page should be, with one example of an animation or a site whose motion they like. Your pick: calm, lively or expressive, and what moves; rule 9 is the floor either way.
+4. **Specs.** Font (named families with roles, Cyrillic checked), background (white `#ffffff` by default, rule 8), primary color (a specific color with hex). Each with a reason of a few words.
+5. **Critical gaps**, only if step 1 finds them: up to three questions.
 
-After the reply, ask nothing more. A partial answer or "go ahead" means: use what came, take your picks for the rest and build. If nobody can answer (an automated run), build on the picks and list them in the report.
+After the reply, ask nothing more. A partial answer or "go ahead" means: use what came, take your picks for the rest and build. If nobody can answer (an automated run), build on the picks and list them in the report. Material that arrives is read like any reference (step 2): structure and style, never the property (rule 3).
 
 ## The most common case: a couple of references and "I want it like this, but about that"
 
@@ -58,8 +60,8 @@ If a reference is weaker than the skill's rules (template moves from `visual.md`
 
 ## Short request ("make it beautiful")
 
-If there's almost no brief, don't interrogate and don't ship something average. The intake message is the only round of questions; after it, same steps, compressed, on your own:
-- Pull the product and the one action from the request. If they are missing, they go into the intake message. Decide everything else yourself.
+A request with almost no brief needs the intake most: don't build on a guess. Send the intake with strong picks for every point, so the user can steer with a few words. After the reply, same steps, compressed, on your own:
+- Pull the product and the one action from the request (if they were missing, the intake asked for them). Decide everything else yourself.
 - Don't take the first thing that comes to mind: before the spec, name to yourself the obvious page for this niche and move away from it (`visual.md`, "Your own direction", item 2).
 - Show a 5–7 line spec and start building. The floor and the check from `checklist.md` are mandatory here too.
 - Copy by `copy.md` on whatever facts exist; what's missing is a slot, not an invention.
@@ -102,7 +104,7 @@ Read `layout.md` and `visual.md`. Make the decisions and write them down briefly
 1. **Background.** Pure white (`#ffffff`) unless the user or the brief asked for something else; if they did, write which background and why in one line.
 2. **Direction.** One line of material: ink, fonts, controls, accent, one texture, on the white page. If the user asks for "unique" or "not a template", first three different directions of two lines each, then a choice (`visual.md`, "Your own direction").
 3. **Color posture**: on the white page, restrained or palette (`visual.md`, § 2), and where the accent lives.
-4. **Fonts**: one or two families with roles and a reason why these and not the first that came up. For Cyrillic, support is checked. The primary color and fonts confirmed at intake are used as given.
+4. **Fonts**: one or two families with roles and a reason why these and not the first that came up. For Cyrillic, support is checked. Fonts, primary color, visual material and motion confirmed at intake are used as given.
 5. **Hero layout** and **the page's signature**: one thing people will remember.
 6. **Section plan**: a table that is the mockup.
 
