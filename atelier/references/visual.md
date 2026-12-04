@@ -4,7 +4,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 
 ## 1. Type
 
-- **At most two families** with roles (headings, text); a third only for one role (the mark, a big number, code). Prices and timers need `tabular-nums`, not a monospace font.
+- **At most two families** with roles (headings, text), close in x-height so mixed lines don't jump; a third only for one role (the mark, a big number, code). Prices and timers need `tabular-nums`, not a monospace font.
 - **At most three contrasting weights** (400 and 700, or 300 and 800); 500 and 600 beside 400 read as indecision.
 - **Choose by the product's character**, not the niche's first association: a "creative" brief is not automatically serif plus neutral sans.
 - **Line height falls as size grows**, always unitless (`%` and px inherit as a fixed height): poster `h1` 0.9–1.0, large headings 1.0–1.15, `h3` 1.2–1.3, body 1.5–1.65, small text 1.4–1.5, one-line controls (buttons, nav, tags) 1–1.2. Large x-height or longer lines take the upper end. Headings get width in `ch` on the element (`h1` ~20ch, `h2` ~30ch).
