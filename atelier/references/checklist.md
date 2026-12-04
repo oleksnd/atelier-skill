@@ -30,7 +30,7 @@ Read the floor right before code, the whole file before saying "done". Each item
 - Spacing from the scale, tighter inside groups; section gaps vary.
 - 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow.
 
-**Typography**: at most two families, every weight covers the script; body ≥ 16 px, 1.5–1.65, ≤ 75ch; headings tighter with slight negative tracking; `balance` / `pretty`, no orphan words in headings; `tabular-nums` in prices and tables.
+**Typography**: at most two families, every weight covers the script; body ≥ 16 px, 1.5–1.65, ≤ 65ch; tracking in `em` by the `visual.md` values, caps opened; `balance` / `pretty`, no orphan words in headings; `tabular-nums` in prices and tables.
 
 **Color**: posture declared and held, accent only where it belongs; contrast 4.5:1 text, 3:1 large text and controls; no gray text on color; text never `#000`; no framework default palette.
 
