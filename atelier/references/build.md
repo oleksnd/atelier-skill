@@ -103,6 +103,7 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 - A segmented control switches what is shown right now (a view, a period, a filter). For a form value it is the exception: 2–5 one-word parallel options (15 % · 20 % · 30 %), never yes or no, and only when the product's kit already has one.
 - A question the person must answer has no preselected radio (a default gets submitted unread); a setting with a safe common value does. Offer "None" or "Not sure" when it is a real answer: a radio can't be unset.
+- A document that can fill the form (a résumé, an invoice) is offered first, above the fields, as "Autofill from résumé".
 - Prefill only what is known for sure (the country from the locale, a signed-in email), always editable; consent to marketing is its own checkbox and starts unticked.
 - A fixed part of the value sits in the field as a prefix (`linkedin.com/in/`, the phone country code, `https://`), so the person types only their part. A file field states format and size limit before the upload.
 - A follow-up question ("Region" after "Remote") appears under the option that needs it, aligned with its label: one simple field, never a block of them, never anything but a question.
@@ -111,9 +112,9 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - Every control has its own visible label; a group gets `<fieldset>` with `<legend>`, which is the question as a full sentence ("Will you need visa sponsorship?"), never a question in a loose `<p>` that a screen reader won't tie to the options. No label-less field tucked under another control.
 - One rhythm for every field, radio groups included: label → control 8 px, control → help or error 4–8 px, field → next field 24–32 px, question → its options 16 px, a radio question → the next 40–48 px, group → group 40 px or a divider. A control under 16 px from the next field is a bug.
 - Mark the minority: "(optional)" in the label when most fields are required, "(required)" when most are optional; one style per form, never in the placeholder or help.
-- Help sits in one place for the whole form; an error takes the help's slot, never pushes the field below. A placeholder is only an example and never carries what the person must know.
+- Help (format, expected length: "Two sentences") sits between the label and the field, read before typing; an error takes its line, never pushes the field below. A placeholder is a real example or nothing: "Type here…" is noise, and it never carries what the person must know.
 - One column by default; two fields share a row only when both are short and belong together (first and last name, city and postcode), never more than two on a phone. Field width hints at answer length. No length limit on names and addresses. `autofocus` only inside a dialog, never on a page form: it skips the page's context and jumps the page on a phone.
-- Radios and checkboxes are native inputs (`accent-color`, or styled on the input itself), the control to the left, top-aligned with the first line of a wrapping label; the whole row with its label is one 44 px target. Choosing never navigates.
+- Radios and checkboxes are native inputs (`accent-color`, or styled on the input itself), the control to the left, top-aligned with the first line of a wrapping label; the whole row with its label is one 44 px target. Choosing never navigates. Every `<button>` in a form that doesn't send it has `type="button"`.
 
 **Validation timing:**
 - An empty field is flagged only on submit; a format error when the person leaves a non-empty field; while they fix it, the error disappears the moment the value is right. Live while typing only for a password rule, a username check or a character count.
