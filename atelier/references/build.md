@@ -99,3 +99,16 @@ Everything that arrives later gets its space in advance. A shift is never masked
 - Meaningful `alt` on images (decorative ones `alt=""`), `aria-label` on icon buttons.
 - Touch targets from 44 × 44 px. Everything works from the keyboard, focus order matches the visual order.
 - Every animation has a `prefers-reduced-motion: reduce` variant.
+
+## 7. UI kit: shadcn/ui by default
+
+Don't invent buttons, fields and dialogs from scratch on every project. A kit the project already uses, or one the user named, comes first; when nobody chose one, the default is **shadcn/ui** (MIT). It is not a package hidden in `node_modules`: the CLI copies each component's source into the project (`components/ui/`), so you can read it and restyle it. Accessible primitives underneath (Radix by default, Base UI as an option), semantic CSS variables for theming, a docs index for agents at `ui.shadcn.com/llms.txt`.
+
+- **Fits** React projects with Tailwind (Next.js, Vite, Astro with React). For a plain HTML page don't pull React in for it: write the controls by hand and follow shadcn's anatomy and the same token roles.
+- **Connecting** is the user's call (rule 1). Ask once, naming what it adds; on "yes", give the commands for them to run: `npx shadcn@latest init`, then `npx shadcn@latest add button input dialog …` only for the components the plan needs. The CLI changes often: check flags against `ui.shadcn.com/docs` before suggesting them. The official MCP server for browsing components is optional and also needs the user's agreement.
+- **Use it for controls**, not for the page: button, input, select, checkbox, dialog, sheet, dropdown, tabs, accordion, tooltip, toast, form. Sections and compositions come from `layout.md`, not from ready-made blocks.
+- **It must not look like shadcn.** The stock theme (gray neutral palette, default radius, small type) is a template tell. Map the project spec's tokens onto its variables: `--background` is our `--bg` (white by default), `--foreground`, `--primary` and `--primary-foreground` are our accent pair, `--muted-foreground`, `--border`, `--ring`, `--radius`, plus our fonts. Then set button and field sizes to § 5 and add the hover, pressed and motion details the stock components lack (rule 9).
+
+**Alternatives: only offer, never install.** When the user asks about kits or the project clearly fits one, mention it in a line with its official link and why it might suit. Whether to set it up is the user's decision, done by their own agent outside this skill. Give only these official addresses: lookalike repositories with the same names exist.
+- **Astryx** by Meta, MIT, in beta: a full design system for React 19 with ready themes, templates, a CLI and an MCP server. For a React 19 project that wants a whole system rather than separate controls, and can accept a beta. `github.com/meta/astryx`, `astryx.atmeta.com`.
+- **Open Design**, Apache-2.0: not a kit but a local design workspace app that runs on top of a coding agent, with a canvas, prototypes and team feedback. For a user who wants to see and discuss the design visually before code. `github.com/nexu-io/open-design`, `open-design.ai`.
