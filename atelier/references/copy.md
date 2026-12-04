@@ -113,7 +113,7 @@ Mood, an enemy or product news never take the `h1`; they may open the sub-line o
 
 **Microcopy**: a label says what goes in ("Arrival date") and is not replaced by a placeholder. An error names the field and what to enter ("We're closed on Mondays. Choose Tuesday to Sunday."). A confirmation says what happened in the button's words, with the timing from the brief. Empty states and 404s are one sentence with a fact and a link.
 
-**Footer**: brand, current year, legal, contacts, hours for a place. No sign-off line, no pun.
+**Footer**: brand, current year, legal, contacts, hours for a place; during development a small "UI kit" link by the copyright (`build.md`, § 9). No sign-off line, no pun.
 
 ## 6. Registers
 
