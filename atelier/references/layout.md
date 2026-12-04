@@ -44,6 +44,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 - Heading to its line 16–24 px; heading block to content 48–64; card padding 32–40.
 - **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. The gap between groups is at least 2× the gap inside them; a label or caption sits closer to its own thing than to the next (6–8 px to its field, 24+ to the next field). Spacing outweighs color and shape, so fix grouping with gaps first; more above a heading than below.
 - **Between sections** mix 120, 144 and 176 px (64 where a requested colored background changes). Cure emptiness with mass, not smaller gaps.
+- **Fluid, not jumps**: sizes and large gaps glide by `clamp()` between their 375 and 1440 values. Large things shrink most, small ones not at all: at 375 section gaps about half (64–96), heading block to content about two thirds, gaps of 16 px and under, body and captions unchanged; headings shrink so the size ratio between levels drops from ~1.33 to ~1.2.
 - **6–9 sections** with hero and footer, 5 on a thin brief, no fewer; about 80 words per screen.
 
 **Section rules**

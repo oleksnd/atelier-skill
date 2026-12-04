@@ -17,11 +17,12 @@ Every color and font goes through a token; after this block, no color literals a
   --accent-text: ;
   --border: ;
   --font-display: ; --font-body: ;
-  --fs-small: 0.875rem; --fs-body: 1rem; --fs-h3: 1.5625rem;
+  --fs-small: 0.875rem; --fs-body: 1rem; --fs-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.5625rem);
   --fs-h2: clamp(2.25rem, 1.2rem + 2.6vw, 3.25rem);
   --fs-h1: clamp(2.75rem, 1rem + 5.2vw, 5.25rem);
   --s-1: 2px; --s-2: 4px; --s-3: 8px; --s-4: 12px; --s-5: 16px;
   --s-6: 24px; --s-7: 40px; --s-8: 64px; --s-9: 96px; --s-10: 144px;
+  --section: clamp(4.5rem, 2.9rem + 6.8vw, 9rem); /* 72 at 375 → 144 at 1440 */
   --radius: ;
   --shadow: 0 1px 2px oklch(20% 0.01 <hue> / 0.05);
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
