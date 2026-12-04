@@ -48,7 +48,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 
 **Section rules**
 - **Heading block**: `h2` up to six words, at most one lead line, on columns 1–6/1–7, or split (heading 1–5, line 7–12, baselines aligned). Centered only over a symmetric body, and less often than left.
-- **The body takes the width**: the widest row reaches 10 of 12 columns. A narrow text column with an empty right half marks a sparse page. **Balance each screen**: weight is area × darkness, not item count. Symmetric about the center for calm (reading, booking), or asymmetric with a counterweight (a big image against a large type block, a dark mass against wider air); never all weight on one side and nothing opposite.
+- **The body takes the width**: the widest row reaches 10 of 12 columns. A narrow text column with an empty right half marks a sparse page. **Balance each screen**: weight is area × darkness, not item count. Symmetric about the center for calm (reading, booking), or asymmetric with a counterweight (a big image against a large type block, a dark mass against wider air); never all weight on one side and nothing opposite. Empty space is a shape: gather it into one or two large calm areas, never spread evenly as crumbs around every element.
 - **The body has mass**: a visual from 360 px, or 3–4 items across, or a list / table of 3+ rows across 10 columns, or a working control on the brief's facts, or a statement at `h2` size+. A heading with a paragraph is not a section.
 - At most two neighbors with the same "heading, then block" skeleton. Height follows content, usually 520–900 px; under 360 only for a strip, at most twice.
 

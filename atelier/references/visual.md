@@ -24,7 +24,7 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 
 **Declare the color posture before code.** On white:
 - *Restrained*: accent under 5 % of any screen (main button, active item, focus).
-- *Palette*: 3–4 colors with roles, in buttons, imagery, product illustrations, type and small fills inside components, never in page or section backgrounds.
+- *Palette*: 3–4 colors with roles, in buttons, imagery, product illustrations, type and small fills inside components, never in page or section backgrounds. Each color appears at least twice at different sizes (one larger area, smaller echoes); a color used once reads as an accident.
 
 Only when colored backgrounds or a bold style are asked: *Confident* (one saturated color on 30–60 % of the area as section fields) or *Flood* (the whole surface). On white, strength comes from scale, type contrast, a confident accent and real imagery.
 
@@ -46,7 +46,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 **Source order**: the user's photos and footage → the user's product screenshots → the product built in HTML (§ 5) → a generated image, if the environment can and the user doesn't mind, saved into the project → a freely licensed photo, if the project allows external images, credited → full-height typography. An empty gray "photo here" box is worse than an honest type section. Never guess image URLs.
 
 - **What leads**: a place, food, object, craft, event, people at work → photos, the largest thing on the first screen. Software → the interface; at most one or two photos, each passing the deletion test (remove it and the page loses a fact; a night city or a laptop on a desk fails). Words (docs, manifesto) → type and code.
-- **Big or nothing**: from 6 of 12 cols and 440 px, or full width; one subject, tight crop; varied ratios (4:5 by text, 16:9–21:9 across, 1:1 in pairs). Generated images match their container's ratio and share light and palette.
+- **Big or nothing**: from 6 of 12 cols and 440 px, or full width; one subject, tight crop, the subject near a third line via `object-position`, never cut by text; varied ratios (4:5 by text, 16:9–21:9 across, 1:1 in pairs). Generated images match their container's ratio and share light and palette.
 - Below the first screen photos take at most a third of the page; never two photo sections in a row.
 - **Text on a photo** sits in a calm spot; if needed a 35–65 % gradient on the text side, never a muddy full veil; contrast 4.5:1.
 - **Requested illustrations** ("draw a car on the home page") are drawn: clean SVG or CSS in the page's palette and line weight, large, with a role (hero visual or signature) and always animated (`motion.md`, § 1).

@@ -25,7 +25,7 @@ Read the floor right before code, the whole file before saying "done". Each item
 **First screen**: clear in 5 seconds what, for whom, what to do; the `h1` names the category, passed the competitor test and has one hard fact near it (number, place, price, date); the signature is there (`layout.md`, § 3).
 
 **Hierarchy and rhythm**
-- Squint test: blurred, you still see first, second and the groups, and no screen tips to one side.
+- Squint test: blurred and in grayscale, you still see first, second and the groups, and no screen tips to one side.
 - `h2` ≥ 40 px at 1440; scrolling 1440 × 900 screen by screen, each screen has something large enough to be its reason.
 - Spacing from the scale, tighter inside groups; section gaps vary.
 - 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow.
