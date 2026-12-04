@@ -91,6 +91,13 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 **Inherit before drawing.** In an existing product find its own input, select, checkbox, radio, button and dialog (in code, or on the screen around the form) and copy their radius, border, height, type, label style and button pair; the form adds nothing the product doesn't already have. A field takes its radius from the product's fields, else from its cards and panels, never from pill chips, filters or tags. The product's values beat the numbers in § 5, except the floors: input font 16 px, targets 44 px, borders 3:1. The report names what was inherited and from where.
 
+**The look of a good form** (SpaceX, Vercel, Ashby):
+- Quiet fields: a plain box in the product's border color, the same for every field; only focus changes it. The one filled, colored thing is the submit.
+- The answer is the brightest text: labels small, regular weight, muted; typed values in the text color; placeholders paler still.
+- Air instead of lines: questions separated by space, not a card or box per field; at most one divider, between the form's header and its fields.
+- One left edge, widths on the grid (full or half), never ragged.
+- No decoration: no icons in fields unless they act or inform (show password, a phone flag, upload), no colored chips, no gradient or glowing buttons.
+
 **Control by the answer:**
 
 | The answer | Control |
