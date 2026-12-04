@@ -98,11 +98,13 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 | one of 2–5 options | radio group, stacked; side by side only for two short options |
 | one of 6+, or a known list (country, timezone) | `<select>` whose empty state reads "Choose…", never a blank box; a searchable combobox past ~15 |
 | several of a few | checkboxes |
-| yes or no that applies on submit | one checkbox; a switch only for a setting that applies at once |
+| yes or no, or a statement to confirm, applied on submit | one checkbox, never a lone radio (it can't be unticked); a switch only for a setting that applies at once |
 | free text with a format | input with `type`, `inputmode`, `autocomplete` |
 
 - A segmented control switches what is shown right now (a view, a period, a filter). For a form value it is the exception: 2–5 one-word parallel options (15 % · 20 % · 30 %), never yes or no, and only when the product's kit already has one.
 - A question the person must answer has no preselected radio (a default gets submitted unread); a setting with a safe common value does. Offer "None" or "Not sure" when it is a real answer: a radio can't be unset.
+- Prefill only what is known for sure (the country from the locale, a signed-in email), always editable; consent to marketing is its own checkbox and starts unticked.
+- A fixed part of the value sits in the field as a prefix (`linkedin.com/in/`, the phone country code, `https://`), so the person types only their part. A file field states format and size limit before the upload.
 - A follow-up question ("Region" after "Remote") appears under the option that needs it, aligned with its label: one simple field, never a block of them, never anything but a question.
 
 **Anatomy and rhythm:**
