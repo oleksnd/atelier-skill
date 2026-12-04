@@ -30,7 +30,7 @@ Read a reference when a step reaches it, not all at once.
 8. **White background by default:** `#ffffff` for the page and every section. Another background, a dark theme or a style only when the user or brief asks. Never invent one (cream, beige, tinted, gradient, dark, colored fills). Color lives in the accent, imagery and type (`visual.md`, § 2).
 9. **Alive by default.** Every interactive element ships in the first version with hover only for a mouse (`@media (hover: hover) and (pointer: fine)`, 150–250 ms), an instant 2 px `:focus-visible` outline and a felt press (`:active` `scale(0.97)`, 160 ms `var(--ease-out)`); every illustration and mockup the page has ships animated; nothing is added just to animate (`motion.md`, § 1).
 10. **Copy reads like a person wrote it.** No copy: write a realistic draft at final length, never lorem ipsum, missing facts as slots. Raw copy: keep its facts, rewrite plainly. On the page, in any language: no em dashes, no colon inside a sentence, no lofty words, filler, corporate fog, fake intimacy or repeats (`copy.md`, "Plain speech").
-11. **Consistency: one role, one look.** In an existing product, before adding anything, write its component map from the code or screenshots: for each role (main button, secondary button, row action, field, card or row, chip or filter, dialog) its shape and radius, height, fill or stroke, type size. Build only from the map: a new part reuses its role's look exactly, and a role the product lacks borrows from its nearest relative (a field from cards and rows, never from buttons). No new size, radius, color or shape without the user's yes. Then put the new part beside its twins on screen: any difference is a bug, not a style. On a new site the spec is the map.
+11. **Consistency: one role, one look, one source. Mandatory, every time.** The source is the project's kit page (`build.md`, § 9): every component in use with all its states. Create it on a new project, on a draft or concept built in code, and on an existing product that lacks one (copied from its code or screenshots); read it before any UI work. A component appears there first, with every state, then gets used; everywhere else it comes from the kit, never copied from a neighbor. A role the product lacks borrows from its nearest relative (a field from cards and rows, never from buttons). No new size, radius, color or shape without the user's yes. Then put the new part beside its twin in the kit: any difference is a bug, not a style. The user's edit to the kit wins over every page.
 12. **Precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
 
 ## Check-ins
@@ -59,7 +59,7 @@ Update it at every turn: anything the user says that could shape the design goes
 2. **Preferences** in the user's words: likes, dislikes, named styles, refusals.
 3. **References**: each one, what we take, what we do our way.
 4. **Competitors**: each one, what they do, where they are weak, what they have that we lack, how we beat them.
-5. **Mini design system**: background; colors with hex and roles; fonts with roles and sizes; radius, spacing, container; UI kit (`build.md`, § 8); imagery style; motion level. It becomes the tokens.
+5. **Mini design system**: background; colors with hex and roles; fonts with roles and sizes; radius, spacing, container; UI kit (`build.md`, § 8) and the kit page (§ 9); imagery style; motion level. It becomes the tokens.
 6. **Decisions**: each key one marked "confirmed" or "our pick", with a few-word reason.
 7. **Notes**: anything else that matters for the design.
 
@@ -107,7 +107,7 @@ Read `layout.md` and `visual.md`, then write into the spec:
 
 Read `build.md` and the floor in `checklist.md`; write copy by `copy.md`.
 
-Order: tokens → grid and container → first screen → other sections → hover, focus, pressed on everything interactive → animated illustrations → responsive → entrance and scroll motion (`motion.md`).
+Order: tokens → kit page (rule 11) → grid and container → first screen → other sections → hover, focus, pressed on everything interactive → animated illustrations → responsive → entrance and scroll motion (`motion.md`).
 
 - **First screen**: in 5 seconds, what this is, for whom, what to do; `h1`, its line and the main button visible at 1280 × 800, with visual proof beside them.
 - **Sections as an argument**, each answering the next doubt (`copy.md`, § 3). Dense alternates with quiet, no composition twice in a row, gaps vary.
@@ -120,7 +120,7 @@ Go through `checklist.md` in full. If you can see the result, look at 375, 768, 
 
 ### Step 6. Report
 
-4–8 lines, after updating the spec: what was done; key decisions (background, color posture, fonts, hero, signature); taken from the reference vs done differently; where we beat competitors; assumptions and slots to fill; what to check by eye (animation feel, real photos).
+4–8 lines, after updating the spec: what was done; what was added to the kit page or changed in it (rule 11); key decisions (background, color posture, fonts, hero, signature); taken from the reference vs done differently; where we beat competitors; assumptions and slots to fill; what to check by eye (animation feel, real photos).
 
 ## Short request ("make it beautiful")
 
@@ -131,7 +131,7 @@ Check-ins matter most here: the first asks for the product and the one action if
 A refinement preserves, a redesign replaces: change only the named part.
 
 - **Critique** ("rate it", "what's wrong"): change nothing. Score 1–5: first screen, hierarchy, type, color, rhythm, copy, responsive, proof, motion. Top 5 problems: where, why it hurts, the fix. Ask what to fix.
-- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec; the component map (rule 11) and the project's tokens, or `build.md`, § 1. Read `build.md`, § 3–7 (forms and modals: § 6) and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines. A native mobile app keeps the same design rules, written in its platform's stack and conventions.
+- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec; the kit page (rule 11) and the project's tokens, or `build.md`, § 1. Read `build.md`, § 3–7 (forms and modals: § 6) and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines, with what was added to the kit. A native mobile app keeps the same design rules, written in its platform's stack and conventions.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
 - **Bolder** ("boring"): one strong move with what's already there (`h1` up a size step, more accent area or the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
 - **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.

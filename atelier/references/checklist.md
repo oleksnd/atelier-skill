@@ -19,6 +19,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 13. Page and sections `#ffffff` unless the user or brief asked otherwise.
 14. No lorem ipsum, "[Name]", TODO, `href="#"` or markdown asterisks on the page.
 15. No em dash and no colon inside a sentence anywhere in page copy (`copy.md`).
+16. A kit page exists (`build.md`, § 9) and every component on the pages comes from it with all its states; a new component went into the kit first.
 
 ## Pre-ship check
 
@@ -40,7 +41,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Forms**: fields, radios and buttons look like the product's own, not a new style; each control fits its answer (stacked radios for a short choice, segments for views); every field labeled, 24 px between fields, a follow-up field under its option; empty fields flagged only on submit, errors cleared as soon as fixed; a modal has a fixed header and footer, a text Cancel, scrolls in the body, traps and returns focus, closes on Esc, keeps submit enabled (`build.md`, § 6).
 
-**Consistency** (SKILL.md, rule 11): every button, field, card, chip and dialog matches its twin elsewhere in shape, radius, height, fill and type size; no new size between the existing ones; no role wearing another role's shape (a field shaped like a button).
+**Consistency** (SKILL.md, rule 11): the kit page exists and is linked in the footer during development; every component on the pages is in it with all states, and matches it; every button, field, card, chip and dialog matches its twin elsewhere in shape, radius, height, fill and type size; no new size between the existing ones; no role wearing another role's shape (a field shaped like a button).
 
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.
 
