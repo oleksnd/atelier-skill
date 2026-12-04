@@ -35,7 +35,7 @@ Every color and font goes through a token; after this block, no color literals a
 
 ```css
 html { scrollbar-gutter: stable; overflow-x: clip; }
-body { overflow-x: clip; background: var(--bg); color: var(--text); font-family: var(--font-body); }
+body { overflow-x: clip; background: var(--bg); color: var(--text); font-family: var(--font-body); font-kerning: normal; }
 .container { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
 ```
 
