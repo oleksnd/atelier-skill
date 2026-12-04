@@ -7,7 +7,8 @@ For step 3. Every choice becomes a token at once (`build.md`, § 1).
 - **At most two families** with roles (headings, text); a third only for one role (the mark, a big number, code). Prices and timers need `tabular-nums`, not a monospace font.
 - **At most three contrasting weights** (400 and 700, or 300 and 800); 500 and 600 beside 400 read as indecision.
 - **Choose by the product's character**, not the niche's first association: a "creative" brief is not automatically serif plus neutral sans.
-- **Large headings**: tracking −0.02…−0.04em (narrow bold 0…−0.015em), line height 1.0–1.15, poster `h1` 0.9–1.0; width in `ch` on the element (`h1` ~20ch, `h2` ~30ch).
+- **Large headings**: line height 1.0–1.15, poster `h1` 0.9–1.0; width in `ch` on the element (`h1` ~20ch, `h2` ~30ch).
+- **Tracking** in `em`, never px: large headings −0.02…−0.04em (narrow bold 0…−0.015em), body 0, text under 14 px +0.01…0.02em, all caps +0.05…0.1em (caps only where justified, such as the mark or an abbreviation).
 - **Body** from 16 px, line height 1.5–1.65, `max-width: 65ch`; `text-wrap: balance` on headings, `pretty` on paragraphs; `font-synthesis: none`. Captions and labels in sentence case, no tracked caps.
 - **The mark** in nav and footer may use another font: a mark in the body font at 600 reads as "no brand".
 
