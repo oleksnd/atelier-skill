@@ -19,7 +19,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 13. Page and sections `#ffffff` unless the user or brief asked otherwise.
 14. No lorem ipsum, "[Name]", TODO, `href="#"` or markdown asterisks on the page.
 15. No em dash and no colon inside a sentence anywhere in page copy (`copy.md`).
-16. A kit page exists (`build.md`, § 9) and every component on the pages comes from it with all its states; a new component went into the kit first.
+16. A kit page exists (`build.md`, § 9) and every component on the pages comes from it with all its states; a new component went into the kit first; the reply carries the match table (SKILL.md, rule 11), all ✓.
 
 ## Pre-ship check
 
