@@ -1,7 +1,7 @@
 {
   "name": "atelier",
   "displayName": "Atelier",
-  "description": "Design and build websites and landing pages that look designer-made on the first try, from a brief and references, without Figma. Plain Markdown skill: no scripts, hooks or commands.",
+  "description": "Design and build any interface (sites, landing pages, web apps, admin panels, dashboards, mobile screens) that looks designer-made on the first try, from a brief and references, without Figma. Plain Markdown skill: no scripts, hooks or commands.",
   "author": {
     "name": "oleksnd",
     "url": "https://github.com/oleksnd"

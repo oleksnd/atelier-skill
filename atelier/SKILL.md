@@ -1,11 +1,11 @@
 ---
 name: atelier
-description: Design and build websites, landing pages and web UI that look designer-made on the first try, from a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for a landing page, website, page from a brief, "make it like this example", redesign, polish, page critique, site copy, web animation, and for UI on any web page or app: forms, buttons, menus, popovers, tooltips, toasts, hover and press states, micro-interactions (лендинг, сайт, страница по ТЗ, «сделай как на примере», редизайн, форма, кнопка, состояния, анимация интерфейса).
+description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try, not only landing pages: websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса).
 ---
 
 # Atelier
 
-Build, from a brief and examples, a page that looks on the first try like the work of a strong designer and a careful front-end developer. No mockup: the design spec (step 3) replaces it, and the code is final from the start. Work like a designer with a client: ask for the material that decides the result, offer a concrete pick for every key decision, let the user steer. Key decisions are confirmed, never made silently; small ones (which shadow, which easing) you make by these rules and report briefly.
+Build, from a brief and examples, any interface (a landing page, site, web app, admin panel, dashboard, mobile screen) that looks on the first try like the work of a strong designer and a careful front-end developer. No mockup: the design spec (step 3) replaces it, and the code is final from the start. Work like a designer with a client: ask for the material that decides the result, offer a concrete pick for every key decision, let the user steer. Key decisions are confirmed, never made silently; small ones (which shadow, which easing) you make by these rules and report briefly.
 
 Read a reference when a step reaches it, not all at once.
 
@@ -130,7 +130,7 @@ Check-ins matter most here: the first asks for the product and the one action if
 A refinement preserves, a redesign replaces: change only the named part.
 
 - **Critique** ("rate it", "what's wrong"): change nothing. Score 1–5: first screen, hierarchy, type, color, rhythm, copy, responsive, proof, motion. Top 5 problems: where, why it hurts, the fix. Ask what to fix.
-- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec; the project's tokens or `build.md`, § 1. Read `build.md`, § 3–6 and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines.
+- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec; the project's tokens or `build.md`, § 1. Read `build.md`, § 3–6 and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines. A native mobile app keeps the same design rules, written in its platform's stack and conventions.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
 - **Bolder** ("boring"): one strong move with what's already there (`h1` up a size step, more accent area or the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
 - **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.

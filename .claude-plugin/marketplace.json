@@ -1,6 +1,6 @@
 {
   "name": "atelier-skill",
-  "description": "Atelier: a skill for designer-quality websites and landing pages from a brief.",
+  "description": "Atelier: a skill for designer-quality interfaces: sites, landing pages, web apps, dashboards from a brief.",
   "owner": {
     "name": "oleksnd",
     "url": "https://github.com/oleksnd"
@@ -9,7 +9,7 @@
     {
       "name": "atelier",
       "source": "./",
-      "description": "Design and build websites and landing pages that look designer-made on the first try, from a brief and references, without Figma.",
+      "description": "Design and build any interface (sites, landing pages, web apps, admin panels, dashboards, mobile screens) that looks designer-made on the first try, from a brief and references, without Figma.",
       "category": "design",
       "tags": ["landing-page", "website", "web-design", "frontend"]
     }
