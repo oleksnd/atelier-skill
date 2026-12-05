@@ -138,15 +138,15 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - `alt` says what the image shows that the text doesn't (decorative `alt=""`), `aria-label` on icon buttons.
 - Touch targets ≥ 44 × 44 px; everything works by keyboard, focus order matches visual order.
 
-## 8. UI kit: shadcn/ui by default
+## 8. UI kit: our own look on shadcn's skeleton
 
-A kit the project already uses, or one the user named, comes first. Otherwise default to **shadcn/ui** (MIT): its CLI copies component source into the project (`components/ui/`), on accessible primitives (Radix, or Base UI) with semantic CSS variables; docs index for agents at `ui.shadcn.com/llms.txt`.
+The project's kit, or one the user named, comes first. Otherwise we design our own kit on the kit page (§ 9). Its look comes from the reference the user gave (measured in step 2) and the direction, in that order; a stock kit never sets the look.
 
-- **Fits** React with Tailwind (Next.js, Vite, Astro with React). Plain HTML, a single file or a chat artifact where nothing can be installed: don't pull React in, hand-write the controls on shadcn's anatomy and token roles. That is still the shadcn choice, and the decision card says so.
-- **The only default.** No other kit or design system is suggested: variety comes from the direction (`visual.md`, § 6), never from swapping kits. Another one only when the project has it or the user names it.
-- **Connecting is the user's call** (rule 1): ask once, saying what it adds; on yes, give them the commands to run (`npx shadcn@latest init`, then `npx shadcn@latest add button input dialog …` for only what the plan needs), checking flags against `ui.shadcn.com/docs` first. The official MCP server is optional and also needs consent.
-- **Controls only** (button, input, select, checkbox, dialog, sheet, dropdown, tabs, accordion, tooltip, toast, form); sections come from `layout.md`, not ready blocks.
-- **It must not look like shadcn**: the stock gray theme, default radius and small type are tells. Map the spec onto its variables (`--background` = `--bg`, `--foreground`, `--primary` / `--primary-foreground` = the accent pair, `--muted-foreground`, `--border`, `--ring`, `--radius`, our fonts), size controls by § 5, add the hover, press and motion the stock components lack.
+**shadcn/ui is the skeleton, not the style.** Use it as the reference for anatomy, so nothing is forgotten or mixed up: which controls exist (button, input, select, checkbox, radio, switch, dialog, sheet, dropdown, tabs, accordion, tooltip, toast, form), their parts, states, keyboard behavior, ARIA and token roles (`--background`, `--foreground`, `--primary` / `--primary-foreground`, `--muted-foreground`, `--border`, `--ring`, `--radius`). Docs index for agents: `ui.shadcn.com/llms.txt`. No other kit or design system is suggested: variety comes from the reference and the direction, never from swapping kits.
+
+- **Stock shadcn on a landing is a defect**: its gray theme, default radius, small type, thin outline buttons and card-in-border sections are tells. If the result could be recognized as shadcn, the kit was not designed.
+- **Code** (React with Tailwind, the user agreed, rule 1): its components may be installed and restyled to our tokens; give the user the commands (`npx shadcn@latest init`, then `npx shadcn@latest add` only what the plan needs), checking flags against `ui.shadcn.com/docs` first. Plain HTML, a single file or a chat artifact: hand-write the controls on its anatomy, don't pull React in.
+- **Controls only**; sections come from `layout.md`, never ready blocks.
 
 ## 9. Kit page
 
