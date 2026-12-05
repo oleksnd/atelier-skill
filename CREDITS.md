@@ -10,7 +10,7 @@ Atelier was inspired by the work of these authors, credited here in accordance w
 - **Impeccable**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Paul Bakaus.
 - **Skills by Ibelick**: [ibelick/skills](https://github.com/ibelick/skills), Julien Thibeaut, MIT License.
 
-The UX knowledge in `references/ux.md` is an editorial digest, in our own words, of ideas published by **Nielsen Norman Group** ([nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/)), including Jakob Nielsen's 10 usability heuristics.
+The UX knowledge in `references/ux.md` is an editorial digest, in our own words, of ideas published by **Nielsen Norman Group** ([nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/)), including Jakob Nielsen's 10 usability heuristics, and of ideas from Don Norman (*The Design of Everyday Things*, [jnd.org](https://jnd.org/)), John Maeda (*The Laws of Simplicity*), Larry Tesler's law of conservation of complexity (as presented by [Laws of UX](https://lawsofux.com/)), the [GOV.UK design principles](https://www.gov.uk/guidance/government-design-principles), IDEO's design thinking ([ideo.com](https://www.ideo.com/)) and Jessica Enders on form design.
 
 Thank you for sharing your work openly.
 

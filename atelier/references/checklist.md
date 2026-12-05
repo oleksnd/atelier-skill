@@ -10,7 +10,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 4. `overflow-x: clip` on `html` and `body`, never `100vw`; no horizontal scroll at 320–1920.
 5. Every interactive element has hover (mouse), visible `:focus-visible` and `:active`; every illustration and mockup the page has is animated, none added to animate (`motion.md`, § 1).
 6. Every animation has a reduced-motion variant; content visible with JS off.
-7. No invented numbers, testimonials, logos, names, awards or prices; forms never fake success.
+7. No invented numbers, testimonials, logos, names, awards or prices; forms never fake success; no pressure or tricks: fake countdowns or scarcity, pre-ticked consent, shaming declines, exits harder than entries, fees shown late (`ux.md`, § 4).
 8. No eyebrows, decorative badges or chips, `01 / 02` without a real sequence, fake "LIVE" or "SCROLL" cues.
 9. No `A · B · C` lines, `Learn more →` arrows, decorative colored dots before captions.
 10. No purple-blue gradients, neon on dark, card in a card, emoji for icons, drawn browser window, decorative glass or glow.
@@ -41,7 +41,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Forms**: fields, radios and buttons look like the product's own, not a new style; each control fits its answer (stacked radios for a short choice, segments for views); every field labeled, 24 px between fields, a follow-up field under its option; empty fields flagged only on submit, errors cleared as soon as fixed; a modal has a fixed header and footer, a text Cancel, scrolls in the body, traps and returns focus, closes on Esc, keeps submit enabled (`build.md`, § 6).
 
-**Usability** (`ux.md`): the walk done on the main task at 390 and 1440, every blocker fixed; next to the main button, what happens after and the answer to the worry; you-are-here shown (current nav item, step N of M); every step has an exit and the browser's Back works; nothing that isn't clickable looks clickable; unhappy paths designed (empty, no results, failure with input kept); irreversible actions confirmed by name, reversible ones undoable; key facts are real text.
+**Usability** (`ux.md`): the walk done on the main task at 390 and 1440, every blocker fixed and the changed steps walked again; the job line has a verb and no component; nothing the brief didn't ask for, nothing opens on arrival; no cut left the visitor with new work; with minimal styling every control still reads as one (outlines, underlines, labels, field borders, scrollbars), and sits beside what it controls; next to the main button, what happens after and the answer to the worry; you-are-here shown (current nav item, step N of M); every step has an exit and the browser's Back works; nothing that isn't clickable looks clickable; unhappy paths designed (empty, no results, failure with input kept); irreversible actions confirmed by name, reversible ones undoable; key facts are real text.
 
 **Consistency** (SKILL.md, rule 11): the kit page exists and is linked in the footer during development; every component on the pages is in it with all states, and matches it; every button, field, card, chip and dialog matches its twin elsewhere in shape, radius, height, fill and type size; no new size between the existing ones; no role wearing another role's shape (a field shaped like a button).
 
