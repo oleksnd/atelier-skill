@@ -84,7 +84,7 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
 - **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler; each state moves one step down the same neutral or accent scale (fill: rest → hover +1 → active +2; borders likewise). Solid neutrals by default; alpha only for overlays and shadows.
 - **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` and `autocapitalize="none"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Labels, errors and submit: § 6.
-- **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap` (`x mandatory`, slides `start`), not a JS swipe; a JS swipe gets `touch-action: pan-y`.
+- **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A bar fixed to the bottom adds `env(safe-area-inset-bottom)` to its padding. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap` (`x mandatory`, slides `start`), not a JS swipe; a JS swipe gets `touch-action: pan-y`.
 - **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.
 
 ## 6. Forms and modal forms
@@ -137,6 +137,8 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - A "Skip to content" link first in the tab order. One `h1`, headings in order, `<nav>`, `<main>`, `<footer>`, real lists and tables, `<button>` for actions, `<a>` for links.
 - `alt` says what the image shows that the text doesn't (decorative `alt=""`), `aria-label` on icon buttons.
 - Touch targets ≥ 44 × 44 px; everything works by keyboard, focus order matches visual order.
+- `<html lang>` and a `<title>` naming the page; a focused element is never hidden under a sticky header (`scroll-padding-top` equal to its height); errors tied to their field (`aria-invalid`, `aria-describedby`); toasts and async results in a `role="status"` region; anything done by dragging also works by click or keys; paste is never blocked in password and code fields.
+- Price, hours, address, terms and contacts are real text in the markup, never only in an image or behind a script (`ux.md`, § 4).
 
 ## 8. UI kit: our own look on shadcn's skeleton
 

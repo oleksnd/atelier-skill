@@ -16,6 +16,7 @@ atelier/
     copy.md                copy that doesn't read as AI-written, notes for Russian-language pages
     motion.md              animation: when to move, curves and durations, choreography, recipes
     build.md               tokens, honest placeholders and forms, no layout shift, states, UI kit
+    ux.md                  how people scan, choose and err; the worry at the action, conventions, errors, the usability walk
     checklist.md           the hard floor and the pre-ship check
     init.md                the init interview and the project rules it writes
 ```

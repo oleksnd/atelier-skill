@@ -47,7 +47,7 @@ Before the first sentence, from the brief, client files or old site, word for wo
 | An enemy | a habit or category, never the reader | pain line, one section |
 | The offer | price, trial, terms, the one action | buttons, the close |
 
-An empty field stays empty: its section shrinks, goes, or gets a slot. A thin brief is no reason to stop. Only when the user asks for copy (not a build) may you ask up to six questions in one message: who switched to you and from what; the one number you'd bet on; the most common objection; what you're bad at or not for; an odd true detail; three real customer messages.
+An empty field stays empty: its section shrinks, goes, or gets a slot. A thin brief is no reason to stop. Only when the user asks for copy (not a build) may you ask up to six questions in one message, each about a concrete recent case rather than "in general" (`ux.md`, § 5): the last customer who switched to you, from what, and what decided it; the one number you'd bet on; the objection you heard most recently; what you're bad at or not for; an odd true detail; three real customer messages.
 
 ## 2. Voice
 
@@ -82,7 +82,7 @@ A section exists only if the brief has true material for it: five full sections 
 - **Someone answers for the page**: the real company name, a way to reach a person, a source beside every figure.
 - **Proof next to the claim**, from named people in the brief.
 - **Numbers in sentences, with units**, uneven where real (212, 38 %, "4.5 hours a week"). Repeat the product's name instead of cycling "the platform, the tool".
-- **Words per screen**: 35–50 on a product, service or place page, 60–80 on software (UI mocks and code excluded). Cut in order: the second sentence under a heading, card bodies to one sentence of 12–18 words, the fourth card, a list the picture already shows.
+- **Words per screen**: 35–50 on a product, service or place page, 60–80 on software (UI mocks and code excluded). Cut in order: the second sentence under a heading, card bodies to one sentence of 12–18 words, the fourth card, a list the picture already shows. Never cut what the visitor needs to decide: price, what's included, terms, a way to reach a person, the next step.
 
 ## 5. Moves by section
 
@@ -109,7 +109,7 @@ Mood, an enemy or product news never take the `h1`; they may open the sub-line o
 
 **Prices, FAQ, booking**: plain facts. Perks priced and literal ("Late checkout until 14:00 for 15 euros"). The real objection with a flat answer ("Can I take my data out? Yes, every table exports as CSV").
 
-**Buttons**: a verb plus what the visitor gets, 1–5 words ("Book a trial class", «Записаться на пробный урок»). Never Submit, Learn more, Click here, «Отправить», «Подробнее». The main action has one wording in nav, hero, close and mobile bar; a second button says where it leads ("See the rooms first"). **The close** restates the hero's promise with one new fact and the main action word for word.
+**Buttons**: a verb plus what the visitor gets, 1–5 words ("Book a trial class", «Записаться на пробный урок»). Never Submit, Learn more, Click here, «Отправить», «Подробнее». The main action has one wording in nav, hero, close and mobile bar; a second button says where it leads ("See the rooms first"). Under the main button of a form or purchase, one plain line answers the worry at the action: what happens next and when, cost, how to cancel ("We reply within two hours by email. No calls."), from the brief or a slot (`ux.md`, § 1). **The close** restates the hero's promise with one new fact and the main action word for word.
 
 **Microcopy**: a label says what goes in ("Arrival date") and is not replaced by a placeholder. An error names the field and what to enter ("We're closed on Mondays. Choose Tuesday to Sunday."). A confirmation says what happened in the button's words, with the timing from the brief. Empty states and 404s are one sentence with a fact and a link.
 
