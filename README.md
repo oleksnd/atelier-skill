@@ -16,7 +16,7 @@ atelier/
     copy.md                copy that doesn't read as AI-written, notes for Russian-language pages
     motion.md              animation: when to move, curves and durations, choreography, recipes
     build.md               tokens, honest placeholders and forms, no layout shift, states, UI kit
-    ux.md                  how people scan, choose and err; the worry at the action, conventions, errors, the usability walk
+    ux.md                  orders by step: frame the task, plan and cut, make it obvious, status and honesty, the usability walk
     checklist.md           the hard floor and the pre-ship check
     init.md                the init interview and the project rules it writes
 ```
@@ -33,6 +33,12 @@ AI agents forget what you want: they skim a skill, then build what they would bu
 4. **Every session reads them.** In Claude Code the agent adds `@DESIGN.md` to `CLAUDE.md`, which Claude Code loads into every session; an `AGENTS.md` gets a pointer for Codex, Cursor and others. In claude.ai without files you get the block as text to paste into your Project instructions.
 
 From then on the agent reads the rules before any UI task and checks its work against them before saying "done". On each new page its decision card fills settled lines "from DESIGN.md" instead of asking again; with *strict* chosen, it waits for your yes before writing code. To change a rule, just say so: it goes into `DESIGN.md` first. Run init again to revise the answers.
+
+## Critical thinking (on by default)
+
+Atelier makes the agent the UX expert in the room. Before building what you ask, it asks "why this?" against its UX rules: a select with three options instead of radios, three buttons for one goal, a table where people browse pictures, text nobody needs, a control far from what it controls, something that looks clickable and isn't, a request that serves the company against the visitor. This is checking, not doubting: a request that holds up is built without a word. Only when it breaks a UX principle or is clearly worse does the agent speak, in one line that names the principle and the alternative it recommends ("You asked X → Y: principle, because Z"), on its decision card, at most three such lines, never about taste and never a bare "I disagree". Then it follows your strictness: *strict* waits for your yes, *balanced* builds the better option and keeps yours one word away ("as asked"), *free* builds it and reports. Insist once and it builds what you asked and never raises it again.
+
+`/atelier init` writes it into the project rules as on. Turn it off with `/atelier critical off` or «отключи критическое мышление»: the agent then builds as asked (the hard floor of honesty and accessibility still holds). `/atelier critical on` brings it back.
 
 ## Installation
 

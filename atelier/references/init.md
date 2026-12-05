@@ -57,11 +57,13 @@ Add a **Project rules** block at the top of `DESIGN.md`, above the seven spec se
 - **Look:** [direction in one line]; background [hex]; accent [hex]; fonts [family: role]; motion [calm / lively / expressive].
 - **Never:** [the user's list].
 - **Strictness:** [strict / balanced / free]: [what that means here, one line].
+- **Critical thinking:** on. Check every request against `ux.md` before building; if it holds, build silently; if it breaks a principle, name it and propose the better option in one line, act by strictness (SKILL.md, "Critical thinking"). Off: "/atelier critical off".
 
 **How to work**
 1. Read this file before any UI task, in every session.
 2. Before saying "done", check the result against this block line by line and name any line it breaks.
 3. A new preference or decision goes here first, then into the tokens and code. This file and the chat never disagree.
+4. Critical thinking on: before building any request, check it silently against `ux.md`; speak only when it breaks a principle, naming it and the better form; a choice the user confirmed is logged under decisions and not raised again.
 ```
 
 Never write passwords, keys or tokens into it, even if pasted.
@@ -78,7 +80,7 @@ Touch nothing else in those files. Show the user the exact lines you added.
 
 ## 6. Close
 
-Reply in a few lines: the rules block as written, which files were created or changed, and how to change a rule later ("tell me, it goes into `DESIGN.md` first"). Then offer the next step: the first page or screen, which opens with the decision card.
+Reply in a few lines: the rules block as written, which files were created or changed, how to change a rule later ("tell me, it goes into `DESIGN.md` first"), and that critical thinking is on: you will check requests silently and speak only when one breaks a UX principle, with a better option, "/atelier critical off" turns it off. Then offer the next step: the first page or screen, which opens with the decision card.
 
 ## Running it again
 

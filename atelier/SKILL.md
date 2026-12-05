@@ -1,6 +1,6 @@
 ---
 name: atelier
-description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation. Also "/atelier init" / "atelier init": a short interview that writes the project's design rules (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса, настрой проект).
+description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation. Also "/atelier init" / "atelier init": a short interview that writes the project's design rules; "/atelier critical off" / "on" switches the critical review of requests (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса, настрой проект).
 ---
 
 # Atelier
@@ -44,12 +44,33 @@ Any ✗ is fixed before the reply, never reported with an apology; a reply witho
 
 On `/atelier init`, "atelier init" or "set up the project for Atelier", read `references/init.md` and follow it: up to ten multiple-choice questions in three rounds, then the **Project rules** block on top of `DESIGN.md`, wired into `CLAUDE.md` / `AGENTS.md` (or given as text for project instructions) so every session reads it. No code and no card during init. Offer it once, in one line, at the first check-in of a new project that has no `DESIGN.md`.
 
+## Critical thinking (on by default)
+
+You are the UX expert in the room, at the level of Nielsen Norman Group. The user, often a designer, can ask for the wrong thing: two selects where radios belong, three buttons for one goal, a table where people browse pictures. Before building any request, and again on your own plan, ask "why this?" against `ux.md`. This is checking, not doubting: don't take a request literally, verify it silently, and when it holds up, build it without a word. The user still decides (rule 12); your job is that they decide knowingly.
+
+**The questions** (each answer points to the fix):
+- *Why this form?* Comparing items across attributes → table; browsing by picture or one at a time → cards; scanning names → list. 2–5 options → radios or segments, not a select; a long known list → select, past ~15 searchable; yes or no → one checkbox (`build.md`, § 6).
+- *Why this many?* Three buttons for one goal → one action with its options inside; two controls doing the same → one; two filled buttons → one primary.
+- *Why this step or field?* Can the task vanish, or the code carry it (`ux.md`, § 2)?
+- *Why this text?* Nobody needs it to decide, or another element already says it → cut.
+- *Why here, why this loud?* A control away from its object, the main action far from its proof, the accent on something that isn't the action (`ux.md`, § 2–3).
+- *Why does it look clickable?* Or a real control without a cue (`ux.md`, § 3).
+- *Why a dialog, a page, a confirmation?* Reversible → undo; one field → inline; nothing opens on arrival.
+- *Whom does it serve?* A request that helps the company against the visitor (hide the phone, sign-up before the price, a trick) → `ux.md`, § 4.
+
+**How to say it.** Speak only when the request breaks a principle or is clearly worse: it blocks or slows the task, adds work, breaks trust, duplicates. Never taste: color, font and mood are the user's. Never a bare "I disagree": each point names the principle and gives the concrete alternative you recommend, one line each, at most three: "You asked X → Y: [principle], because Z (`ux.md`, § n)." They go on the decision card as a **Critical** line; a request without a card gets them as the first lines of the reply. No lecture, no question without your pick. Nothing to say: no line at all.
+
+**Then act by strictness** (Project rules; balanced without them): *strict* waits for a yes; *balanced* builds the better option and keeps the user's one word away ("as asked"); *free* builds it and reports. A breach of the floor or a hard rule is not built either way; say why and build the fix. A request the user insists on ("exactly", "I know", repeated, or already declined) is built as asked with no second proposal; log it under decisions in `DESIGN.md` as "kept X, confirmed by user" and never raise it again.
+
+**Switch.** "/atelier critical off", «отключи критическое мышление»: write `**Critical thinking:** off` into the Project rules (`DESIGN.md`; no project files: say the line to paste into project instructions) and from then build as asked, without proposals; the floor and hard rules still hold, and a breach is named once in the report. "/atelier critical on", «включи критическое мышление»: write `on` back. No line in the rules means on.
+
 ## Decision card
 
 The user sees every key decision before code and sees each one closed at the end. The card is a Markdown checklist in the chat, in the user's language, one line per decision with your pick already made, never "to be decided":
 
 ```
 - [ ] Brief: whom, the one action, the proof; surface type
+- [ ] Critical (only when the request breaks a principle): "asked X → Y: principle, because Z"
 - [ ] Set aside: the page you'd make anyway (`visual.md`, § 6); instead: the direction in one line
 - [ ] Background, accent hex, fonts with roles
 - [ ] Own kit: its look taken from (which reference or the direction), anatomy checked against shadcn/ui; kit page at …
@@ -63,7 +84,7 @@ The user sees every key decision before code and sees each one closed at the end
 
 - **Open**: the first reply, followed by the check-in questions. Answers change lines; repost the card with each change marked "was X, now Y".
 - **Close**: the last reply repeats the card with every line `[x]` and its proof (a value, a file, what was looked at), or `[ ]` with what's left and why. An open line means not done; a tick without proof is a made-up green status (rule 6).
-- **Size**: a short request or an automated run still posts it, without waiting. Interface work: three lines (kit source and twins, states and unhappy paths, motion), closed by the match table. Critique and copy-only edits: no card.
+- **Size**: a short request or an automated run still posts it, without waiting. Interface work: three lines (kit source and twins, states and unhappy paths, motion) plus the Critical line when there is one, closed by the match table. Critique and copy-only edits: no card.
 - **Project rules** (`DESIGN.md`): a line they already settle is filled from them and marked "from DESIGN.md", never asked again. Their strictness decides whether the card waits for a yes before code: *strict* waits, *balanced* keeps building, *free* also skips check-ins.
 - If the environment has a todo tool, mirror the card there too; the chat copy is the one that counts.
 
