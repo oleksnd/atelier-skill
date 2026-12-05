@@ -142,14 +142,11 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 A kit the project already uses, or one the user named, comes first. Otherwise default to **shadcn/ui** (MIT): its CLI copies component source into the project (`components/ui/`), on accessible primitives (Radix, or Base UI) with semantic CSS variables; docs index for agents at `ui.shadcn.com/llms.txt`.
 
-- **Fits** React with Tailwind (Next.js, Vite, Astro with React). For plain HTML don't pull React in: hand-write the controls following shadcn's anatomy and token roles.
+- **Fits** React with Tailwind (Next.js, Vite, Astro with React). Plain HTML, a single file or a chat artifact where nothing can be installed: don't pull React in, hand-write the controls on shadcn's anatomy and token roles. That is still the shadcn choice, and the decision card says so.
+- **The only default.** No other kit or design system is suggested: variety comes from the direction (`visual.md`, § 6), never from swapping kits. Another one only when the project has it or the user names it.
 - **Connecting is the user's call** (rule 1): ask once, saying what it adds; on yes, give them the commands to run (`npx shadcn@latest init`, then `npx shadcn@latest add button input dialog …` for only what the plan needs), checking flags against `ui.shadcn.com/docs` first. The official MCP server is optional and also needs consent.
 - **Controls only** (button, input, select, checkbox, dialog, sheet, dropdown, tabs, accordion, tooltip, toast, form); sections come from `layout.md`, not ready blocks.
 - **It must not look like shadcn**: the stock gray theme, default radius and small type are tells. Map the spec onto its variables (`--background` = `--bg`, `--foreground`, `--primary` / `--primary-foreground` = the accent pair, `--muted-foreground`, `--border`, `--ring`, `--radius`, our fonts), size controls by § 5, add the hover, press and motion the stock components lack.
-
-**Alternatives: offer, never install.** Mention one in a line with its official link only when the user asks about kits or the project clearly fits; setting it up is the user's decision, done outside this skill. Never suggest piping a downloaded script into a shell (`curl … | sh`); point to the official release page or package. Give only these addresses: lookalike repositories with the same names exist.
-- **Astryx** (Meta, MIT, beta): a full React 19 design system with themes, templates, CLI and MCP server, for a React 19 project that wants a whole system and accepts beta. `github.com/meta/astryx`, `astryx.atmeta.com`.
-- **Open Design** (Apache-2.0): not a kit, a local design workspace over a coding agent (canvas, prototypes, team feedback), for seeing and discussing the design before code. `github.com/nexu-io/open-design`, `open-design.ai`.
 
 ## 9. Kit page
 
