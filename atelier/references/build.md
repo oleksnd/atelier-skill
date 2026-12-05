@@ -9,7 +9,7 @@ Every color and font goes through a token; after this block, no color literals a
 ```css
 :root {
   /* color roles, OKLCH */
-  --bg: #ffffff;     /* white unless the user asked otherwise */
+  --bg: #ffffff;     /* white or near-white (taste.md, § 1) unless the user asked otherwise */
   --surface: ;       /* inner panels, light neutral */
   --text: ;
   --text-muted: ;    /* ≥ 4.5:1 on white */
@@ -17,12 +17,12 @@ Every color and font goes through a token; after this block, no color literals a
   --accent-text: ;
   --border: ;
   --font-display: ; --font-body: ;
-  --fs-small: 0.875rem; --fs-body: 1rem; --fs-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.5625rem);
-  --fs-h2: clamp(2.25rem, 1.2rem + 2.6vw, 3.25rem);
-  --fs-h1: clamp(2.75rem, 1rem + 5.2vw, 5.25rem);
+  --fs-small: 0.875rem; --fs-body: 1rem; --fs-h3: clamp(1.125rem, 1rem + 0.35vw, 1.375rem);
+  --fs-h2: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem);   /* 28 → 40; restrained by default */
+  --fs-h1: clamp(2.5rem, 1.6rem + 2.8vw, 3.5rem);    /* 40 → 56; loud 72–96 only by taste.md, § 5 */
   --s-1: 2px; --s-2: 4px; --s-3: 8px; --s-4: 12px; --s-5: 16px;
   --s-6: 24px; --s-7: 40px; --s-8: 64px; --s-9: 96px; --s-10: 144px;
-  --section: clamp(4.5rem, 2.9rem + 6.8vw, 9rem); /* 72 at 375 → 144 at 1440 */
+  --section: clamp(5rem, 2.2rem + 12vw, 12.5rem); /* 80 at 375 → 200 at 1440 */
   --radius: ;
   --shadow: 0 1px 2px oklch(20% 0.01 <hue> / 0.05);
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -79,7 +79,7 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 ## 5. States and controls
 
-- **One filled primary button** per section; a second is outlined or text and goes elsewhere. Height 44–52 px, fields match the neighboring button. Button and main-link labels never wrap at 320–1920.
+- **One filled primary button** per section, the darkest fill on the page; a second is a light tone (3–5 % off the background), outlined or text and goes elsewhere (`taste.md`, § 4). Height 44–48 px on landing pages, 32–36 px in compact interfaces with a 44 px hit area on touch, fields match the neighboring button. Button and main-link labels never wrap at 320–1920.
 - **Eight states**: default, hover, `:focus-visible`, `:active`, disabled, loading, error, success; hover and press values in `motion.md`, § 1. Disabled via `opacity: 0.55`, `cursor: not-allowed` and the attribute.
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
 - **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler; each state moves one step down the same neutral or accent scale (fill: rest → hover +1 → active +2; borders likewise). Solid neutrals by default; alpha only for overlays and shadows.

@@ -31,20 +31,20 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 
 | Role | Size at 1440 |
 | --- | --- |
-| `h1` | 84 px (long 60, short poster up to 128) |
-| `h2` | 52 px, never under 40 |
-| `h3` | 25 px |
-| Lead under `h1` | 21 px |
+| `h1` | 56 px (44–64, restrained by default); loud 72–96 only for a short manifesto or as hero + ending bookends (`taste.md`, § 5) |
+| `h2` | 40 px (28–44), never under 28 |
+| `h3` | 20 px (18–24) |
+| Lead under `h1` | 18–20 px |
 | Body | 16–18 px |
 | Caption, meta, table header | 14 px |
 
-- `h1` ≈ 1.5× `h2`, `h2` ≈ 2× `h3`. Below the first screen at most four sizes (`h2`, `h3`, body, caption); separate subheads, buttons and labels by weight and color. Nothing under 13 px in the first screen.
-- **Different clearly or identical**: neighboring levels differ by size ×1.2 or more, a weight jump of 300 or a text-color step (main vs muted), or they are made the same. A near-miss (17 vs 18 px, gaps of 24 and 32 side by side, two close grays) reads as a mistake. The same role looks identical everywhere (cards, buttons, captions, links; links in running text underlined).
+- `h1` ≈ 1.3–1.6× `h2`, `h2` ≈ 2× `h3`. Below the first screen at most four sizes (`h2`, `h3`, body, caption); separate subheads, buttons and labels by weight and color. Nothing under 13 px in the first screen.
+- **Different clearly or identical**: neighboring levels differ by size ×1.2 or more, a weight step (400 → 500 at small sizes) or a text-color step (main vs muted), or they are made the same. A near-miss (17 vs 18 px, gaps of 24 and 32 side by side, two close grays) reads as a mistake. The same role looks identical everywhere (cards, buttons, captions, links; links in running text underlined).
 - **Chrome recedes**: what orients (nav links, footer links, breadcrumbs, meta, icons) sits a step quieter than the content, in muted color and smaller size; only the mark and the action word stay strong.
 - **Focal point by exception**: in a group of like items the one to see first breaks exactly one property (size, fill, color, position). One exception per group, otherwise nothing leads.
 - Heading to its line 16–24 px; heading block to content 48–64; card padding 32–40.
 - **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. The gap between groups is at least 2× the gap inside them; a label or caption sits closer to its own thing than to the next (8 px to its field, 24+ to the next). Spacing outweighs color and shape, so fix grouping with gaps first; more above a heading than below.
-- **Between sections** mix 120, 144 and 176 px (64 where a requested colored background changes). Cure emptiness with mass, not smaller gaps.
+- **Between sections** 160–256 px at 1440, at least 3–4× the gaps inside a block; the key block gets the largest (`taste.md`, § 6). 64 where a requested colored background changes. Cure a sparse page with mass, not smaller gaps.
 - **Fluid, not jumps**: sizes and large gaps glide by `clamp()` between their 375 and 1440 values. Large things shrink most, small ones not at all: at 375 section gaps are about half (64–96) and heading-to-content gaps about two thirds, while gaps of 16 px and under, body and captions stay the same; headings shrink so the size ratio between levels drops from ~1.33 to ~1.2.
 - **6–9 sections** with hero and footer, 5 on a thin brief, no fewer.
 
@@ -74,7 +74,7 @@ Choose by the visitor's job and vary between projects. Text left / image right /
 
 - **Heights in `svh`**, never `vh` or `dvh`: `dvh` recalculates as the phone toolbar hides and the section jumps. `dvh` only for full-screen overlays.
 - Even, Stage, Banner, Corridor: space below content 1–1.5× the space above, content bottom within 160 px of the fold. Extra height goes to the visual or type, never text.
-- **The visual is large**: 6–7 cols and from 60 % height (520 px at 900), or a vertical object at 75 % across 4–5 cols. Text and visual centers within 60 px, 48–120 px apart. No visual: headline 84 px+ across 8–12 cols, or Banner with the first section before 640 px.
+- **The visual is large**: 6–7 cols and from 60 % height (520 px at 900), or a vertical object at 75 % across 4–5 cols. Text and visual centers within 60 px, 48–120 px apart. No visual: the loud scale across 8–12 cols, or Banner with the first section before 640 px.
 - **Headline length**: up to 20 characters at full size, line height 0.9–1.0; 21–50 normal large; 51–90 smaller or broken by meaning (check at 375); over 90 rewrite. Under it one line of 12–25 words, one main button, an optional quiet second.
 - No strip of numbers or badges at the bottom of the first screen, no rule under it.
 - **Signature**: one memorable thing, the strongest real thing from the brief, the largest element on the first screen (the place, the product at work, the price huge because it is the offer, a control you can touch), on the first screen.
@@ -92,7 +92,7 @@ Use 3–6 per page, never the same twice in a row; dense (grid, table, bento, li
 6. **Table**: full width, 4–5 rows of 56–72 px, `tabular-nums`, name column one weight bolder, horizontal lines only.
 7. **Numbers**: 3–4 real numbers from the brief, large, with unit and caption, vertical dividers.
 8. **Steps**: 3–4 stages as a real `<ol>`, only for a real process; no "01" above headings.
-9. **Statement**: one sentence across 8–10 cols, 2–3 lines, 52–84 px. Once per page.
+9. **Statement**: one sentence across 8–10 cols, 2–3 lines, 40–56 px (loud 72–96 only for 2–4 words, `taste.md`, § 5). Once per page.
 10. **Strip**: a full-width band set off by thin rules or air (a color fill only on request) holding what the job needs: slots, purchase, store buttons, date and address. Not email by default.
 11. **Form**: fields on 6–7 cols beside a heading and 2–4 facts, or beside who the form is for and the other path for the rest ("Smaller team? Start in the console"); fields 48–56 px, one main button worded like the nav's. A long form (an application) sits on one surface: title, one line naming what it is for, a divider, then the fields; anatomy in `build.md`, § 6.
 12. **Rail**: a horizontal row past the container edge, 5+ items, the next one cut, scrollable by finger and keyboard, with snap.

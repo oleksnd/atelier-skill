@@ -11,6 +11,7 @@
 atelier/
   SKILL.md                 the process: rules, steps, edit modes, report
   references/
+    taste.md               the author's taste, always on: the design code and its ranges
     layout.md              page anatomy, grid and sizes, hero layouts, section compositions
     visual.md              type, color, surfaces, imagery, product UI in HTML, art direction
     copy.md                copy that doesn't read as AI-written, notes for Russian-language pages
@@ -33,6 +34,12 @@ AI agents forget what you want: they skim a skill, then build what they would bu
 4. **Every session reads them.** In Claude Code the agent adds `@DESIGN.md` to `CLAUDE.md`, which Claude Code loads into every session; an `AGENTS.md` gets a pointer for Codex, Cursor and others. In claude.ai without files you get the block as text to paste into your Project instructions.
 
 From then on the agent reads the rules before any UI task and checks its work against them before saying "done". On each new page its decision card fills settled lines "from DESIGN.md" instead of asking again; with *strict* chosen, it waits for your yes before writing code. To change a rule, just say so: it goes into `DESIGN.md` first. Run init again to revise the answers.
+
+## Built-in taste (always on)
+
+Atelier carries its author's taste, distilled from measuring sites the author considers references (Vercel, ElevenLabs, Beside, Cursor, Kite, Voiceflow, Notion) and from counter-examples where the same moves turn into noise. The code in one line: a white sheet, black ink, the live product in the middle, and everything else removed. In the line of Dieter Rams, Jony Ive, Teenage Engineering and Japanese minimalism: one light background, hierarchy by ink brightness, a calm neo-grotesque at light weights, emptiness as material, one meaningful accent, the product itself as the image, quiet motion, only a dark and a light button, an ending without a banner. Bold color is allowed with discipline (light planes, one hue per block, no clowning); a warm mode covers briefs that ask for coziness.
+
+Taste can't be switched off, but it never overrides you: your words, the brief and `DESIGN.md` come first, and taste decides only what they leave open. The rules are ratios and ranges, not one site's numbers, in `atelier/references/taste.md`, with a taste test the agent runs before saying "done".
 
 ## Critical thinking (on by default)
 

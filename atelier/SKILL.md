@@ -11,6 +11,7 @@ Read a reference when a step reaches it, not all at once.
 
 | File | Inside | Read at |
 | --- | --- | --- |
+| `references/taste.md` | the author's taste, always on: paper, ink, emptiness, color discipline, buttons, type scale, focus and proof, motion, illustration, interfaces, the taste test | step 3, any visual decision, before "done" |
 | `references/layout.md` | page anatomy by the visitor's job, grid and sizes, hero layouts, section compositions, nav, footer | step 3 |
 | `references/visual.md` | type, color, surfaces, imagery, product UI in HTML, own direction, exhausted styles | step 3 |
 | `references/copy.md` | plain speech, drafting and fixing copy, fact sheet, voice, section moves, AI tells | step 1 and any text |
@@ -29,7 +30,7 @@ Read a reference when a step reaches it, not all at once.
 5. **Card first, then code.** The first reply on any new page, screen or redesign is the decision card (below), with no code in it. Stop for the user only at a check-in or when they asked to approve; otherwise show the card and keep building.
 6. **Done means checked** against `checklist.md`. Never report "all checked" without a check: a made-up green status is a defect.
 7. **No tool? Say so once and continue.** Can't view the page: say it in one line and check from the code. A reference or competitor site won't open: try another browser you have (e.g. the built-in browser of the Claude app); still blocked, ask the user to allow the site through the environment's access request, and meanwhile ask for screenshots. No retry loops.
-8. **White background by default:** `#ffffff` for the page and every section. Another background, a dark theme or a style only when the user or brief asks. Never invent one (cream, beige, tinted, gradient, dark, colored fills). Color lives in the accent, imagery and type (`visual.md`, § 2).
+8. **Light background by default:** `#ffffff` or near-white (L ≥ 0.97, chroma ≤ 0.005) for the page and every section. Another background, a dark theme or a style only when the user or brief asks. Never invent one (cream, beige, gradient, dark, colored fills). Color lives in the accent, imagery and type (`taste.md`, § 1 and § 3).
 9. **Alive by default.** Every interactive element ships in the first version with hover only for a mouse (`@media (hover: hover) and (pointer: fine)`, 150–250 ms), an instant 2 px `:focus-visible` outline and a felt press (`:active` `scale(0.97)`, 160 ms `var(--ease-out)`); every illustration and mockup the page has ships animated; nothing is added just to animate (`motion.md`, § 1).
 10. **Copy reads like a person wrote it.** No copy: write a realistic draft at final length, never lorem ipsum, missing facts as slots. Raw copy: keep its facts, rewrite plainly. On the page, in any language: no em dashes, no colon inside a sentence, no lofty words, filler, corporate fog, fake intimacy or repeats (`copy.md`, "Plain speech").
 11. **Consistency: one role, one look, one source. Mandatory, every time.** The source is the project's kit page (`build.md`, § 9): every component in use with all its states. Create it on a new project, on a draft or concept built in code, and on an existing product that lacks one (copied from its code or screenshots); read it before any UI work. A component appears there first, with every state, then gets used; everywhere else it comes from the kit, never copied from a neighbor. A role the product lacks borrows from its nearest relative (a field from cards and rows, never from buttons). No new size, radius, color or shape without the user's yes. On a new project the kit's look is drawn from the references' measured system (step 2) and the direction, never from a stock kit. Once the kit exists, a later reference lends structure and rhythm only: shape, radius, height, color and type come from the kit. **Match gate before "done":** for every component added or changed, a table in the reply, with numbers measured from the rendered page (`getComputedStyle`) or, without a browser, read from the code and said so:
@@ -38,7 +39,21 @@ Read a reference when a step reaches it, not all at once.
 | --- | --- | --- | --- | --- | --- | --- |
 
 Any ✗ is fixed before the reply, never reported with an apology; a reply without the table is not done. The user's edit to the kit wins over every page.
-12. **Precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
+12. **Precedence:** the user's words and the brief, then the brand guide, `DESIGN.md` and the project's code, then the taste (below), then the rest of this skill.
+
+## Taste (always on)
+
+Atelier carries its author's taste, and it cannot be switched off. Where the user, the brief and `DESIGN.md` are silent, the taste decides; of two correct options, take the closer one. Read `references/taste.md` at step 3, before any visual decision, and run its taste test before "done". The code in brief:
+
+1. **Paper**: one light background; surfaces 2–5 % off it; dark only as a function or on request.
+2. **Ink**: one near-black in 3–4 brightness levels; a calm neo-grotesque of the Helvetica / Inter class, headings 300–600 (usually 400–500), restrained in size by default.
+3. **Ma**: emptiness is material; structure from margins, alignment, rails; a surface by tone or by line, never both plus a shadow.
+4. **The product's voice**: the first screen is the heading and the live product (or a working tool); proof is the product too; no stock people.
+5. **One flash**: monochrome interface plus one meaningful accent; bold color only with discipline (light planes, one hue per block, no clowning); gradients only with a function.
+6. **Breath**: live line graphics and interaction, all motion quiet.
+7. **Two buttons and a quiet ending**: a dark and a light button in one shape; the page ends with words and a button on its own background.
+
+Taste is not argued with the user: when they choose otherwise, build their choice.
 
 ## Init
 
@@ -58,7 +73,7 @@ You are the UX expert in the room, at the level of Nielsen Norman Group. The use
 - *Why a dialog, a page, a confirmation?* Reversible → undo; one field → inline; nothing opens on arrival.
 - *Whom does it serve?* A request that helps the company against the visitor (hide the phone, sign-up before the price, a trick) → `ux.md`, § 4.
 
-**How to say it.** Speak only when the request breaks a principle or is clearly worse: it blocks or slows the task, adds work, breaks trust, duplicates. Never taste: color, font and mood are the user's. Never a bare "I disagree": each point names the principle and gives the concrete alternative you recommend, one line each, at most three: "You asked X → Y: [principle], because Z (`ux.md`, § n)." They go on the decision card as a **Critical** line; a request without a card gets them as the first lines of the reply. No lecture, no question without your pick. Nothing to say: no line at all.
+**How to say it.** Speak only when the request breaks a principle or is clearly worse: it blocks or slows the task, adds work, breaks trust, duplicates. Never argue taste: color, font and mood are the user's; the built-in taste only fills what they leave open. Never a bare "I disagree": each point names the principle and gives the concrete alternative you recommend, one line each, at most three: "You asked X → Y: [principle], because Z (`ux.md`, § n)." They go on the decision card as a **Critical** line; a request without a card gets them as the first lines of the reply. No lecture, no question without your pick. Nothing to say: no line at all.
 
 **Then act by strictness** (Project rules; balanced without them): *strict* waits for a yes; *balanced* builds the better option and keeps the user's one word away ("as asked"); *free* builds it and reports. A breach of the floor or a hard rule is not built either way; say why and build the fix. A request the user insists on ("exactly", "I know", repeated, or already declined) is built as asked with no second proposal; log it under decisions in `DESIGN.md` as "kept X, confirmed by user" and never raise it again.
 
@@ -72,7 +87,7 @@ The user sees every key decision before code and sees each one closed at the end
 - [ ] Brief: whom, the one action, the proof; surface type
 - [ ] Critical (only when the request breaks a principle): "asked X → Y: principle, because Z"
 - [ ] Set aside: the page you'd make anyway (`visual.md`, § 6); instead: the direction in one line
-- [ ] Background, accent hex, fonts with roles
+- [ ] Background (white or near-white, cold or warm row), accent hex and where it lives, fonts with roles (`taste.md`)
 - [ ] Own kit: its look taken from (which reference or the direction), anatomy checked against shadcn/ui; kit page at …
 - [ ] Hero layout and signature
 - [ ] Sections: how many, compositions in order
@@ -143,9 +158,9 @@ Split into **take** (what makes it good) and **do our way** (brand-specific, wro
 
 ### Step 3. Design spec
 
-Read `layout.md` and `visual.md`, then write into the spec:
+Read `taste.md`, `layout.md` and `visual.md`, then write into the spec:
 
-1. **Background**: white unless asked; if not white, which and why.
+1. **Background**: white or near-white in one neutral row (cold or warm) unless asked; if otherwise, which and why.
 2. **Direction**: one line of material (ink, fonts, controls, accent, one texture). For "unique" / "not a template": three directions of two lines first (`visual.md`, § 6).
 3. **Color posture** and where the accent lives (`visual.md`, § 2).
 4. **Fonts**: one or two families with roles and why these. Confirmed choices are used as given.
@@ -173,7 +188,7 @@ Order: tokens → kit page (rule 11) → grid and container → first screen →
 
 ### Step 5. Check
 
-Do the usability walk on the main task (`ux.md`, § 5), fix the findings and walk the changed steps again, then go through `checklist.md` in full. If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
+Do the usability walk on the main task (`ux.md`, § 5), fix the findings and walk the changed steps again, then go through `checklist.md` in full and the taste test (`taste.md`). If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
 
 ### Step 6. Report
 
@@ -192,7 +207,7 @@ A refinement preserves, a redesign replaces: change only the named part.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
 - **Bolder** ("boring"): one strong move with what's already there (`h1` up a size step, more accent area or the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
 - **Simplify** ("too complicated", "too much", «упрости»): `ux.md`, § 2: the three questions, cut until the next cut breaks, ask where the work went; decoration goes, cues stay (§ 3).
-- **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.
+- **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent; then the taste test (`taste.md`).
 - **Copy**: `copy.md`, "No copy yet, or raw copy". Facts and promises change only with the user's yes.
 - **Motion** ("bring it to life", "janky"): `motion.md`. States and animated illustrations are required; beyond them, "no animation here" can be the answer.
 
@@ -201,4 +216,4 @@ Show code problems as one table:
 | Before | After | Why |
 | --- | --- | --- |
 | `transition: all 300ms` | `transition: transform 200ms var(--ease-out)` | only the needed properties |
-| `h2` 32 px at 1440 | `h2` 52 px | under 40 px looks unfinished |
+| `h2` at weight 700 | `h2` at 450 | headings 300–600, hierarchy by size and brightness (`taste.md`, § 5) |
