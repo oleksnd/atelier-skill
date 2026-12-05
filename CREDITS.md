@@ -9,6 +9,7 @@ Atelier was inspired by the work of these authors, credited here in accordance w
 - **Skills by Emil Kowalski**: [emilkowalski/skills](https://github.com/emilkowalski/skills), Emil Kowalski.
 - **Impeccable**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Paul Bakaus.
 - **Skills by Ibelick**: [ibelick/skills](https://github.com/ibelick/skills), Julien Thibeaut, MIT License.
+- **svg-diagram**: [bybit-exchange/svg-diagram](https://github.com/bybit-exchange/svg-diagram), bybit-exchange, MIT License.
 
 Thank you for sharing your work openly.
 
@@ -16,7 +17,7 @@ Thank you for sharing your work openly.
 
 ## MIT License
 
-Applies to material from Hallmark (Copyright (c) the Hallmark authors), Taste Skill (Copyright (c) 2026 Leonxlnx), Stageshow (Copyright (c) 2026 Benji Taylor) and Skills by Ibelick (Copyright (c) 2026 Julien Thibeaut).
+Applies to material from Hallmark (Copyright (c) the Hallmark authors), Taste Skill (Copyright (c) 2026 Leonxlnx), Stageshow (Copyright (c) 2026 Benji Taylor), Skills by Ibelick (Copyright (c) 2026 Julien Thibeaut) and svg-diagram (Copyright (c) 2026 bybit-exchange).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
