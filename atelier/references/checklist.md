@@ -41,6 +41,8 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Forms**: fields, radios and buttons look like the product's own, not a new style; each control fits its answer (stacked radios for a short choice, segments for views); every field labeled, 24 px between fields, a follow-up field under its option; empty fields flagged only on submit, errors cleared as soon as fixed; a modal has a fixed header and footer, a text Cancel, scrolls in the body, traps and returns focus, closes on Esc, keeps submit enabled (`build.md`, § 6).
 
+**Usability** (`ux.md`): the walk done on the main task at 390 and 1440, every blocker fixed; next to the main button, what happens after and the answer to the worry; you-are-here shown (current nav item, step N of M); every step has an exit and the browser's Back works; nothing that isn't clickable looks clickable; unhappy paths designed (empty, no results, failure with input kept); irreversible actions confirmed by name, reversible ones undoable; key facts are real text.
+
 **Consistency** (SKILL.md, rule 11): the kit page exists and is linked in the footer during development; every component on the pages is in it with all states, and matches it; every button, field, card, chip and dialog matches its twin elsewhere in shape, radius, height, fill and type size; no new size between the existing ones; no role wearing another role's shape (a field shaped like a button).
 
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.

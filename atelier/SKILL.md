@@ -16,6 +16,7 @@ Read a reference when a step reaches it, not all at once.
 | `references/copy.md` | plain speech, drafting and fixing copy, fact sheet, voice, section moves, AI tells | step 1 and any text |
 | `references/build.md` | tokens, honest slots, no layout shift, states, forms and modal forms, accessibility, UI kit, kit page | step 4, before markup; any form or control |
 | `references/motion.md` | the living-page minimum, tools, curves, popovers, tooltips, toasts, drag, choreography, recipes | step 4; any hover, press or UI motion |
+| `references/ux.md` | how people scan, choose, remember and err; usage frequency, the worry at the action, conventions, status and errors, the usability walk | step 1, step 5, critique, any interface work |
 | `references/checklist.md` | the floor and the pre-ship check | before code and before "done" |
 | `references/init.md` | the interview, the Project rules block, wiring it into `CLAUDE.md` / `AGENTS.md` | on `/atelier init` |
 
@@ -54,6 +55,7 @@ The user sees every key decision before code and sees each one closed at the end
 - [ ] Own kit: its look taken from (which reference or the direction), anatomy checked against shadcn/ui; kit page at …
 - [ ] Hero layout and signature
 - [ ] Sections: how many, compositions in order
+- [ ] Main task: steps from the first screen to done, the worry at the action and its answer, what happens after (`ux.md`, § 1)
 - [ ] Slop risks: the three tells this niche invites, and how each is avoided
 - [ ] Floor and pre-ship check (`checklist.md`)
 - [ ] Match table (rule 11)
@@ -61,7 +63,7 @@ The user sees every key decision before code and sees each one closed at the end
 
 - **Open**: the first reply, followed by the check-in questions. Answers change lines; repost the card with each change marked "was X, now Y".
 - **Close**: the last reply repeats the card with every line `[x]` and its proof (a value, a file, what was looked at), or `[ ]` with what's left and why. An open line means not done; a tick without proof is a made-up green status (rule 6).
-- **Size**: a short request or an automated run still posts it, without waiting. Interface work: three lines (kit source and twins, states, motion), closed by the match table. Critique and copy-only edits: no card.
+- **Size**: a short request or an automated run still posts it, without waiting. Interface work: three lines (kit source and twins, states and unhappy paths, motion), closed by the match table. Critique and copy-only edits: no card.
 - **Project rules** (`DESIGN.md`): a line they already settle is filled from them and marked "from DESIGN.md", never asked again. Their strictness decides whether the card waits for a yes before code: *strict* waits, *balanced* keeps building, *free* also skips check-ins.
 - If the environment has a todo tool, mirror the card there too; the chat copy is the one that counts.
 
@@ -103,6 +105,7 @@ Update it at every turn: anything the user says that could shape the design goes
 - **One target action**, real (a working form, a button with a clear result), never "learn more".
 - **Surface type** sets how bold you can be: *selling* (landing, promo, pricing) bold, any hero, the full motion layer; *working* (dashboard, calculator, booking) no hero entrance, motion only for feedback and state; *reading* (article, docs) a masthead, never a full-screen hero, body at 65ch; *showcase* (portfolio) the work is largest on each screen.
 - **What the visitor must believe** and **what proof exists**.
+- **Use and worry** (`ux.md`, § 1): rare or daily use, so learnability or efficiency leads; the setting (phone on the move, at a desk, older reader); the worry at the action and its cause; what happens after the action, by when, who acts.
 - **Fact sheet** (`copy.md`, § 1).
 - **Constraints**: brand guide, colors, fonts, stack, languages (check Cyrillic font support now), what not to do.
 
@@ -148,11 +151,11 @@ Order: tokens → kit page (rule 11) → grid and container → first screen →
 
 ### Step 5. Check
 
-Go through `checklist.md` in full. If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
+Do the usability walk on the main task (`ux.md`, § 5), then go through `checklist.md` in full. If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
 
 ### Step 6. Report
 
-After updating the spec: the closed card (Decision card), then 3–5 lines: what was added to the kit page or changed in it (rule 11); taken from the reference vs done differently; where we beat competitors; assumptions and slots to fill; what to check by eye (animation feel, real photos).
+After updating the spec: the closed card (Decision card), then 3–5 lines: what was added to the kit page or changed in it (rule 11); taken from the reference vs done differently; where we beat competitors; assumptions and slots to fill; trade-offs against usability lenses, named; what to check by eye (animation feel, real photos); the 15-minute test with five real people (`ux.md`, § 5).
 
 ## Short request ("make it beautiful")
 
@@ -162,8 +165,8 @@ Check-ins matter most here: the first asks for the product and the one action if
 
 A refinement preserves, a redesign replaces: change only the named part.
 
-- **Critique** ("rate it", "what's wrong"): change nothing. Score 1–5: first screen, hierarchy, type, color, rhythm, copy, responsive, proof, motion. Top 5 problems: where, why it hurts, the fix. Ask what to fix.
-- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec, a three-line card; the kit page (rule 11) and the project's tokens, or `build.md`, § 1. Read `build.md`, § 3–7 and § 9 (forms and modals: § 6) and `motion.md`, § 1 and § 3–5 before code; ship all eight states; popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines, with what was added to the kit. A native mobile app keeps the same design rules, written in its platform's stack and conventions.
+- **Critique** ("rate it", "what's wrong"): change nothing. Do the usability walk first (`ux.md`, § 5). Score 1–5: first screen, hierarchy, type, color, rhythm, copy, usability, responsive, proof, motion. Top 5 problems: where (the step of the task), why it hurts and how badly, the fix; blockers first. Ask what to fix.
+- **Interface work** (a form, component, menu, modal, app screen, or its states and motion, on a page or not): no check-ins and no spec, a three-line card; the kit page (rule 11) and the project's tokens, or `build.md`, § 1. Read `build.md`, § 3–7 and § 9 (forms and modals: § 6), `ux.md`, § 4 and `motion.md`, § 1 and § 3–5 before code; ship all eight states and the unhappy paths (empty, no results, failure); popovers and tooltips grow from their trigger; nothing the keyboard triggers animates; UI motion stays under 300 ms except modals, drawers and toasts. Report the picks in a few lines, with what was added to the kit. A native mobile app keeps the same design rules, written in its platform's stack and conventions.
 - **Polish**: keep the concept, go through `checklist.md`. A fundamentally weak concept is said aloud, not silently redone.
 - **Bolder** ("boring"): one strong move with what's already there (`h1` up a size step, more accent area or the main visual to full width), no new fonts, colors or effects without asking; then quiet the neighbors.
 - **Quieter** ("overloaded"): cut motion to the § 1 minimum, accent chroma to ≤ 0.15, section gaps one step up the scale, one accent.

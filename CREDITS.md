@@ -10,6 +10,8 @@ Atelier was inspired by the work of these authors, credited here in accordance w
 - **Impeccable**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Paul Bakaus.
 - **Skills by Ibelick**: [ibelick/skills](https://github.com/ibelick/skills), Julien Thibeaut, MIT License.
 
+The UX knowledge in `references/ux.md` is an editorial digest, in our own words, of ideas published by **Nielsen Norman Group** ([nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/)), including Jakob Nielsen's 10 usability heuristics.
+
 Thank you for sharing your work openly.
 
 ---
