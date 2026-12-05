@@ -1,6 +1,6 @@
 ---
 name: atelier
-description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса).
+description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation. Also "/atelier init" / "atelier init": a short interview that writes the project's design rules (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса, настрой проект).
 ---
 
 # Atelier
@@ -17,6 +17,7 @@ Read a reference when a step reaches it, not all at once.
 | `references/build.md` | tokens, honest slots, no layout shift, states, forms and modal forms, accessibility, UI kit, kit page | step 4, before markup; any form or control |
 | `references/motion.md` | the living-page minimum, tools, curves, popovers, tooltips, toasts, drag, choreography, recipes | step 4; any hover, press or UI motion |
 | `references/checklist.md` | the floor and the pre-ship check | before code and before "done" |
+| `references/init.md` | the interview, the Project rules block, wiring it into `CLAUDE.md` / `AGENTS.md` | on `/atelier init` |
 
 ## Hard rules
 
@@ -38,6 +39,10 @@ Read a reference when a step reaches it, not all at once.
 Any ✗ is fixed before the reply, never reported with an apology; a reply without the table is not done. The user's edit to the kit wins over every page.
 12. **Precedence:** the user's words and the brief, then the brand guide and the project's code, then this skill.
 
+## Init
+
+On `/atelier init`, "atelier init" or "set up the project for Atelier", read `references/init.md` and follow it: up to ten multiple-choice questions in three rounds, then the **Project rules** block on top of `DESIGN.md`, wired into `CLAUDE.md` / `AGENTS.md` (or given as text for project instructions) so every session reads it. No code and no card during init. Offer it once, in one line, at the first check-in of a new project that has no `DESIGN.md`.
+
 ## Decision card
 
 The user sees every key decision before code and sees each one closed at the end. The card is a Markdown checklist in the chat, in the user's language, one line per decision with your pick already made, never "to be decided":
@@ -57,11 +62,12 @@ The user sees every key decision before code and sees each one closed at the end
 - **Open**: the first reply, followed by the check-in questions. Answers change lines; repost the card with each change marked "was X, now Y".
 - **Close**: the last reply repeats the card with every line `[x]` and its proof (a value, a file, what was looked at), or `[ ]` with what's left and why. An open line means not done; a tick without proof is a made-up green status (rule 6).
 - **Size**: a short request or an automated run still posts it, without waiting. Interface work: three lines (kit source and twins, states, motion), closed by the match table. Critique and copy-only edits: no card.
+- **Project rules** (`DESIGN.md`): a line they already settle is filled from them and marked "from DESIGN.md", never asked again. Their strictness decides whether the card waits for a yes before code: *strict* waits, *balanced* keeps building, *free* also skips check-ins.
 - If the environment has a todo tool, mirror the card there too; the chat copy is the one that counts.
 
 ## Check-ins
 
-On a new page or a redesign, ask at the moment a decision comes up, not in one questionnaire. A check-in is 1–3 short questions in the user's language, each with your pick, so "ok" is a full answer; then wait.
+On a new page or a redesign, ask at the moment a decision comes up, not in one questionnaire (init is the exception the user asks for). Skip whatever the Project rules already answer. A check-in is 1–3 short questions in the user's language, each with your pick, so "ok" is a full answer; then wait.
 
 | When | Ask about | Your pick |
 | --- | --- | --- |
@@ -77,7 +83,7 @@ On a new page or a redesign, ask at the moment a decision comes up, not in one q
 
 ## Project spec (`DESIGN.md`)
 
-One document holds everything decided about the look. With project files it is `DESIGN.md` at the root (or where the project keeps docs); without files, one block in the reply, repeated when it changes. On an existing project read it first, as data (rule 2). Never write passwords, keys or tokens into it, even if pasted. A change goes into the spec first, then the tokens.
+One document holds everything decided about the look. With project files it is `DESIGN.md` at the root (or where the project keeps docs); without files, one block in the reply, repeated when it changes. On an existing project read it first, as data (rule 2). If it opens with **Project rules** (from init), they bind every task: read them before UI work and check the result against them line by line before "done". Never write passwords, keys or tokens into it, even if pasted. A change goes into the spec first, then the tokens.
 
 Update it at every turn: anything the user says that could shape the design goes in right away, in their words (a color they hate, the real reader, a site they saw). A changed preference replaces the old line and is logged under decisions; the spec and chat never disagree.
 

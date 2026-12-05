@@ -17,9 +17,21 @@ atelier/
     motion.md              animation: when to move, curves and durations, choreography, recipes
     build.md               tokens, honest placeholders and forms, no layout shift, states, UI kit
     checklist.md           the hard floor and the pre-ship check
+    init.md                the init interview and the project rules it writes
 ```
 
 `SKILL.md` stays short and drives the process; Claude reads the references only when a step needs them, so the skill stays light on context.
+
+## Start a project: `/atelier init`
+
+AI agents forget what you want: they skim a skill, then build what they would build anyway. Init fixes that once per project. Atelier itself runs nothing; it teaches the agent to interview you and to write rules it then follows.
+
+1. **Start it.** In Claude Code type `/atelier init`. In claude.ai or another agent write "atelier init" (or "set up the project for Atelier"). Works on a new project or midway; on an existing one the agent first reads the code and any `DESIGN.md` and asks only what it can't see.
+2. **Answer up to ten questions in three rounds**, each with lettered options and, where it makes sense, a recommended pick you can accept with "ok": what you're building and its main job (for example, a selling page where clarity beats effect), the reader, available material; direction, fonts, colors, how much motion; how strict the agent should be, references, and what must never appear. Claude Code shows them as clickable choices; elsewhere you answer like `1A 2C 3 own answer`.
+3. **The agent writes the rules**: a **Project rules** block at the top of `DESIGN.md`, plus the full design spec.
+4. **Every session reads them.** In Claude Code the agent adds `@DESIGN.md` to `CLAUDE.md`, which Claude Code loads into every session; an `AGENTS.md` gets a pointer for Codex, Cursor and others. In claude.ai without files you get the block as text to paste into your Project instructions.
+
+From then on the agent reads the rules before any UI task and checks its work against them before saying "done". On each new page its decision card fills settled lines "from DESIGN.md" instead of asking again; with *strict* chosen, it waits for your yes before writing code. To change a rule, just say so: it goes into `DESIGN.md` first. Run init again to revise the answers.
 
 ## Installation
 
