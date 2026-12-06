@@ -80,7 +80,7 @@ Here a designer wants fine control, so each question has a main choice (letter) 
    - *Strict*: nothing outside the rules without the user's yes; wait for approval of the decision card before code.
    - *Free*: decide alone and report.
    *Why:* tells you when to stop and ask, so you neither nag nor go off on your own.
-10. **The reference, competitors, and what must never appear?** One reference site to be close to in style (if several, which one leads); competitors' sites, studied for content only; a short "never" list. *Why:* one reference gives a system the agent can follow closely, several blur into nothing; competitors show what to say and beat, not how to look; the "never" list catches dislikes no rule predicts.
+10. **The reference, competitors, and what must never appear?** One reference site to be close to in style (if several, which one leads); optionally 2–3 block sources, sites whose blocks we may borrow and restyle into the reference; competitors' sites, studied for content only; a short "never" list. *Why:* one reference gives a system the agent can follow closely, several blur into nothing; competitors show what to say and beat, not how to look; the "never" list catches dislikes no rule predicts.
 
 ## 4. Write the rules
 
