@@ -1,6 +1,6 @@
 ---
 name: atelier
-description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation. Also "/atelier init" / "atelier init": a short interview that writes the project's design rules; "/atelier critical off" / "on" switches the critical review of requests (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса, настрой проект).
+description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief and/or references, without Figma. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation. Also "/atelier init" / "atelier init": a short interview that writes the project's design rules (runs by itself on a project without them); "/atelier critical off" / "on" switches the critical review of requests (лендинг, сайт, админка, дашборд, приложение, форма, кнопка, состояния, редизайн, анимация интерфейса, настрой проект).
 ---
 
 # Atelier
@@ -19,7 +19,7 @@ Read a reference when a step reaches it, not all at once.
 | `references/motion.md` | the living-page minimum, tools, curves, popovers, tooltips, toasts, drag, choreography, recipes | step 4; any hover, press or UI motion |
 | `references/ux.md` | orders by step: frame the task, plan and cut (simplicity), make it obvious, status and honesty, the usability walk | step 1, step 3, step 5, critique, "simplify", any interface work |
 | `references/checklist.md` | the floor and the pre-ship check | before code and before "done" |
-| `references/init.md` | the interview, the Project rules block, wiring it into `CLAUDE.md` / `AGENTS.md` | on `/atelier init` |
+| `references/init.md` | the interview, the Project rules block, wiring it into `CLAUDE.md` / `AGENTS.md` | first step on a project without Project rules; on `/atelier init` |
 
 ## Hard rules
 
@@ -57,7 +57,10 @@ Taste is not argued with the user: when they choose otherwise, build their choic
 
 ## Init
 
-On `/atelier init`, "atelier init" or "set up the project for Atelier", read `references/init.md` and follow it: up to ten multiple-choice questions in three rounds, then the **Project rules** block on top of `DESIGN.md`, wired into `CLAUDE.md` / `AGENTS.md` (or given as text for project instructions) so every session reads it. No code and no card during init. Offer it once, in one line, at the first check-in of a new project that has no `DESIGN.md`.
+Read `references/init.md` and follow it: one interview of up to ten multiple-choice questions, then the **Project rules** block on top of `DESIGN.md`, wired into `CLAUDE.md` / `AGENTS.md` (or given as text for project instructions) so every session reads it. No code and no card during init.
+
+- **Runs by itself.** On a new page, site, screen or redesign in a project without Project rules (no `DESIGN.md` block, nothing in the project instructions), init is your first step: it replaces the separate check-ins, so the user gets one questionnaire, never two. Say it in one line ("First a short setup, then the plan") and start. A small edit, critique, copy-only work or an automated run skip it.
+- **By hand:** `/atelier init`, "atelier init", "set up the project for Atelier" runs it again, to redo or change the rules.
 
 ## Critical thinking (on by default)
 
@@ -97,7 +100,7 @@ The user sees every key decision before code and sees each one closed at the end
 - [ ] Match table (rule 11)
 ```
 
-- **Open**: the first reply, followed by the check-in questions. Answers change lines; repost the card with each change marked "was X, now Y".
+- **Open**: the first reply (after init, when it runs), followed by the check-in questions still open. Answers change lines; repost the card with each change marked "was X, now Y".
 - **Close**: the last reply repeats the card with every line `[x]` and its proof (a value, a file, what was looked at), or `[ ]` with what's left and why. An open line means not done; a tick without proof is a made-up green status (rule 6).
 - **Size**: a short request or an automated run still posts it, without waiting. Interface work: three lines (kit source and twins, states and unhappy paths, motion) plus the Critical line when there is one, closed by the match table. Critique and copy-only edits: no card.
 - **Project rules** (`DESIGN.md`): a line they already settle is filled from them and marked "from DESIGN.md", never asked again. Their strictness decides whether the card waits for a yes before code: *strict* waits, *balanced* keeps building, *free* also skips check-ins.
@@ -105,7 +108,7 @@ The user sees every key decision before code and sees each one closed at the end
 
 ## Check-ins
 
-On a new page or a redesign, ask at the moment a decision comes up, not in one questionnaire (init is the exception the user asks for). Skip whatever the Project rules already answer. A check-in is 1–3 short questions in the user's language, each with your pick, so "ok" is a full answer; then wait.
+On a new page or a redesign, ask at the moment a decision comes up, not in one questionnaire. Init is the exception: on a project without rules it runs first and covers the start, font, color and motion check-ins. Skip whatever the Project rules or an earlier answer in this conversation already settle: a question is asked once per project. A check-in is 1–3 short questions in the user's language, each with your pick, so "ok" is a full answer; then wait.
 
 | When | Ask about | Your pick |
 | --- | --- | --- |
@@ -115,6 +118,7 @@ On a new page or a redesign, ask at the moment a decision comes up, not in one q
 | Before the motion layer | how alive, with an example they like | calm, lively or expressive, and what moves (rule 9 is the floor) |
 
 - Ask only what is still open; merge check-ins that fall together. A partial answer: use it, pick the rest.
+- Number the questions the user sees from 1 in every message, with no gaps; never carry internal numbers (from init or this table) into the chat.
 - "Go ahead" / "decide yourself" ends the questions for this task, not the card. A small edit or an automated run gets no check-ins: build on the card's picks.
 - Material that arrives is a reference (rule 3).
 - In the first check-in on a new site, suggest once, in one line, working in a project (a Claude Project or a folder) so the spec and files outlive the chat.
