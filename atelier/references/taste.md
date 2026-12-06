@@ -31,7 +31,7 @@ The built-in taste is the house default: what Atelier does where the user, the b
 
 ## 5. Type
 
-- A calm neo-grotesque of the Helvetica and Inter class, from Google Fonts (`visual.md`, § 1); one family, or a strict display + text pair.
+- A calm neo-grotesque from the Google Fonts shortlist (`visual.md`, § 1); one family, or a strict display + text pair.
 - **Headings 300–600 by default, usually 400–500**: hierarchy by size, brightness and space, not by bold. 700+ and all caps are tools that need a reason (a short display word, a poster character, the reference); rounded grotesques only on request.
 - **Restrained scale by default**: `h1` about 3–3.5× body (44–64 px at 1440), `h2` 2–2.6× (28–44 px). **Loud** (72–96 px) sits on the page's strongest statement: a 2–4 word line, the hero, the ending or one climax between them. A selling page has at least one loud moment, at most two.
 - Heading `line-height` 1.0–1.15, tracking 0 to −0.06em (larger is tighter), `text-wrap: balance`. Change one property per level: size, or weight, or brightness. More space above a heading than below.
