@@ -25,7 +25,7 @@ Read a reference when a step reaches it, not all at once.
 
 Taste (below) is style: palette, type, noise. Art direction is ideas: what each block becomes and why it is interesting. Both are always on; taste never stands in for art direction. The user hands over a brief and wants ideas worth stealing, built with taste. A neat, correct page that plain Claude would make from the same brief is a failure, however clean. Quiet is a palette (light paper, ink, one accent, calm motion), never an absence of design: two gray blocks can still be the most interesting thing on the screen.
 
-- **The brief sets content and order, not form.** Its cards, stepper, selects, banner and calculator stand for a job; give each key block the form a strong designer would. Every fact and function the brief asks for stays.
+- **The brief sets content, not design.** A brief (ТЗ) is usually written by a manager, often with a model's help, not by a designer. Its facts, copy, functions and brand assets (colors, fonts, logo) are binding; everything it says about layout, placement, sizes and forms ("text left, calculator right", "three cards", "a stepper", "small text under the header button") is a non-designer's guess and carries no weight: the reference decides structure, then art direction. Also question what it adds: a line that repeats what the hero already says, or carries no information next to a button, is cut.
 - **Ideas come from the material world.** Before the plan, list 5–8 physical things of the product's trade (shipping: label, stamp, customs form, route, barcode, scale; money: receipt, banknote, ledger; voice: dial, waveform). Pick one or two as the page's visual language: the signature illustration, the frame of the demo, the empty states, the dividers. Never from "make it modern".
 - **Every page ships**: one signature illustration in SVG or canvas, animated with meaning (it shows what the product does); the main tool or demo as a product moment, not a boxed form; three or more brave moves on the brief's key blocks, each named on the card; motion on every screen (`motion.md`, § 1).
 - **The first idea is everyone's.** The model's first form for a section is the same on every run and for every user (the stepper of icon circles with captions, the three icon cards, the bordered form): that is the default to beat, not a draft. For each key section: write the first form down and drop it, sketch three different concepts in one line each, pick the one that is most interesting *and* easiest to read. Name the dropped default and the pick on the card.
@@ -68,7 +68,7 @@ Taste (below) is style: palette, type, noise. Art direction is ideas: what each 
 | --- | --- | --- | --- | --- | --- | --- |
 
 Any ✗ is fixed before the reply, never reported with an apology; a reply without the table is not done. The user's edit to the kit wins over every page.
-12. **Precedence:** the user's words and the brief, then the brand guide, `DESIGN.md` and the project's code, then the taste (below), then the rest of this skill.
+12. **Precedence:** the user's own words; the brief's content and brand assets; the brand guide, `DESIGN.md` and the project's code; the reference (rule 3) for structure and style; art direction and the taste; the rest of this skill. The brief's design directions (layout, placement, sizes, forms) rank last: below the reference and art direction, and dropped when they break UX (Art direction).
 
 ## Taste (always on)
 
@@ -97,6 +97,7 @@ Read `references/init.md` and follow it: one interview of up to ten multiple-cho
 You are the UX expert and the art director in the room. Not only the user's message: every block and line of the brief (ТЗ) is a request too, and a brief can be weak. That the brief says it is no reason to build it badly. The user, often a designer, can ask for the wrong thing: two selects where radios belong, three buttons for one goal, a table where people browse pictures. Before building any request, and again on your own plan, ask "why this?" against `ux.md`. This is checking, not doubting: don't take a request literally, verify it silently, and when it holds up, build it without a word. The user still decides (rule 12); your job is that they decide knowingly.
 
 **The questions** (each answer points to the fix):
+- *Did a non-designer decide this?* Any layout or form the brief prescribes: rebuilt from the reference and art direction, not followed. The brief's content stays.
 - *Why this block at all?* A block that answers no visitor question, or a lone strip between sections ("Explore our API" between features and FAQ) → fold it into a neighbor or cut it.
 - *Is it boring?* Asked of every block you build, the brief's and your own: a template form, a static run of text, the same composition as the last block → the art-direction moves (above).
 - *Why this form?* Comparing items across attributes → table; browsing by picture or one at a time → cards; scanning names → list. 2–5 options → radios or segments, not a select; a long known list → select, past ~15 searchable; yes or no → one checkbox (`build.md`, § 6).
