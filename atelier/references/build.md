@@ -154,7 +154,7 @@ The project's kit, or one the user named, comes first. Otherwise we design our o
 
 The project's source of truth for components (rule 11): one plain page, not a design system with a catalog.
 
-- **Where**: `/ui-kit` (a route, or `ui-kit.html` beside `index.html`), built on the project's tokens and real components, `noindex`. While the project is in development the footer links to it with a small "UI kit" next to the copyright; before launch, ask whether the link stays.
+- **Where**: `/ui-kit` (a route, or `ui-kit.html` beside `index.html`), built on the project's tokens and real components, `noindex`, never linked from the product's pages; name its path in the report.
 - **What**: a bento of cells, one per component in use: buttons (each kind and size), links, fields (empty, filled, help, error, disabled, read-only), select, radio, checkbox, switch, segmented control, chips, cards and rows, dialog shown open in place, toast, plus the type scale, color roles and spacing. Each cell shows every state side by side, forced with classes (`.is-hover`, `.is-focus`, `.is-active`), and its accessibility notes: target size, focus ring, contrast.
 - **Order**: a component the project didn't have goes into the kit first, with all its states, then onto the page. Pages use the kit's component (one class or one shared component), never a copy of a neighbor.
 - **An outside kit** (shadcn/ui, Base UI, a company system) is a supplier: its component is moved into the project's kit, mapped to our tokens, and used from there.
