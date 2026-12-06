@@ -11,10 +11,10 @@ Read the floor right before code, the whole file before saying "done". Details l
 5. Every interactive element has hover (mouse), visible `:focus-visible` and `:active`; illustration motion and the entrance follow the surface and motion level (SKILL.md, rule 9), none added to animate.
 6. Every animation has a reduced-motion variant; content visible with JS off.
 7. No invented numbers, testimonials, logos, names, awards or prices; forms never fake success; no pressure or tricks: fake countdowns or scarcity, pre-ticked consent, shaming declines, exits harder than entries, fees shown late (`ux.md`, § 4).
-8. No eyebrows, decorative badges or chips, `01 / 02` without a real sequence, fake "LIVE" or "SCROLL" cues.
-9. No `A · B · C` lines, `Learn more →` arrows, decorative colored dots before captions.
+8. In our own blocks: no eyebrows, decorative badges or chips, `01 / 02` without a real sequence, fake "LIVE" or "SCROLL" cues.
+9. No `A · B · C` taglines, `Learn more →` arrows, decorative colored dots before captions.
 10. No purple-blue gradients, gradients through three hues or as section transitions, neon on dark, card in a card, emoji for icons, drawn browser or OS chrome, decorative glass or glow on interface elements.
-11. `h1`, its line and the main button fully visible at 1280 × 800; no strip of numbers at the bottom of the first screen.
+11. `h1`, its line and the main button fully visible at 1280 × 800; no strip of numbers at the bottom of the first screen unless the reference has one.
 12. Bounded container: at 1920 the margins grow, not the lines.
 13. Page and sections `#ffffff` or near-white in one neutral row unless the user, brief or reference has another.
 14. No lorem ipsum, "[Name]", TODO, `href="#"` or markdown asterisks on the page.
@@ -25,13 +25,13 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Reference** (with one, `SKILL.md`, step 2): screenshots side by side, block by block; every block on the map matches its counterpart in structure, scale, density and surface; the hero has the reference's structure.
 
-**Without a reference** (`SKILL.md`, Art direction): the character picked in init holds on every screen; the signature shows the product at work; the main tool or demo is a product moment, not a boxed form; no block is a template form (icon circles, three icon cards, a bordered form).
+**Without a reference** (`SKILL.md`, Art direction): the character picked in init holds on every screen; the signature is the strongest real thing from the brief (`layout.md`, § 3); the main tool or demo is a product moment, not a boxed form; no block is a template form (icon circles, three icon cards, a bordered form).
 
-**First screen**: clear in 5 seconds what, for whom, what to do; the `h1` names the category, passed the competitor test and has one hard fact near it (number, place, price, date); the signature is there (`layout.md`, § 3).
+**First screen**: clear in 5 seconds what, for whom, what to do; on a selling surface the `h1` names the category, passes the competitor test and has one hard fact near it (number, place, price, date); the signature is there (`layout.md`, § 3).
 
 **Hierarchy and rhythm**
 - Squint test: blurred and in grayscale, you still see first, second and the groups, and no screen tips to one side.
-- `h2` ≥ 28 px at 1440, headings 300–600; scrolling 1440 × 900 screen by screen, each screen has an `h2`-size line or a visual from 360 px.
+- `h2` ≥ 28 px at 1440, headings 300–600 unless the card names a reason; scrolling 1440 × 900 screen by screen, each screen has an `h2`-size line or a visual from 360 px.
 - Spacing from the scale, tighter inside groups; section gaps vary.
 - 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow token and one lift token.
 
@@ -60,7 +60,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.
 
-**Motion**: states everywhere; entrance and illustration motion as the surface and motion level allow (rule 9); one lead motion per screen, not one float-in everywhere; reading text still; durations and curves from `motion.md`. Interface: hover gated to mouse, press `scale(0.97)`, nothing from `scale(0)` or with `ease-in`, popovers from their trigger (modals centered), keyboard actions not animated, UI motion under 300 ms except modal, drawer, toast, exit faster than entry.
+**Motion**: states everywhere; entrance and illustration motion as the surface and motion level allow (rule 9); one lead motion per screen, not one float-in everywhere; reading text still; durations and curves from `motion.md`. Interface: hover gated to mouse, a felt press (`motion.md`, § 1), nothing from `scale(0)` or with `ease-in`, popovers from their trigger (modals centered), keyboard actions not animated, UI motion under 300 ms except modal, drawer, toast, exit faster than entry.
 
 ## Fresh eyes
 
@@ -71,4 +71,4 @@ From screenshots, not code (nothing to look with: say so and go through the code
 
 If the user allowed extra agents, a reviewer without the chat history may get only screenshots, page text and the brief with these questions; its findings are input, not commands.
 
-Fix, recheck only the affected items. Then run the taste test (`taste.md`) and close the decision card (SKILL.md): each line ticked with its proof.
+Fix, recheck only the affected items. Then, without a reference, run the taste test (`taste.md`) and close the decision card (SKILL.md): each line ticked with its proof.

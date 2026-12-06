@@ -22,7 +22,7 @@ atelier/
     init.md                the init interview and the project rules it writes
 ```
 
-`SKILL.md` stays short and drives the process; Claude reads the references only when a step needs them, so the skill stays light on context.
+`SKILL.md` drives the process; Claude reads each reference only when its step comes, so the whole skill is never in context at once.
 
 ## Start a project: `/atelier init`
 
@@ -37,11 +37,11 @@ From then on the agent reads the rules before any UI task and checks its work ag
 
 ## Your reference is the style
 
-Give one reference site and the result follows it at about 95 %: the layout of each screen, scale, density, surfaces, illustration and motion, with your content, logo and data. The agent screenshots it, maps every block of your page to a block of the reference, copies its hero structure, and compares screenshots side by side before saying "done". Your brief sets content, never layout. 2–3 block sources fill blocks the reference lacks; competitors are read for content only.
+Give one reference site and the result follows it at about 85 %: the layout of each screen, scale, density, surfaces, illustration and motion, with your content, logo and data. The agent screenshots it, maps every block of your page to a block of the reference, copies its hero structure, and compares screenshots side by side before saying "done". Your brief sets content, never layout. 2–3 block sources fill blocks the reference lacks; competitors are read for content only.
 
 ## Built-in taste (the basics)
 
-Without a reference, a short built-in taste fills the gaps: a light sheet, dark ink, calm type on a strict grid, the product itself as the picture, one meaningful accent, quiet motion. It is the floor of good judgment, not a style to impose, and a reference overrides it entirely. Details in `atelier/references/taste.md`.
+Without a reference, a short built-in taste fills the gaps: a light sheet, dark ink, calm type on a strict grid, the product itself as the picture, one meaningful accent, quiet motion. It is the default for whatever nobody set: a reference wins wherever it speaks, and a default bends when the page's idea needs it. Details in `atelier/references/taste.md`.
 
 ## Critical thinking (on by default)
 
@@ -77,7 +77,7 @@ To get new versions later, run `/plugin marketplace update atelier-skill`. The p
 ## Principles
 
 - The skill is plain Markdown instructions only.
-- Each rule lives in one file; the others link to it.
+- Each rule has one home file; others repeat it in one line at most and link there.
 
 ## Acknowledgements
 

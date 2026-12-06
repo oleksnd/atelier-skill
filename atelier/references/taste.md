@@ -1,6 +1,6 @@
 # Taste: the basics
 
-The built-in taste is the floor of good judgment, not a style to impose. **A reference overrides it entirely** (`SKILL.md`, Art direction): whatever the reference does, quiet or loud, is this project's style. Without a reference, the taste fills what the user, the brief and `DESIGN.md` leave open, inside the character picked in init: of two correct options, take the one closer to it. Values are ranges; pick one inside a range and hold it on the whole page.
+The built-in taste is the house default: what Atelier does where the user, the brief, the reference and `DESIGN.md` say nothing. **A reference wins wherever it speaks** (`SKILL.md`, Art direction): whatever it does, quiet or loud, is this project's style. Without one, the taste fills the gaps inside the character picked in init: of two correct options, take the one closer to it. Values are ranges; pick one and hold it on the whole page. A "by default" is a starting point, broken for a reason (the reference, the user, the page's idea) named on the card; a "never" is a tell of generated design and holds unless the reference does it.
 
 ## 1. Paper
 
@@ -31,17 +31,17 @@ The built-in taste is the floor of good judgment, not a style to impose. **A ref
 
 ## 5. Type
 
-- A calm neo-grotesque of the Helvetica and Inter class, from Google Fonts (`visual.md`, § 1); one family, or a strict display + text pair.
-- **Headings 300–600, usually 400–500**; never 700+, never all caps, never rounded grotesques.
-- **Restrained scale by default**: `h1` about 3–3.5× body (44–64 px at 1440), `h2` 2–2.6× (28–44 px). **Loud** (72–96 px) for a 2–4 word statement, or as bookends (hero and ending); on selling pages the bookends are the default. Never loud in the middle.
+- A calm neo-grotesque from the Google Fonts shortlist (`visual.md`, § 1); one family, or a strict display + text pair.
+- **Headings 300–600 by default, usually 400–500**: hierarchy by size, brightness and space, not by bold. 700+ and all caps are tools that need a reason (a short display word, a poster character, the reference); rounded grotesques only on request.
+- **Restrained scale by default**: `h1` about 3–3.5× body (44–64 px at 1440), `h2` 2–2.6× (28–44 px). **Loud** (72–96 px) sits on the page's strongest statement: a 2–4 word line, the hero, the ending or one climax between them. A selling page has at least one loud moment, at most two.
 - Heading `line-height` 1.0–1.15, tracking 0 to −0.06em (larger is tighter), `text-wrap: balance`. Change one property per level: size, or weight, or brightness. More space above a heading than below.
-- **Two-tone phrase**: the core of a statement in the text color, the continuation in muted gray, one paragraph or heading. Emphasis without bold or color.
+- **Two-tone phrase**: the core of a statement in the text color, the continuation in muted gray. One way to emphasize without bold or color, beside a line break or a smaller second line; never on every heading.
 - Labels and captions in sentence case, muted. Mono only with a function (code, numbers, status).
 
 ## 6. Emptiness and structure
 
 - Pauses between major blocks: the `--section` token (`layout.md`, § 2), at least 3–4× the gaps inside a block.
-- Groups hold on emptiness and alignment to one grid, not on frames. Everything sits straight on the grid: no tilted cards, labels, photos or text.
+- Groups hold on emptiness and alignment to one grid, not on frames. Everything sits straight on the grid by default; a tilt is a deliberate move the reference or the character calls for, repeated, never one crooked card.
 - A surface is separated by tone or by a line, never tone + border + shadow. White cards on a light gray panel may share one faint micro-shadow.
 - Structure from wide margins and one left alignment line, or from thin 1 px lines along the container and between sections on dense pages.
 
@@ -65,13 +65,13 @@ The built-in taste is the floor of good judgment, not a style to impose. **A ref
 ## 10. Illustration
 
 - Without the user's photos or screenshots (`visual.md`, § 4), draw it in SVG or canvas rather than use stock or a placeholder.
-- Thin 1 px lines, simple geometry, like a technical drawing; at most one pastel fill on a few parts. A faint grid of lines or dots behind a hero may fade to the edges (never guides with plus marks, `visual.md`, § 6).
+- The manner comes from the reference or the character (line, flat shapes, hand-drawn, cut-out photos). With neither: thin lines and simple geometry in the page's stroke, at most one pastel fill on a few parts. It shares the page's stroke, type and palette.
 - Draw with the product's own elements (its interface, its data, its controls), never with decorative props.
 - Check: is the graphic louder than the heading? More than two hues? Decoration without a function? Simplify.
 
-## 11. A quiet ending
+## 11. The ending
 
-- The final call is text on the page's own background: a short phrase, one dark button (or the dark + light pair), a large pause around it. No colored banner, photo or gradient behind it.
+- The last screen rests and repeats the action plainly: a short phrase, one main button (or the main + light pair), a large pause around it. By default on the page's own background; a banner, photo or dark band needs a reason from the reference or the idea, never just to close the page.
 
 ## 12. Interfaces
 
@@ -87,5 +87,5 @@ Without a reference (with one, the side-by-side comparison in `SKILL.md`, step 2
 5. Any frame, shadow or gradient without a function?
 6. Does the page hold on type alone?
 7. One focus per screen, clear in five seconds?
-8. Something alive, all motion quiet?
-9. Does it end with words and a button on its own background?
+8. Every control answers hover, focus and press; motion matches the project's level; nothing moves without a cause?
+9. Does the last screen repeat the action plainly, with nothing louder than its button?

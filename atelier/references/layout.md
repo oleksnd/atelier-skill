@@ -9,7 +9,7 @@ Name the one action the person came for: it decides where the button lives, whic
 For every job: the nav carries the action word ("Book", "Tickets", "Start free"), the first screen shows the thing itself, proof comes in the category's native form.
 
 - **Subscribe** (newsletter, waitlist, podcast): name, one line, email field, often the whole first screen; podcast adds the latest episode with a player. Sample issue, who writes, dated archive. The only job where ending on an email field is normal.
-- **Book** (restaurant, classes, clinic): date, time and party picker or nearest free slots from the nav and first screen. Large photo of the room or food, menu (lunch / dinner switch or priced rows), schedule, directions, hours. End: hours, address, booking again.
+- **Book** (restaurant, classes, clinic): date, time and party picker or nearest free slots from the nav and first screen. The place and what it offers in large photos, menu (lunch / dinner switch or priced rows), schedule, directions, hours. End: hours, address, booking again.
 - **Visit** (shop, gallery, venue): today's hours and address up top. What's on now, what's coming (dated rows), shelves, directions.
 - **Event**: tickets in the nav, date and place are the headline. Lineup as large names, schedule by day, ticket tiers, venue and travel, questions.
 - **Purchase** (product, small shop): product with price and variants, often the first screen. Range with prices, product in use at scale, how it's made, delivery and warranty as facts. Email only in the footer.
@@ -31,7 +31,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 
 | Role | Size at 1440 |
 | --- | --- |
-| `h1` | 56 px (44–64, restrained); loud 72–96 for a short manifesto or as hero + ending bookends, the default on selling pages (`taste.md`, § 5) |
+| `h1` | 56 px (44–64, restrained); loud 72–96 for the page's strongest statement (`taste.md`, § 5) |
 | `h2` | 40 px (28–44), never under 28 |
 | `h3` | 20 px (18–24) |
 | Lead under `h1` | 18–20 px |
@@ -44,7 +44,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 - **Focal point by exception**: in a group of like items the one to see first breaks exactly one property (size, fill, color, position). One exception per group, otherwise nothing leads.
 - Heading to its line 16–24 px; heading block to content 48–64; card padding 32–40.
 - **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. The gap between groups is at least 2× the gap inside them; a label or caption sits closer to its own thing than to the next (8 px to its field, 24+ to the next). Spacing outweighs color and shape, so fix grouping with gaps first; more above a heading than below.
-- **Between sections**: the `--section` token, outside the scale, 160–256 px at 1440, at least 3–4× the gaps inside a block; the key block gets the largest (`taste.md`, § 6). 64 where a requested colored background changes. Cure a sparse page with mass, not smaller gaps.
+- **Between sections**: the `--section` token, outside the scale: on selling pages 160–256 px at 1440, on working and reading surfaces 64–120; at least 3–4× the gaps inside a block; the key block gets the largest (`taste.md`, § 6). 64 where a requested colored background changes. Cure a sparse page with mass, not smaller gaps.
 - **Fluid, not jumps**: sizes and large gaps glide by `clamp()` between their 375 and 1440 values. Large things shrink most, small ones not at all: at 375 section gaps are about half (64–96) and heading-to-content gaps about two thirds, while gaps of 16 px and under, body and captions stay the same; headings shrink so the size ratio between levels drops from ~1.33 to ~1.2.
 - **6–9 sections** with hero and footer; a thin brief gets fewer, never padded ones (`copy.md`, § 3).
 
@@ -76,7 +76,7 @@ Choose by the visitor's job and vary between projects. Text left / image right /
 - Even, Stage, Banner, Corridor: space below content 1–1.5× the space above, content bottom within 160 px of the fold. Extra height goes to the visual or type, never text.
 - **The visual is large**: 6–7 cols and from 60 % height (520 px at 900), or a vertical object at 75 % across 4–5 cols. Text and visual centers within 60 px, 48–120 px apart. No visual: the loud scale across 8–12 cols, or Banner with the first section before 640 px.
 - **Headline length**: up to 20 characters at full size, line height 0.9–1.0; 21–50 normal large; 51–90 smaller or broken by meaning (check at 375); over 90 rewrite. Under it one line of 12–25 words, one main button, an optional quiet second.
-- No strip of numbers or badges at the bottom of the first screen, no rule under it.
+- No strip of numbers or badges at the bottom of the first screen, no rule under it, unless the reference has one.
 - **Signature**: one memorable thing, the strongest real thing from the brief, the largest element on the first screen (the place, the product at work, the price huge because it is the offer, a control you can touch), on the first screen.
 - **Nav over hero**: the hero background runs under a borderless nav to the top; a sticky nav gains a backing once scrolling starts, and text never shows through the links.
 
@@ -108,6 +108,6 @@ Use 3–6 per page, never the same twice in a row; dense (grid, table, bento, li
 
 ## 5. Opening a section without an eyebrow
 
-An eyebrow (small caps above a heading: "OUR ADVANTAGES", "01 / SERVICES", a pill above the `h1`) is off by default. Ask what the reader doesn't know yet; if nothing, add nothing. Instead: air and a heading whose first two words name the subject (usually best); a large number only when real and the point (issue, year, price); a real `<ol>` when the order matters.
+An eyebrow (small caps above a heading: "OUR ADVANTAGES", "01 / SERVICES", a pill above the `h1`) is off by default in our own blocks; a reference's labels stay where they name real structure (Reference mode). Ask what the reader doesn't know yet; if nothing, add nothing. Instead: air and a heading whose first two words name the subject (usually best); a large number only when real and the point (issue, year, price); a real `<ol>` when the order matters.
 
 Legitimate labels name what is there (`<figcaption>`, `<th>`, `<label>`, a tab, author and date, a unit, a live status): body font one step smaller, sentence case, no letter-spacing.
