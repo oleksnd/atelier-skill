@@ -34,15 +34,15 @@ For step 3, after `taste.md`, which sets the defaults this file works within. Ev
 
 ## 2. Color (OKLCH)
 
-**Background** by `SKILL.md`, rule 8 (values in `taste.md`, § 1); another one follows the request exactly where it applies. When a non-white or dark theme is asked for, choose it from the client's photos, materials and brand, not niche reflexes ("IT means dark", "books mean cream", "kids mean pastel").
+**Background** by `SKILL.md`, rule 8 (values in `taste.md`, § 1); another one follows the request exactly where it applies. When a dark or colored theme is asked for, choose it from the client's photos, materials and brand, not niche reflexes ("IT means dark", "books mean cream", "kids mean pastel").
 
-**Declare the color posture before code.** On white:
+**Declare the color posture before code.** On a light page:
 - *Restrained* (the taste's default): monochrome interface plus one accent in 1–3 places per screen, or one role for the whole site (`taste.md`, § 3).
 - *Bold*: when an idea, the brief or the user asks for more color, by the taste's discipline: color in the content layer only, large areas as pale tints or pastels with ink text, one hue per block in steps, several hues in one place per page and each tied to a concept, never in page or section backgrounds. Run the clown test.
 
-Only when colored backgrounds or a bold style are asked: *Confident* (one saturated color on 30–60 % of the area as section fields) or *Flood* (the whole surface). On white, strength comes from scale, type contrast, the accent and real imagery.
+Only when colored backgrounds or a bold style are asked: *Confident* (one saturated color on 30–60 % of the area as section fields) or *Flood* (the whole surface). On a light page, strength comes from scale, type contrast, the accent and real imagery.
 
-- Text L 0.16–0.24 (near-black, may carry a hint of the accent hue), never `#000`. Lines, muted text and inner panels neutral or barely tinted (chroma ≤ 0.015; warmer reads muddy sooner than cooler). On request only: light non-white background L 0.92–0.98, dark L 0.12–0.18 with text L 0.88–0.96.
+- Text L 0.16–0.24 (near-black, may carry a hint of the accent hue), never `#000`. Lines, muted text and inner panels neutral or barely tinted (chroma ≤ 0.015; warmer reads muddy sooner than cooler). On request only: dark background L 0.12–0.18 with text L 0.88–0.96.
 - One accent, chroma 0.12–0.22, never acidic, with a paired text color; focus in the accent hue; status colors only for real states.
 - Secondary text is a darker neutral keeping 4.5:1. On a colored background it takes that hue, never gray.
 - No framework default palette (indigo-500, slate-900): mix the page's own colors.
@@ -51,7 +51,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 ## 3. Surfaces and depth
 
 - **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. A line only where air can't do the job, dividers soft (about L 0.90 on white; control borders still 3:1). Each border is drawn once: adjacent cells share one line, never a doubled seam or overlapping translucent edges. A box means a group: never one container around unrelated things, never one group split across two.
-- **Forbidden**: card inside a card; white cards on a tinted page background (white cards and fields on a light gray panel with the taste's micro-shadow are the allowed form, `taste.md`, § 6); a colored stripe on one edge of a rounded card; glass and backdrop blur as decoration; colored glow instead of shadow on interface elements (a soft single-hue glow behind a product mockup is atmosphere, `taste.md`, § 3); hard offset shadows (`4px 4px 0`) outside neo-brutalism; two `position: sticky; top: 0` at once.
+- **Forbidden**: card inside a card; white cards on a colored page background (white cards and fields on a light gray panel with the taste's micro-shadow are the allowed form, `taste.md`, § 6); a colored stripe on one edge of a rounded card; glass and backdrop blur as decoration; colored glow instead of shadow on interface elements (a soft single-hue glow behind a product mockup is atmosphere, `taste.md`, § 3); hard offset shadows (`4px 4px 0`) outside neo-brutalism; two `position: sticky; top: 0` at once.
 - **One shadow token and one lift token per page.** The shadow is soft, downward and tinted, not black (the default token in `build.md`, § 1); white surfaces on a gray panel share it. The lift, a soft multi-layer version in the same tint, goes on one elevated element (modal, main card, the product window). Dark themes use lightness steps, not shadows.
 - **One radius** for the page (plus at most one for buttons); nested radii concentric (inner = outer − padding).
 
@@ -92,6 +92,6 @@ For "unique", "not a template", or a brief with room:
 4. **The idea runs the whole page**, in type, color, structure, motion or what the visitor does, down to the footer. An idea that ends at the first screen is a template with a good hero.
 5. **Competitor test**: put the nearest competitor's name on it. Still works → too generic.
 
-Direction is one line of material (ink, fonts, controls, accent, one texture; background white or near-white unless asked), inside the taste. It sets palette and surfaces, never the section order.
+Direction is one line of material (ink, fonts, controls, accent, one texture; a light background unless asked), inside the taste. It sets palette and surfaces, never the section order.
 
 **Exhausted right now** (the tells of current generated design; review the list as fashions move), refused on sight unless the brand or the reference has it: cream + high-contrast serif + terracotta; near-black + one neon + glow; purple-blue or purple-pink gradients; teal on dark; "space" unrelated to the product; the "newspaper" look (hairlines, italic serif, mono captions); flat brights with thick black borders and offset shadows; gradient text; mono "for a technical feel" with no code on the page; color by niche (blue software, green health); texture or props of the product's trade as decoration (SKILL.md, "Carry the system, not the motif").
