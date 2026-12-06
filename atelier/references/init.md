@@ -44,7 +44,7 @@ Here a designer wants fine control, so each question has a main choice (letter) 
    - D. *Color with discipline*: pastel blocks one hue each, colored key words; chrome stays ink (`taste.md`, § 3).
    - E. *Engineering drawing*: thin lines, scales, specs in tables, line illustrations as diagrams.
    - F. *Poster*: huge type, one color field over a large share of the page.
-   - G. *Like a reference* (link, and what in it).
+   - G. *Like the reference*: one site to be close to in style, illustration and motion (link).
    Lever, density: 1 lots of air · 2 balanced · 3 dense (working screens, catalogs).
    *Why:* one line of direction stops the default look (`visual.md`, § 6); density sets spacing and how much fits a screen.
 6. **Fonts?** Google Fonts only, each with Latin, Cyrillic, an italic and the needed weights (`visual.md`, § 1). Mark one recommended, with a one-line why.
@@ -80,7 +80,7 @@ Here a designer wants fine control, so each question has a main choice (letter) 
    - *Strict*: nothing outside the rules without the user's yes; wait for approval of the decision card before code.
    - *Free*: decide alone and report.
    *Why:* tells you when to stop and ask, so you neither nag nor go off on your own.
-10. **References, competitors, and what must never appear?** Links with what exactly they like; a short "never" list. *Why:* references give the measured system (step 2); the "never" list catches dislikes no rule predicts.
+10. **The reference, competitors, and what must never appear?** One reference site to be close to in style (if several, which one leads); competitors' sites, studied for content only; a short "never" list. *Why:* one reference gives a system the agent can follow closely, several blur into nothing; competitors show what to say and beat, not how to look; the "never" list catches dislikes no rule predicts.
 
 ## 4. Write the rules
 
