@@ -16,7 +16,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 10. No purple-blue gradients, gradients through three hues or as section transitions, neon on dark, card in a card, emoji for icons, drawn browser window, decorative glass or glow on interface elements.
 11. `h1`, its line and the main button fully visible at 1280 × 800; no strip of numbers at the bottom of the first screen.
 12. Bounded container: at 1920 the margins grow, not the lines.
-13. Page and sections `#ffffff` or near-white in one neutral row unless the user or brief asked otherwise.
+13. Page and sections `#ffffff` or near-white in one neutral row unless the user, brief or reference has another.
 14. No lorem ipsum, "[Name]", TODO, `href="#"` or markdown asterisks on the page.
 15. No em dash and no colon inside a sentence anywhere in page copy (`copy.md`).
 16. A kit page exists (`build.md`, § 9) and every component on the pages comes from it with all its states; a new component went into the kit first; the reply carries the match table (SKILL.md, rule 11), all ✓.
