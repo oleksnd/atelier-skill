@@ -76,7 +76,7 @@ To get new versions later, run `/plugin marketplace update atelier-skill`. The p
 
 ## Versions
 
-Stable points are tagged and published on the [Releases](https://github.com/oleksnd/atelier-skill/releases) page, each with ready `atelier.zip` / `atelier.skill` archives for claude.ai. **v1.0.0** is the first: the version whose first-run pages already stand on a solid visual base. `main` may be ahead of the latest release.
+Stable points are tagged and published on the [Releases](https://github.com/oleksnd/atelier-skill/releases) page, each with ready `atelier.zip` / `atelier.skill` archives for claude.ai. Each version is named after an artist's pigment, in alphabetical order: **1.0 Alizarin** (`v1.0.0`) is the first, the version whose first-run pages already stand on a solid visual base; the next ones take B, C, D. `main` may be ahead of the latest release.
 
 ## Principles
 
