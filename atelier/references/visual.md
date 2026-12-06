@@ -16,8 +16,8 @@ For step 3, after `taste.md`, which sets the defaults this file works within. Ev
 
 **Source: Google Fonts only.** Propose and use only families from Google Fonts (linked or self-hosted from there), no other libraries or foundries, unless the user names or supplies their own fonts. **Quality bar**, every family checked before you name it: Latin and Cyrillic, a real italic, at least the weights the page uses (400, 500, 600; 300 for light headings), ideally variable. Missing one of them, it is not proposed; the user may still ask for it.
 
-**Shortlist for interfaces** (all pass the bar, checked December 2026); recommend one per project with a one-line why and offer the rest:
-- *Geist*: the neutral standard, strict and technical, a product look; the taste's reference.
+**Shortlist for interfaces** (all pass the bar, checked December 2026); recommend one per project by its character, with a one-line why, and offer the rest. No family is the default for every project: the same face on every page is the next tell.
+- *Geist*: neutral, strict and technical, a product look.
 - *IBM Plex Sans*: engineering character, dense data, dashboards.
 - *Wix Madefor Text*: modern grotesque, very readable; no 300.
 - *Fira Sans*: humanist and compact, long lists and tables.
@@ -26,7 +26,7 @@ For step 3, after `taste.md`, which sets the defaults this file works within. Ev
 - Serif headings: *Source Serif 4*, *Literata*, *Spectral*. Mono for code and data only: *Geist Mono*, *JetBrains Mono*, *IBM Plex Mono*.
 - Popular but without italic (Onest, Manrope, Golos Text, Geologica): only on request.
 
-**The taste's reference class** (`taste.md`, § 5): the neutral neo-grotesque, which on Google Fonts is Geist, with tuned tracking. Helvetica Now, Neue Haas Grotesk, Söhne, Saans, Waldenburg are paid: the sample to measure against, used only when the user supplies them.
+**The taste's reference class** (`taste.md`, § 5) is a set of qualities, not a name: a neutral neo-grotesque with an even texture, a display/text pair close in x-height, Cyrillic and a real italic, optical sizes where the family has them, tracking tuned by the values above. Helvetica Now, Neue Haas Grotesk, Söhne, Saans, Waldenburg are paid: the sample to measure against, used only when the user supplies them.
 
 **Saturated** (fine, but need a reason): Playfair Display, Cormorant Garamond, DM Serif Display, Fraunces, Instrument Serif, Space Grotesk, Bebas Neue, Unbounded for headings; Instrument Sans, Mona Sans for text.
 
