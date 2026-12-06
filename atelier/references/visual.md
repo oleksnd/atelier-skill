@@ -35,7 +35,7 @@ For step 3, after `taste.md`, which sets the defaults this file works within. Ev
 
 ## 2. Color (OKLCH)
 
-**Background `#ffffff` or near-white** (L ≥ 0.97, chroma ≤ 0.005, one cold or warm neutral row, `taste.md`, § 1) for the page and every section unless the user or brief asks otherwise; then follow the request exactly where it applies. When a non-white or dark theme is asked for, choose it from the scene, not niche reflexes ("IT means dark", "books mean cream", "kids mean pastel").
+**Background `#ffffff` or near-white** (L ≥ 0.97, chroma ≤ 0.005, one cold or warm neutral row, `taste.md`, § 1) for the page and every section unless the user, the brief or the reference has another; then follow the request exactly where it applies. When a non-white or dark theme is asked for, choose it from the scene, not niche reflexes ("IT means dark", "books mean cream", "kids mean pastel").
 
 **Declare the color posture before code.** On white:
 - *Restrained* (the taste's default): monochrome interface plus one accent in 1–3 places per screen, or one role for the whole site (`taste.md`, § 3).

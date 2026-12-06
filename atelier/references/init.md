@@ -13,6 +13,8 @@ The point: the agent that builds the project knows from the first line what the 
 
 ## 2. How to ask
 
+**Automatic run (one screen).** When init starts by itself, nothing is left open: every question below gets your pick, prefilled from the brief, files and conversation, or chosen as the recommended option. Post them as one compact numbered list, one line each ("1. Landing page, sells · 2. B2B leads from search · … · 5. Instrument, balanced, with the route as signature"), and a last line: "ok, or correct any number". "ok" accepts all and the work goes on; a correction changes only its line. Facts only the user knows and the brief doesn't give are filled as stated assumptions and listed for the report. The full interview below is for `/atelier init` by hand.
+
 - Use the environment's multiple-choice tool when there is one (in Claude Code, `AskUserQuestion`: up to 4 questions per call, 2–4 options each, a free answer is always possible). Otherwise post a numbered list with lettered options; the user answers like `1A 2C 3 own answer` (Round 2 adds a lever digit, see there).
 - One questionnaire: all open questions in one message (or consecutive tool calls), ten at most, in the user's language. The rounds below order the questions; they are not separate turns.
 - Number what the user sees from 1, with no gaps: prefilled questions drop out and the rest are renumbered (the 3rd open question is "3" even if below it is question 7). The numbers below are for you only.
@@ -42,7 +44,7 @@ Here a designer wants fine control, so each question has a main choice (letter) 
    - D. *Color with discipline*: pastel blocks one hue each, colored key words; chrome stays ink (`taste.md`, § 3).
    - E. *Engineering drawing*: thin lines, scales, specs in tables, line illustrations as diagrams.
    - F. *Poster*: huge type, one color field over a large share of the page.
-   - G. *Like a reference* (link, and what in it).
+   - G. *Like the reference*: one site to be close to in style, illustration and motion (link).
    Lever, density: 1 lots of air · 2 balanced · 3 dense (working screens, catalogs).
    *Why:* one line of direction stops the default look (`visual.md`, § 6); density sets spacing and how much fits a screen.
 6. **Fonts?** Google Fonts only, each with Latin, Cyrillic, an italic and the needed weights (`visual.md`, § 1). Mark one recommended, with a one-line why.
@@ -78,7 +80,7 @@ Here a designer wants fine control, so each question has a main choice (letter) 
    - *Strict*: nothing outside the rules without the user's yes; wait for approval of the decision card before code.
    - *Free*: decide alone and report.
    *Why:* tells you when to stop and ask, so you neither nag nor go off on your own.
-10. **References, competitors, and what must never appear?** Links with what exactly they like; a short "never" list. *Why:* references give the measured system (step 2); the "never" list catches dislikes no rule predicts.
+10. **The reference, competitors, and what must never appear?** One reference site to be close to in style (if several, which one leads); optionally 2–3 block sources, sites whose blocks we may borrow and restyle into the reference; competitors' sites, studied for content only; a short "never" list. *Why:* one reference gives a system the agent can follow closely, several blur into nothing; competitors show what to say and beat, not how to look; the "never" list catches dislikes no rule predicts.
 
 ## 4. Write the rules
 

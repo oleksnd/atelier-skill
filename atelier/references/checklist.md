@@ -16,12 +16,14 @@ Read the floor right before code, the whole file before saying "done". Details l
 10. No purple-blue gradients, gradients through three hues or as section transitions, neon on dark, card in a card, emoji for icons, drawn browser window, decorative glass or glow on interface elements.
 11. `h1`, its line and the main button fully visible at 1280 × 800; no strip of numbers at the bottom of the first screen.
 12. Bounded container: at 1920 the margins grow, not the lines.
-13. Page and sections `#ffffff` or near-white in one neutral row unless the user or brief asked otherwise.
+13. Page and sections `#ffffff` or near-white in one neutral row unless the user, brief or reference has another.
 14. No lorem ipsum, "[Name]", TODO, `href="#"` or markdown asterisks on the page.
 15. No em dash and no colon inside a sentence anywhere in page copy (`copy.md`).
 16. A kit page exists (`build.md`, § 9) and every component on the pages comes from it with all its states; a new component went into the kit first; the reply carries the match table (SKILL.md, rule 11), all ✓.
 
 ## Pre-ship check
+
+**Art direction** (`SKILL.md`, Art direction): the signature illustration is built from the material world and moves with meaning; every brave move on the card is on the page; the main tool or demo is a product moment, not a boxed form; no key block passes for what plain Claude would build from the same brief; three things a designer would steal can be named.
 
 **First screen**: clear in 5 seconds what, for whom, what to do; the `h1` names the category, passed the competitor test and has one hard fact near it (number, place, price, date); the signature is there (`layout.md`, § 3).
 
@@ -45,7 +47,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Usability** (`ux.md`): the walk done on the main task at 390 and 1440, every blocker fixed and the changed steps walked again; the job line has a verb and no component; nothing the brief didn't ask for, nothing opens on arrival; no cut left the visitor with new work; with minimal styling every control still reads as one (outlines, underlines, labels, field borders, scrollbars), and sits beside what it controls; next to the main button, what happens after and the answer to the worry; you-are-here shown (current nav item, step N of M); every step has an exit and the browser's Back works; nothing that isn't clickable looks clickable; unhappy paths designed (empty, no results, failure with input kept); irreversible actions confirmed by name, reversible ones undoable; key facts are real text.
 
-**Consistency** (SKILL.md, rule 11): the kit page exists and is linked in the footer during development; every component on the pages is in it with all states, and matches it; every button, field, card, chip and dialog matches its twin elsewhere in shape, radius, height, fill and type size; no new size between the existing ones; no role wearing another role's shape (a field shaped like a button).
+**Consistency** (SKILL.md, rule 11): the kit page exists (never linked from the product's pages); every component on the pages is in it with all states, and matches it; every button, field, card, chip and dialog matches its twin elsewhere in shape, radius, height, fill and type size; no new size between the existing ones; no role wearing another role's shape (a field shaped like a button).
 
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.
 
@@ -55,7 +57,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 From screenshots, not code (nothing to look with: say so and go through the code):
 - Does the headline say what only this product can? Which heading would pass for a competitor?
-- Anything templated: centered column, pill above the heading, blob, empty photo box, two filled buttons side by side, three identical icon cards?
+- Anything templated: a centered column of text with nothing alive to anchor it, pill above the heading, blob, empty photo box, two filled buttons side by side, three identical icon cards?
 - Does it match an exhausted style (`visual.md`, § 6), or could it be guessed from the niche?
 - What must not be lost while fixing the rest?
 

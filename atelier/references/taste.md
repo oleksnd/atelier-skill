@@ -2,9 +2,9 @@
 
 The author's taste is built into Atelier and cannot be switched off. It ranks below the user's words, the brief and `DESIGN.md`, and it decides everything they leave open: of two correct options, take the one closer to this code. It is written as ratios and ranges measured across many sites, not as one site's numbers. Pick one variant inside a range and hold it on the whole page.
 
-The code in one line: **a white sheet, black ink, the live product in the middle, and everything else removed.** The page is a well-made instrument in the line of Dieter Rams, Jony Ive, Teenage Engineering and Japanese minimalism (ma, kanso, shibui): quiet, exact, nothing extra, but alive. It holds for any niche and surface. A café or a fashion brand changes the content (photos of the thing take the product's place), never the code. The main audience is SaaS and B2B: product sites, admin panels, CMS, dashboards.
+The code in one line: **a white sheet, black ink, the live product in the middle, one brave idea that makes it memorable, and nothing else.** The page is a well-made instrument in the line of Dieter Rams, Jony Ive, Teenage Engineering and Japanese minimalism (ma, kanso, shibui): quiet, exact, nothing extra, but alive and inventive. Quiet means the palette and the noise, not the ideas: the restraint below frames one bold move per screen, it never replaces it (`SKILL.md`, Art direction). It holds for any niche and surface. A café or a fashion brand changes the content (photos of the thing take the product's place), never the code. The main audience is SaaS and B2B: product sites, admin panels, CMS, dashboards.
 
-The seven lines of the code (paper, ink, ma, the product's voice, one flash, breath, two buttons and a quiet ending) are in `SKILL.md`, "Taste"; the sections below are their ranges.
+The eight lines of the code (paper, ink, ma, the product's voice, one flash, breath, two buttons and a quiet ending, art direction) are in `SKILL.md`, "Taste"; the sections below are their ranges.
 
 ## 1. Paper
 
@@ -57,7 +57,7 @@ Teachers: Vignelli, Bierut, Scher, Spiekermann, Yuri Gordon, Korolkova. The page
 
 - **The class is constant, the weight flexible.** The reference is the neutral neo-grotesque of the Helvetica and Inter line: Inter Display or Inter Tight, Geist, Helvetica Now or Neue Haas Grotesk Display, Söhne, Saans, Waldenburg and their kin (the paid ones only when the user supplies them; proposals come from Google Fonts, `visual.md`, § 1). Another face is fine if it is just as even and calm; check it against this sample. One family for everything, or a strict display + text pair; chosen deliberately, with Cyrillic and a real italic.
 - **Heading weight 300–600, by default 400–500.** Thin or dense is the project's call; never 700+, never caps headings, never rounded grotesques.
-- **Restrained scale by default**: h1 about 3–3.5× body (44–64 px at 1440), h2 2–2.6× (28–44 px), h3 1.1–1.5×. Emptiness, light weight and brightness carry the hierarchy. **Loud scale** (4–5×, 72–96 px) only in two forms: once, for a 2–4 word manifesto (often the final line), or as bookends, the hero and the ending at the same loud size with a calm middle. Never loud in the middle of the page.
+- **Restrained scale by default**: h1 about 3–3.5× body (44–64 px at 1440), h2 2–2.6× (28–44 px), h3 1.1–1.5×. Emptiness, light weight and brightness carry the hierarchy. **Loud scale** (4–5×, 72–96 px) in two forms: once, for a 2–4 word manifesto (often the final line), or as bookends, the hero and the ending at the same loud size with a calm middle. On a selling page the bookends are the default, not the exception. Never loud in the middle of the page.
 - Heading `line-height` 1.0–1.15, tracking 0 to −0.06em (larger is tighter; 0 for a face drawn tight), `text-wrap: balance`, width at most ~2/3 of the container. A font with optical sizes gets the display size on large type (`font-variation-settings: "opsz" …`).
 - Change one property per level of hierarchy: size, or weight, or brightness. More space above a heading than below.
 - **Two-tone phrase**: a short statement where the core (who, how much) is in the text color and the continuation in the muted gray, in one paragraph or heading. Use it for a client fact, a subheading, a feature description, a section heading, instead of a quote card or a number tile.
@@ -91,6 +91,7 @@ Teachers: Vignelli, Bierut, Scher, Spiekermann, Yuri Gordon, Korolkova. The page
 - **Proof by reality**: the real interface or product, muted, almost monochrome, dissolving into the background (`linear-gradient(to top, var(--bg), transparent)` over the bottom 120–200 px) instead of a frame and shadow. A live fragment beats a screenshot: a demo player, code, a chart, a scenario in a phone mockup. Mockups may carry designer's margin notes (a thin drawn arrow, a mono "NOTE", 2–3 muted lines).
 - Testimonials and cases as product too: customers' real work screens with their logo, instead of portraits and quote cards. Compare with competitors by a live calculation: bars whose length is the visitor's result, ours longest and the only one in color, theirs gray with their cost as a number, a note on where the data comes from.
 - Say it plainly: each image carries one statement. Reach (countries, currencies, integrations) is a full list in text, not an infographic.
+- A centered hero is not a template when a live instrument or the product anchors it (heading over a moving dial, the product right below); it is one when it only holds text and buttons.
 - Never collages, jumping illustrations, wow-motion, stock people (smiles with a phone, handshakes, a team at a laptop), abstract 3D.
 
 ## 8. Rhythm and text as specification
@@ -146,7 +147,7 @@ Admin panels, CMS, dashboards: the same code, denser. There is little emptiness,
 
 ## Taste test before "done"
 
-1. What can be removed? Remove it.
+1. What can be removed? Remove it. (Noise only: the signature and the brave moves are not noise.)
 2. Is the background light and single? Do surfaces differ only slightly?
 3. How many places have color: three or fewer, each with a meaning, or bold color that passes the clown test?
 4. Only two kinds of buttons, dark and light, in one shape?
@@ -155,3 +156,4 @@ Admin panels, CMS, dashboards: the same code, denser. There is little emptiness,
 7. One focus per screen, clear in five seconds, and is it the product?
 8. Is something alive (line graphics, a live demo), and is all motion quiet?
 9. Does the page end with words and a button on its own background?
+10. Name three things a designer would steal from this page. Fewer than three, or plain Claude would have made them too: the page is neat, not designed. Go back to the moves (`SKILL.md`, Art direction).
