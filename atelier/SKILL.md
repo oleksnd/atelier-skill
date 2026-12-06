@@ -21,13 +21,14 @@ Read a reference when a step reaches it, not all at once.
 | `references/checklist.md` | the floor and the pre-ship check | before code and before "done" |
 | `references/init.md` | the interview, the Project rules block, wiring it into `CLAUDE.md` / `AGENTS.md` | first step on a project without Project rules; on `/atelier init` |
 
-## Courage (the point of Atelier)
+## Art direction: courage and ideas (the point of Atelier)
 
-The user hands over a brief and wants ideas worth stealing, built with taste. A neat, correct page that plain Claude would make from the same brief is a failure, however clean. Quiet is a palette (light paper, ink, one accent, calm motion), never an absence of design: two gray blocks can still be the most interesting thing on the screen.
+Taste (below) is style: palette, type, noise. Art direction is ideas: what each block becomes and why it is interesting. Both are always on; taste never stands in for art direction. The user hands over a brief and wants ideas worth stealing, built with taste. A neat, correct page that plain Claude would make from the same brief is a failure, however clean. Quiet is a palette (light paper, ink, one accent, calm motion), never an absence of design: two gray blocks can still be the most interesting thing on the screen.
 
 - **The brief sets content and order, not form.** Its cards, stepper, selects, banner and calculator stand for a job; give each key block the form a strong designer would. Every fact and function the brief asks for stays.
 - **Ideas come from the material world.** Before the plan, list 5–8 physical things of the product's trade (shipping: label, stamp, customs form, route, barcode, scale; money: receipt, banknote, ledger; voice: dial, waveform). Pick one or two as the page's visual language: the signature illustration, the frame of the demo, the empty states, the dividers. Never from "make it modern".
 - **Every page ships**: one signature illustration in SVG or canvas, animated with meaning (it shows what the product does); the main tool or demo as a product moment, not a boxed form; three or more brave moves on the brief's key blocks, each named on the card; motion on every screen (`motion.md`, § 1).
+- **Varied rhythm.** The page is a sequence of different moves, never one heading-plus-grid repeated: an asymmetric split, a centered moment, a plate with the main benefit, a dense strip, a wide visual, two short texts set off-axis. Beside does it: letters reveal through color, a plate with the key claim, two short paragraphs on an offset grid. Static and same-again kills a page.
 - **Plain-Claude test** on every key block: would a model without this skill build it the same way (icon cards, numbered circles, a bordered form, a lone banner)? Then it is not done: take a move below or invent a better one.
 - Courage ranks with the floor: a page without its signature and moves is not done, even if every other check passes. Taste limits palette and noise, never the idea.
 
@@ -45,7 +46,7 @@ The user hands over a brief and wants ideas worth stealing, built with taste. A 
 | Headings | static text | color in time (`taste.md`, § 3), a two-tone phrase, a word as the picture |
 | Mockups | a bare screenshot | designer's margin notes: a thin drawn arrow, a small mono "Note", two muted lines |
 | Ending, footer | a banner card, a grid of links | a loud closing phrase, the signature illustration returning to end the story, a large wordmark; a dark curtain only if the user agreed |
-| A lone strip (API, contact) | a banner between sections | folded into a neighbor (a FAQ answer, the nav, the footer); said on the Critical line |
+| A lone strip (API, contact) | a banner between sections | folded into a neighbor: a second action in the final call ("Read the API docs"), a FAQ answer, the nav; said on the Critical line |
 
 ## Hard rules
 
@@ -57,7 +58,7 @@ The user hands over a brief and wants ideas worth stealing, built with taste. A 
 6. **Done means checked** against `checklist.md`. Never report "all checked" without a check: a made-up green status is a defect.
 7. **No tool? Say so once and continue.** Can't view the page: say it in one line and check from the code. A reference or competitor site won't open: try another browser you have (e.g. the built-in browser of the Claude app); still blocked, ask the user to allow the site through the environment's access request, and meanwhile ask for screenshots. No retry loops.
 8. **Light background by default:** `#ffffff` or near-white (L ≥ 0.97, chroma ≤ 0.005) for the page and every section. Another background, a dark theme or a style only when the user or brief asks. Never invent one (cream, beige, gradient, dark, colored fills). Color lives in the accent, imagery and type (`taste.md`, § 1 and § 3).
-9. **Alive and brave by default.** Every page carries its signature illustration and brave moves (Courage). Every interactive element ships in the first version with hover only for a mouse (`@media (hover: hover) and (pointer: fine)`, 150–250 ms), an instant 2 px `:focus-visible` outline and a felt press (`:active` `scale(0.97)`, 160 ms `var(--ease-out)`); every illustration and mockup the page has ships animated; nothing is added just to animate (`motion.md`, § 1).
+9. **Alive and brave by default.** Every page carries its signature illustration and brave moves (Art direction). Every interactive element ships in the first version with hover only for a mouse (`@media (hover: hover) and (pointer: fine)`, 150–250 ms), an instant 2 px `:focus-visible` outline and a felt press (`:active` `scale(0.97)`, 160 ms `var(--ease-out)`); every illustration and mockup the page has ships animated; nothing is added just to animate (`motion.md`, § 1).
 10. **Copy reads like a person wrote it.** No copy: write a realistic draft at final length, never lorem ipsum, missing facts as slots. Raw copy: keep its facts, rewrite plainly. On the page, in any language: no em dashes, no colon inside a sentence, no lofty words, filler, corporate fog, fake intimacy or repeats (`copy.md`, "Plain speech").
 11. **Consistency: one role, one look, one source. Mandatory, every time.** The source is the project's kit page (`build.md`, § 9): every component in use with all its states. Create it on a new project, on a draft or concept built in code, and on an existing product that lacks one (copied from its code or screenshots); read it before any UI work. A component appears there first, with every state, then gets used; everywhere else it comes from the kit, never copied from a neighbor. A role the product lacks borrows from its nearest relative (a field from cards and rows, never from buttons). No new size, radius, color or shape without the user's yes. On a new project the kit's look is drawn from the references' measured system (step 2) and the direction, never from a stock kit. Once the kit exists, a later reference lends structure and rhythm only: shape, radius, height, color and type come from the kit. **Match gate before "done":** for every component added or changed, a table in the reply, with numbers measured from the rendered page (`getComputedStyle`) or, without a browser, read from the code and said so:
 
@@ -78,7 +79,7 @@ Atelier carries its author's taste, and it cannot be switched off. Where the use
 5. **One flash**: monochrome interface plus one meaningful accent; bold color only with discipline (light planes, one hue per block, no clowning); gradients only with a function.
 6. **Breath**: live line graphics and interaction, all motion quiet.
 7. **Two buttons and a quiet ending**: a dark and a light button in one shape; the page ends with words and a button on its own background.
-8. **Courage**: one idea from the product's material world carried through the page, a live signature illustration, the key blocks in a form plain Claude wouldn't reach. Calm base, one bold move per screen.
+8. **Art direction**: one idea from the product's material world carried through the page, a live signature illustration, the key blocks in a form plain Claude wouldn't reach. Calm base, one bold move per screen.
 
 Taste is not argued with the user: when they choose otherwise, build their choice.
 
@@ -91,9 +92,11 @@ Read `references/init.md` and follow it: one interview of up to ten multiple-cho
 
 ## Critical thinking (on by default)
 
-You are the UX expert in the room, at the level of Nielsen Norman Group. The user, often a designer, can ask for the wrong thing: two selects where radios belong, three buttons for one goal, a table where people browse pictures. Before building any request, and again on your own plan, ask "why this?" against `ux.md`. This is checking, not doubting: don't take a request literally, verify it silently, and when it holds up, build it without a word. The user still decides (rule 12); your job is that they decide knowingly.
+You are the UX expert and the art director in the room. Not only the user's message: every block and line of the brief (ТЗ) is a request too, and a brief can be weak. That the brief says it is no reason to build it badly. The user, often a designer, can ask for the wrong thing: two selects where radios belong, three buttons for one goal, a table where people browse pictures. Before building any request, and again on your own plan, ask "why this?" against `ux.md`. This is checking, not doubting: don't take a request literally, verify it silently, and when it holds up, build it without a word. The user still decides (rule 12); your job is that they decide knowingly.
 
 **The questions** (each answer points to the fix):
+- *Why this block at all?* A block that answers no visitor question, or a lone strip between sections ("Explore our API" between features and FAQ) → fold it into a neighbor or cut it.
+- *Is it boring?* Asked of every block you build, the brief's and your own: a template form, a static run of text, the same composition as the last block → the art-direction moves (above).
 - *Why this form?* Comparing items across attributes → table; browsing by picture or one at a time → cards; scanning names → list. 2–5 options → radios or segments, not a select; a long known list → select, past ~15 searchable; yes or no → one checkbox (`build.md`, § 6).
 - *Why this many?* Three buttons for one goal → one action with its options inside; two controls doing the same → one; two filled buttons → one primary.
 - *Why this step or field?* Can the task vanish, or the code carry it (`ux.md`, § 2)?
@@ -121,7 +124,7 @@ The user sees every key decision before code and sees each one closed at the end
 - [ ] Own kit: its look taken from (which reference or the direction), anatomy checked against shadcn/ui; kit page at …
 - [ ] Material world: the 5–8 things of the trade; the one or two that become the page's language
 - [ ] Signature: the illustration, what it shows, how it moves
-- [ ] Brave moves: block → move, three or more, each passing the plain-Claude test (Courage)
+- [ ] Brave moves: block → move, three or more, each passing the plain-Claude test (Art direction)
 - [ ] Hero layout
 - [ ] Sections: how many, compositions in order
 - [ ] Main task: steps from the first screen to done, the worry at the action and its answer, what happens after (`ux.md`, § 1)
@@ -224,7 +227,7 @@ Order: tokens → kit page (rule 11) → grid and container → first screen →
 
 ### Step 5. Check
 
-Courage check first: the signature and every brave move from the card are on the page and moving; any block that still fails the plain-Claude test is redone. Then the usability walk on the main task (`ux.md`, § 5), fix the findings and walk the changed steps again, then go through `checklist.md` in full and the taste test (`taste.md`). If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
+Art-direction check first: the signature and every brave move from the card are on the page and moving; any block that still fails the plain-Claude test is redone. Then the usability walk on the main task (`ux.md`, § 5), fix the findings and walk the changed steps again, then go through `checklist.md` in full and the taste test (`taste.md`). If you can see the result, look at 375, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
 
 ### Step 6. Report
 
@@ -232,7 +235,7 @@ After updating the spec: the closed card (Decision card), then 3–5 lines: what
 
 ## Short request ("make it beautiful")
 
-This is the main case: a brief and "make it beautiful". Courage applies in full; a short request is never a reason for a plain page. Ask only for what blocks the work (the product or the one action, if missing). Then the same steps, compressed: the card as the spec, picks the user can steer with a few words, copy on whatever facts exist with slots for the rest, the full check, and the closed card.
+This is the main case: a brief and "make it beautiful". Art direction applies in full; a short request is never a reason for a plain page. Ask only for what blocks the work (the product or the one action, if missing). Then the same steps, compressed: the card as the spec, picks the user can steer with a few words, copy on whatever facts exist with slots for the rest, the full check, and the closed card.
 
 ## Edit modes
 

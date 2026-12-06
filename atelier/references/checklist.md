@@ -23,7 +23,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 ## Pre-ship check
 
-**Courage** (`SKILL.md`, Courage): the signature illustration is built from the material world and moves with meaning; every brave move on the card is on the page; the main tool or demo is a product moment, not a boxed form; no key block passes for what plain Claude would build from the same brief; three things a designer would steal can be named.
+**Art direction** (`SKILL.md`, Art direction): the signature illustration is built from the material world and moves with meaning; every brave move on the card is on the page; the main tool or demo is a product moment, not a boxed form; no key block passes for what plain Claude would build from the same brief; three things a designer would steal can be named.
 
 **First screen**: clear in 5 seconds what, for whom, what to do; the `h1` names the category, passed the competitor test and has one hard fact near it (number, place, price, date); the signature is there (`layout.md`, § 3).
 

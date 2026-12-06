@@ -2,9 +2,9 @@
 
 The author's taste is built into Atelier and cannot be switched off. It ranks below the user's words, the brief and `DESIGN.md`, and it decides everything they leave open: of two correct options, take the one closer to this code. It is written as ratios and ranges measured across many sites, not as one site's numbers. Pick one variant inside a range and hold it on the whole page.
 
-The code in one line: **a white sheet, black ink, the live product in the middle, one brave idea that makes it memorable, and nothing else.** The page is a well-made instrument in the line of Dieter Rams, Jony Ive, Teenage Engineering and Japanese minimalism (ma, kanso, shibui): quiet, exact, nothing extra, but alive and inventive. Quiet means the palette and the noise, not the ideas: the restraint below frames one bold move per screen, it never replaces it (`SKILL.md`, Courage). It holds for any niche and surface. A café or a fashion brand changes the content (photos of the thing take the product's place), never the code. The main audience is SaaS and B2B: product sites, admin panels, CMS, dashboards.
+The code in one line: **a white sheet, black ink, the live product in the middle, one brave idea that makes it memorable, and nothing else.** The page is a well-made instrument in the line of Dieter Rams, Jony Ive, Teenage Engineering and Japanese minimalism (ma, kanso, shibui): quiet, exact, nothing extra, but alive and inventive. Quiet means the palette and the noise, not the ideas: the restraint below frames one bold move per screen, it never replaces it (`SKILL.md`, Art direction). It holds for any niche and surface. A café or a fashion brand changes the content (photos of the thing take the product's place), never the code. The main audience is SaaS and B2B: product sites, admin panels, CMS, dashboards.
 
-The eight lines of the code (paper, ink, ma, the product's voice, one flash, breath, two buttons and a quiet ending, courage) are in `SKILL.md`, "Taste"; the sections below are their ranges.
+The eight lines of the code (paper, ink, ma, the product's voice, one flash, breath, two buttons and a quiet ending, art direction) are in `SKILL.md`, "Taste"; the sections below are their ranges.
 
 ## 1. Paper
 
@@ -156,4 +156,4 @@ Admin panels, CMS, dashboards: the same code, denser. There is little emptiness,
 7. One focus per screen, clear in five seconds, and is it the product?
 8. Is something alive (line graphics, a live demo), and is all motion quiet?
 9. Does the page end with words and a button on its own background?
-10. Name three things a designer would steal from this page. Fewer than three, or plain Claude would have made them too: the page is neat, not designed. Go back to the moves (`SKILL.md`, Courage).
+10. Name three things a designer would steal from this page. Fewer than three, or plain Claude would have made them too: the page is neat, not designed. Go back to the moves (`SKILL.md`, Art direction).
