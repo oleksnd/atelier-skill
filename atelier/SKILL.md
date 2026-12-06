@@ -186,7 +186,7 @@ Read `taste.md`, `layout.md` and `visual.md`, then write into the spec:
 
 7. **Tokens**: the `build.md` template with no blanks.
 
-**Test the plan**, pass or fail: each row holds a brief fact; each screen has one first thing; no composition twice in a row; one signature, one accent; every row passes the three questions and no two rows answer the same question; nothing the brief didn't ask for (`ux.md`, § 2). Fix fails before code. **Mirror test:** would a neighboring request in the niche get the same plan, or would plain Claude? Then change one decision and say which.
+**Test the plan**, pass or fail: each row holds a brief fact; each screen has one first thing; no composition twice in a row (unless the reference does it); one signature, one accent; every row passes the three questions and no two rows answer the same question; nothing the brief didn't ask for (`ux.md`, § 2). Fix fails before code. **Mirror test** (without a reference): would a neighboring request in the niche get the same plan? Then change one decision and say which. With a reference: does every row match its block on the map?
 
 ### Step 4. Build
 
