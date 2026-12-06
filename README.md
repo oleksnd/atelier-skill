@@ -37,7 +37,7 @@ From then on the agent reads the rules before any UI task and checks its work ag
 
 ## Your reference is the style
 
-Give one reference site and the result follows it at about 85 %: the layout of each screen, scale, density, surfaces, illustration and motion, with your content, logo and data. The agent screenshots it, maps every block of your page to a block of the reference, copies its hero structure, and compares screenshots side by side before saying "done". Your brief sets content, never layout. 2–3 block sources fill blocks the reference lacks; competitors are read for content only.
+Give one reference site and the result follows it at about 85 %: the layout of each screen, scale, density, surfaces, illustration and motion, with your content, logo and data. The agent screenshots it, maps every block of your page to a block of the reference, copies its hero structure, and compares screenshots side by side before saying "done". By default your brief sets content, not layout; init asks once whether the brief's layout should stay, with the reference giving only the style. 2–3 block sources fill blocks the reference lacks; competitors are read for content only.
 
 ## Built-in taste (the basics)
 
