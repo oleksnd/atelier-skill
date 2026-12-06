@@ -13,7 +13,7 @@ Every color and font goes through a token; after this block, no color literals a
   --surface: ;       /* inner panels, light neutral */
   --text: ;
   --text-muted: ;    /* ≥ 4.5:1 on white */
-  --accent: ;        /* main actions and focus */
+  --accent: ;        /* focus, links, highlights; the main button is ink unless the brand or reference fills it with the accent */
   --accent-text: ;
   --border: ;
   --font-display: ; --font-body: ;
@@ -50,7 +50,7 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 
 ## 3. Honest content
 
-- **Missing fact**: a text slot, two or three per page at most, each in the report. A line that would hold only the missing fact is removed.
+- **Missing fact**: a text slot, two or three per page at most, each in the report. A line that would hold only the missing fact is removed; more gaps than that → cut or merge the sections that need them.
 
 ```html
 <p>Starts at <span class="fill" data-fill="time">time to be confirmed</span>.</p>
@@ -62,7 +62,7 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 
 - **A link without an address** points to the nearest section (`#menu`), the report names the address needed; never `href="#"`.
 - **A section without content**: heading, one line on what will be there, one slot. Or merge it.
-- **A form without an endpoint never fakes success**: `<form data-endpoint="" novalidate>`, every field with a `<label>`, the right `type` and `autocomplete`, a reserved error line with `aria-live="polite"`. On submit: `preventDefault`, `checkValidity()`; on error, `aria-invalid`, a message naming the field and what to enter, focus on it. Empty endpoint: "Nothing was sent: the form isn't connected yet". Otherwise `fetch` POST and an honest success or error ("Couldn't send. Please try again in a minute"). No "Thank you!" without a request.
+- **A form without an endpoint never fakes success**: `<form data-endpoint="" novalidate>`, every field with a `<label>`, the right `type` and `autocomplete`, a reserved error line with `aria-live="polite"`. On submit: `preventDefault`, `checkValidity()`; on error, `aria-invalid`, a message naming the field and what to enter, focus on it. Empty endpoint: "Nothing was sent. The form isn't connected yet.". Otherwise `fetch` POST and an honest success or error ("Couldn't send. Please try again in a minute"). No "Thank you!" without a request.
 - **Reveal on scroll** hides elements only under a `.js` class set in `<head>` (`document.documentElement.classList.add('js')`), shows them once via `IntersectionObserver`, and under reduced motion puts them in the final state. Without JS everything is visible.
 
 ## 4. No layout shift
@@ -79,17 +79,17 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 
 ## 5. States and controls
 
-- **One filled primary button** per section, the darkest fill on the page; a second is a light tone (3–5 % off the background), outlined or text and goes elsewhere (`taste.md`, § 4). Height 44–48 px on landing pages, 32–36 px in compact interfaces with a 44 px hit area on touch, fields match the neighboring button. Button and main-link labels never wrap at 320–1920.
+- **One filled primary button** per screen, the darkest fill on the page (ink, or the accent when the brand or reference does so); a second is a light tone (3–5 % off the background), outlined or text and goes elsewhere (`taste.md`, § 4). Height 48 px on landing pages, 32–36 px in compact interfaces with a 44 px hit area on touch; fields take the height of the button beside them. Button and main-link labels never wrap at 320–1920.
 - **Eight states**: default, hover, `:focus-visible`, `:active`, disabled, loading, error, success; hover and press values in `motion.md`, § 1. Disabled via `opacity: 0.55`, `cursor: not-allowed` and the attribute.
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
 - **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler; each state moves one step down the same neutral or accent scale (fill: rest → hover +1 → active +2; borders likewise). Solid neutrals by default; alpha only for overlays and shadows.
-- **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height 48–56 px. `spellcheck="false"` and `autocapitalize="none"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Labels, errors and submit: § 6.
+- **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height as the button beside them (48 px on landing pages). `spellcheck="false"` and `autocapitalize="none"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Labels, errors and submit: § 6.
 - **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A bar fixed to the bottom adds `env(safe-area-inset-bottom)` to its padding. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap` (`x mandatory`, slides `start`), not a JS swipe; a JS swipe gets `touch-action: pan-y`.
 - **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.
 
 ## 6. Forms and modal forms
 
-**Inherit first** (`SKILL.md`, rule 11; the kit page, § 9). Copy the product's own input, select, checkbox, radio, button and dialog: radius, border or fill, height, type, label style. A field never takes the shape of a pill button, chip or filter (a pill marks an action) and must look unlike any button: no field of the product → take it from its cards and rows. One field style per form. Fill versus stroke: a product that separates things by fills gets filled, borderless fields one fill step off their surface (light gray on white; white or the next step on a gray card). The submit copies the product's main button, often the one that opened the form, at one of the product's button heights; Cancel is its quiet button or a text link at the same height. The classic miss is the swap: fields in the button's shape, buttons in a new one. Product values beat § 5, except the floors: input font 16 px, targets 44 px, borders 3:1. The report says what was inherited from where.
+**Inherit first** (`SKILL.md`, rule 11; the kit page, § 9). Copy the product's own input, select, checkbox, radio, button and dialog: radius, border or fill, height, type, label style. A field never takes the shape of a pill button, chip or filter (a pill marks an action) and must look unlike any button: no field of the product → take it from its cards and rows. One field style per form. Fill versus stroke: a product that separates things by fills gets filled, borderless fields one fill step off their surface (light gray on white; white or the next step on a gray card). The submit copies the product's main button, often the one that opened the form, at one of the product's button heights; Cancel is its quiet button or a text link at the same height. Product values beat § 5, except the floors: input font 16 px, targets 44 px, borders 3:1. The report says what was inherited from where.
 
 **The look**: quiet fields, all alike, changed only by focus; the submit is the one filled, colored thing. Typed answers are the brightest text, labels small and muted, placeholders paler. Questions separated by air, not a box per field; at most one divider, under the form's header. One left edge, widths full or half. No decoration: icons in a field only when they act or inform (show password, phone flag, upload).
 
@@ -140,13 +140,13 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - `<html lang>` and a `<title>` naming the page; a focused element is never hidden under a sticky header (`scroll-padding-top` equal to its height); errors tied to their field (`aria-invalid`, `aria-describedby`); toasts and async results in a `role="status"` region; anything done by dragging also works by click or keys; paste is never blocked in password and code fields.
 - Price, hours, address, terms and contacts are real text in the markup, never only in an image or behind a script (`ux.md`, § 4).
 
-## 8. UI kit: our own look on shadcn's skeleton
+## 8. UI kit: our own look on a mature kit's skeleton
 
 The project's kit, or one the user named, comes first. Otherwise we design our own kit on the kit page (§ 9). Its look comes from the reference the user gave (measured in step 2) and the direction, in that order; a stock kit never sets the look.
 
-**shadcn/ui is the skeleton, not the style.** Use it as the reference for anatomy, so nothing is forgotten or mixed up: which controls exist (button, input, select, checkbox, radio, switch, dialog, sheet, dropdown, tabs, accordion, tooltip, toast, form), their parts, states, keyboard behavior, ARIA and token roles (`--background`, `--foreground`, `--primary` / `--primary-foreground`, `--muted-foreground`, `--border`, `--ring`, `--radius`). Docs index for agents: `ui.shadcn.com/llms.txt`. No other kit or design system is suggested: variety comes from the reference and the direction, never from swapping kits.
+**A mature kit is the skeleton, not the style.** Use shadcn/ui (React), Radix or Base UI, or the platform's system components in a native app, as the source of anatomy, so nothing is forgotten or mixed up: which controls exist (button, input, select, checkbox, radio, switch, dialog, sheet, dropdown, tabs, accordion, tooltip, toast, form), their parts, states, keyboard behavior, ARIA and token roles (`--background`, `--foreground`, `--primary` / `--primary-foreground`, `--muted-foreground`, `--border`, `--ring`, `--radius`). shadcn docs index for agents: `ui.shadcn.com/llms.txt`. Variety comes from the reference and the direction, never from swapping kits.
 
-- **Stock shadcn on a landing is a defect**: its gray theme, default radius, small type, thin outline buttons and card-in-border sections are tells. If the result could be recognized as shadcn, the kit was not designed.
+- **A stock kit on a landing is a defect**: shadcn's gray theme, default radius, small type, thin outline buttons and card-in-border sections are tells. If the result could be recognized as a stock kit, the kit was not designed.
 - **Code** (React with Tailwind, the user agreed, rule 1): its components may be installed and restyled to our tokens; give the user the commands (`npx shadcn@latest init`, then `npx shadcn@latest add` only what the plan needs), checking flags against `ui.shadcn.com/docs` first. Plain HTML, a single file or a chat artifact: hand-write the controls on its anatomy, don't pull React in.
 - **Controls only**; sections come from `layout.md`, never ready blocks.
 
@@ -158,5 +158,11 @@ The project's source of truth for components (rule 11): one plain page, not a de
 - **What**: a bento of cells, one per component in use: buttons (each kind and size), links, fields (empty, filled, help, error, disabled, read-only), select, radio, checkbox, switch, segmented control, chips, cards and rows, dialog shown open in place, toast, plus the type scale, color roles and spacing. Each cell shows every state side by side, forced with classes (`.is-hover`, `.is-focus`, `.is-active`), and its accessibility notes: target size, focus ring, contrast.
 - **Order**: a component the project didn't have goes into the kit first, with all its states, then onto the page. Pages use the kit's component (one class or one shared component), never a copy of a neighbor.
 - **An outside kit** (shadcn/ui, Base UI, a company system) is a supplier: its component is moved into the project's kit, mapped to our tokens, and used from there.
+- **When**: on a new project, on a draft or concept built in code, and on an existing product that lacks one (copied from its code or screenshots).
+- **Its look**: on a new project, from the reference's measured system (SKILL.md, step 2) and the direction, never from a stock kit. Once the kit exists, a later reference lends structure and rhythm only; shape, radius, height, color and type come from the kit. A role the product lacks borrows from its nearest relative (a field from cards and rows, never from buttons).
 - **The user edits the kit**, and pages follow. A page that differs from the kit is wrong, not the kit.
+- **Match table**: a reply that adds or changes a component carries it, with numbers measured from the rendered page (`getComputedStyle`) or, without a browser, read from the code and said so. Any ✗ is fixed before the reply, never reported with an apology.
+
+| New | Twin (kit entry or element, where) | Radius | Height | Fill / stroke | Text | ✓ |
+| --- | --- | --- | --- | --- | --- | --- |
 

@@ -2,18 +2,16 @@
 
 The built-in taste is the floor of good judgment, not a style to impose. **A reference overrides it entirely** (`SKILL.md`, Art direction): whatever the reference does, quiet or loud, is this project's style. Without a reference, the taste fills what the user, the brief and `DESIGN.md` leave open, inside the character picked in init: of two correct options, take the one closer to it. Values are ranges; pick one inside a range and hold it on the whole page.
 
-In one line: **a light sheet, dark ink, calm type on a strict grid, the product itself as the picture, nothing extra.** Quiet, exact, alive.
-
 ## 1. Paper
 
 - Page `#ffffff` or near-white (L ≥ 0.97, chroma ≤ 0.005), in one neutral row: cold (pure gray) or warm (a drop of brown); every gray stays in it.
 - Surfaces (panels, fields, the light button) sit 2–5 % lightness off the page. No colored section backgrounds unless asked.
 - Dark only as a function (a night mode) or on request.
-- **Warm** (when the brief or init asks for warmth): warm paper, ink with a natural hue, pastels plus one earth tone, softer radii (16–20 px). Emptiness, type and the single main button stay.
+- **Warm** (when the brief or init asks for warmth): the warm row of paper; ink with a natural hue (hue 40–80, chroma ≤ 0.02); pastels at L 0.90–0.95, chroma 0.03–0.06, plus one earth tone (L 0.45–0.60, chroma 0.06–0.12, hue 40–70); softer radii (16–20 px). Emptiness, type and the single main button stay.
 
 ## 2. Ink and hierarchy
 
-- Hierarchy by brightness, not by color: one ink in 3–4 levels (e.g. 95 / 90 / 55–60 / 45 % of the text color). Secondary text never takes a hue of its own.
+- Hierarchy by brightness, not by color: one ink in 3–4 solid levels, never opacity: text L 0.16–0.24; secondary and muted text no lighter than L 0.55 (4.5:1 on white); lighter only for lines and disabled states. Secondary text never takes a hue of its own.
 - Never colored headings at rest, colored icons without meaning, gradient text.
 
 ## 3. Color
@@ -26,14 +24,12 @@ In one line: **a light sheet, dark ink, calm type on a strict grid, the product 
 
 ## 4. Buttons and navigation
 
-- The main action is the darkest fill on the page; the second is light (a tone 3–5 % off the page, or a hairline ring). Nothing else on one screen.
+- The main action is the darkest fill on the page (ink, unless the brand or the reference fills it with the accent); the second is light (a tone 3–5 % off the page, or a hairline ring). One of each per screen (`build.md`, § 5).
 - One shape per product: pill, rounded rectangle or square.
-- Height: compact interfaces and the nav 32–36 px (hit area 44 on touch), landing pages 44–48 px.
+- Height: compact interfaces and the nav 32–36 px (hit area 44 on touch), landing pages 48 px, the same as fields.
 - Quiet nav: links 13–15 px, a text sign-in and one small dark button.
 
 ## 5. Type
-
-The page must hold with every image removed.
 
 - A calm neo-grotesque of the Helvetica and Inter class, from Google Fonts (`visual.md`, § 1); one family, or a strict display + text pair.
 - **Headings 300–600, usually 400–500**; never 700+, never all caps, never rounded grotesques.
@@ -44,7 +40,7 @@ The page must hold with every image removed.
 
 ## 6. Emptiness and structure
 
-- Pauses between major blocks 160–256 px at 1440 (about half on mobile), at least 3–4× the gaps inside a block.
+- Pauses between major blocks: the `--section` token (`layout.md`, § 2), at least 3–4× the gaps inside a block.
 - Groups hold on emptiness and alignment to one grid, not on frames. Everything sits straight on the grid: no tilted cards, labels, photos or text.
 - A surface is separated by tone or by a line, never tone + border + shadow. White cards on a light gray panel may share one faint micro-shadow.
 - Structure from wide margins and one left alignment line, or from thin 1 px lines along the container and between sections on dense pages.
@@ -62,14 +58,14 @@ The page must hold with every image removed.
 
 ## 9. Alive but quiet
 
-- A static page is dead; the life is calm and means something: the product reacting, a demo, switching scenarios, a quiet line drawing that shows the work.
+- Life is calm and means something: the product reacting, a demo, switching scenarios, a quiet line drawing that shows the work.
 - Interface micro-motion: color, background, opacity, a small shift, 100–250 ms, soft ease-out. Entrances once; `prefers-reduced-motion` always. A loop over 5 s gets a pause control or stops (`motion.md`, § 1).
 - Never jumps, springs for their own sake, parallax, endless blinking, every block flying in on scroll.
 
 ## 10. Illustration
 
 - Without the user's photos or screenshots (`visual.md`, § 4), draw it in SVG or canvas rather than use stock or a placeholder.
-- Thin 1 px lines, simple geometry, like a technical drawing; at most one pastel fill on a few parts. A faint grid of lines or dots behind a hero may fade to the edges.
+- Thin 1 px lines, simple geometry, like a technical drawing; at most one pastel fill on a few parts. A faint grid of lines or dots behind a hero may fade to the edges (never guides with plus marks, `visual.md`, § 6).
 - Draw with the product's own elements (its interface, its data, its controls), never with decorative props.
 - Check: is the graphic louder than the heading? More than two hues? Decoration without a function? Simplify.
 
@@ -79,12 +75,12 @@ The page must hold with every image removed.
 
 ## 12. Interfaces
 
-Admin panels, CMS, dashboards: the same basics, denser. One app background, the sidebar a tone darker; one large element per screen; one grid on a 4/8 step; tables without vertical lines; color only for state; one dark main button per screen; micro-motion only.
+Admin panels, CMS, dashboards: the same basics, denser. One app background, the sidebar a tone darker; one main figure or action per screen (equal widgets on a dashboard are fine); one grid on a 4/8 step; tables without vertical lines; color only for state; one dark main button per screen; micro-motion only.
 
 ## Taste test before "done"
 
 Without a reference (with one, the side-by-side comparison in `SKILL.md`, step 2, replaces this):
-1. What can be removed? Remove it.
+1. What can go without the visitor losing anything (`ux.md`, § 2)? Remove it.
 2. One light background, surfaces only slightly different?
 3. Color in three places or fewer, each with a meaning?
 4. Two kinds of buttons, one shape?

@@ -4,15 +4,15 @@ For step 4. The page is alive in its first version, and stays complete and reada
 
 ## 1. The living page and its limits
 
-**Required in every site, first version:**
+**The first version, by surface and motion level** (SKILL.md, rule 9):
 
 1. **Every interactive element responds** (buttons, links, nav items, clickable cards, tabs, toggles, fields, sliders, accordions, store badges):
    - **hover**, mouse only (`@media (hover: hover) and (pointer: fine)`): a visible change of color, background, underline, border or a small lift, 150–250 ms;
    - **`:focus-visible`**: a 2 px accent outline, 2 px offset, instant, never removed;
    - **`:active`**: `scale(0.97)` (0.95–0.98) or a darker fill, 100–160 ms, so a press is felt on touch;
    - disabled, loading, error, success where they apply (`build.md`, § 5).
-2. **Every illustration the page has moves.** A requested one gets motion that fits the object (wheels turn, the car rolls in, steam rises) and the lead motion on its screen. Mockups, diagrams, hero visuals, bento tiles and decorative graphics get a short loop showing one thing (a row arriving, a value rolling, a cursor pressing, a chart drawing), a reveal on entry or a hover reaction. The motion has a cause, never random wobble. Photos stay still. **Never add a visual just to animate it**: with no illustrations, states and the entrance are enough.
-3. **The first screen has an entrance**: headline, line and actions in a short uneven cascade (§ 7); the hero visual starts its loop.
+2. **Illustrations move** on selling surfaces at *Calm* and above; at *Still* and on working surfaces they stay still. A requested one gets motion from the object's physics (turning, rolling, rising) and the lead motion on its screen. Mockups, diagrams, hero visuals, bento tiles and decorative graphics get a short loop showing one thing (a row arriving, a value rolling, a cursor pressing, a chart drawing), a reveal on entry or a hover reaction. The motion has a cause, never random wobble. Photos stay still. **Never add a visual just to animate it**: with no illustrations, states and the entrance are enough.
+3. **The first screen has an entrance** on selling surfaces at *Calm* and above: headline, line and actions in a short uneven cascade (§ 7); the hero visual starts its loop.
 4. **Sections answer the scroll**: large visuals reveal once on entry; switchers, rails and pinned panels animate state changes.
 
 **Limits:**
@@ -40,7 +40,7 @@ For step 4. The page is alive in its first version, and stays complete and reada
 | Programmatic control | Web Animations API (`element.animate()`) |
 | Springs, layout and exit animations, gestures | Motion, only if the project has it or the user agreed |
 
-In Motion before 14.2, `x` / `y` / `scale` run on the main thread and drop frames under load: animate a `transform` string instead.
+Animate only `transform` and `opacity`. If a library's shorthand (`x`, `y`, `scale`) drops frames under load, animate a full `transform` string instead and check in the browser's performance panel.
 
 No library for a fade. A drawer, dropdown or toast is an accessible component from the project's stack, not a bare `<div>`.
 
@@ -78,7 +78,7 @@ Other UI stays under 300 ms. Exit is 60–75 % of entry. Slow where the person d
 ## 5. Feedback and details
 
 - One hover signal per element, on the container; images don't zoom.
-- **Popovers, menus, tooltips** enter from `scale(0.95–0.97)` plus `opacity: 0`, with `transform-origin` from the kit (Base UI `var(--transform-origin)`, Radix `var(--radix-popover-content-transform-origin)`) or the trigger's side. Tooltips wait 800–1000 ms on hover, 0 on focus; once one is open, neighbors open instantly without animation.
+- **Popovers, menus, tooltips** enter from `scale(0.95–0.97)` plus `opacity: 0`, with `transform-origin` from the kit (Base UI `var(--transform-origin)`, Radix `var(--radix-popover-content-transform-origin)`) or the trigger's side. Tooltips wait 500–800 ms on hover, 0 on focus; once one is open, neighbors open instantly without animation.
 - **Mount without JS state**: `@starting-style { opacity: 0; transform: translateY(8px); }` inside the rule replaces the `useEffect` → `mounted` flag.
 - **Toasts** enter and leave from the same edge (`translateY(100%)`); their timers pause on hover and while the tab is hidden (`visibilitychange`); a pseudo-element fills the gaps in a stack so hover isn't lost between toasts.
 - **clip-path patterns**: tabs whose active color slides (a duplicate list styled active, clipped to the active tab, the clip animated); hold to confirm (an overlay from `inset(0 100% 0 0)` to `inset(0)` over 2 s linear on `:active`, back in 200 ms ease-out); a before/after slider (the top image clipped at the drag position).
@@ -103,7 +103,7 @@ Write the timeline before code:
 | Element | Role | Start | Duration | Motion |
 | --- | --- | --- | --- | --- |
 | Headline | Lead | 0 ms | 600 ms | fade + 12 px rise |
-| Sub-line | Support | 80 ms | 500 ms | fade + 8 px rise |
+| Sub-line | Support | 0 ms | 500 ms | fade + 8 px rise |
 | Buttons | Support | 140 ms | 500 ms | fade + 6 px rise |
 
 ## 7. Recipes and reduced motion

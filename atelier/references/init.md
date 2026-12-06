@@ -2,7 +2,7 @@
 
 Runs by itself as the first step of UI work on a project without Project rules (SKILL.md, "Init"), and by hand on `/atelier init`, "atelier init", "init atelier" or "set up the project for Atelier", at the start or midway. It produces the project's rules: `DESIGN.md` (SKILL.md, "Project spec") with a **Project rules** block on top, wired so that every later session reads them.
 
-The point: the agent that builds the project knows from the first line what the user wants and holds itself to it. Without rules, it does whatever it would do anyway, and the user finds out only at the end. You write the rules for yourself and for the next session, so write them as orders you will follow.
+Write the rules as orders you and the next session will follow.
 
 ## 1. Before asking
 
@@ -37,7 +37,7 @@ C. Bold: big type, strong color
 ## 3. The questions
 
 1. **Reference.** One site to be close to (link or screenshots), and optionally 2–3 block sources and competitors (content only) and a short "never" list. Options: A. Here it is (link or screenshots) · B. No reference, propose one direction yourself. *Why:* the reference is the style of this project. The design follows it at about 95 %: its layout of each screen, scale, density, surfaces, illustration and motion (`SKILL.md`, Reference mode). Ask for screenshots if a link may not open.
-2. **Character** (with a reference: prefilled "as the reference", skip unless the user wants to steer). A. Calm and strict · B. Warm and human · C. Bold, big type and color · D. Illustrated, drawn by hand or in line · E. Experimental, unexpected. *Why:* without a reference, this one word is the art direction.
+2. **Character** (with a reference: prefilled "as the reference", skip unless the user wants to steer). A. Calm and strict · B. Warm and human · C. Bold, big type and color · D. Illustrated, drawn by hand or in line. *Why:* without a reference, this one word is the art direction.
 3. **Fonts.** Google Fonts only, with Latin, Cyrillic, an italic and the needed weights (`visual.md`, § 1): A. Inter (Inter Tight for large headings) · B. Geist · C. IBM Plex Sans · D. Wix Madefor Text · E. Fira Sans · F. Ysabeau Office · G. Libre Franklin · H. Serif headings (Source Serif 4, Literata, Spectral) with one of these for text · I. Your own (brand fonts, files, links). With a reference, recommend the closest match to its type. *Why:* type carries most of the character.
 4. **Colors.** A. White, cold grays · B. White, warm grays · C. As the reference · D. Dark · E. Brand palette (hex). Add a hex to fix the accent. *Why:* rule 8 makes white the default; anything else must be asked, never invented.
 5. **Motion.** A. Still: only feedback on hover, press, focus · B. Calm: the product and demos react to the user, a short first-screen entrance · C. Lively: illustrations move, sections reveal on scroll · D. Expressive: motion is the idea, scripted demos and scroll scenes. Text being read never moves. *Why:* sets the motion layer above the floor of rule 9.
@@ -62,14 +62,13 @@ Add a **Project rules** block at the top of `DESIGN.md`, above the seven spec se
 1. Read this file before any UI task, in every session.
 2. Before saying "done", check the result against this block line by line and name any line it breaks.
 3. A new preference or decision goes here first, then into the tokens and code. This file and the chat never disagree.
-4. Critical thinking on: before building any request, check it silently against `ux.md`; speak only when it breaks a principle, naming it and the better form; a choice the user confirmed is logged under decisions and not raised again.
 ```
 
 Never write passwords, keys or tokens into it, even if pasted.
 
 ## 5. Make every session read it
 
-Rules nobody reads change nothing. Wire them where the environment loads instructions on its own:
+Wire the rules where the environment loads instructions on its own:
 
 - **Claude Code:** add the line `@DESIGN.md` to `CLAUDE.md` at the project root (create the file if missing). Claude Code imports it into every session's context.
 - **`AGENTS.md`** (read by Codex, Cursor and other agents), if the project has one: add one line, "Design rules: read `DESIGN.md` before any UI task and check against it before done."
@@ -79,7 +78,7 @@ Touch nothing else in those files. Show the user the exact lines you added.
 
 ## 6. Close
 
-Reply in a few lines: the rules block as written, which files were created or changed, how to change a rule later ("tell me, it goes into `DESIGN.md` first"), and that critical thinking is on: you will check requests silently and speak only when one breaks a UX principle, with a better option, "/atelier critical off" turns it off. Then the next step: when init ran by itself, go straight on to the user's task, opening with the decision card built on the rules; when run by hand, offer the first page or screen.
+Reply in a few lines: the rules block as written, which files were created or changed, how to change a rule later ("tell me, it goes into `DESIGN.md` first"), and that critical thinking is on ("/atelier critical off" turns it off). Then the next step: when init ran by itself, go straight on to the user's task, opening with the decision card built on the rules; when run by hand, offer the first page or screen.
 
 ## Running it again
 
