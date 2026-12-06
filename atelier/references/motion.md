@@ -1,6 +1,6 @@
 # Motion: when, how and how much
 
-For step 4. The page is alive in its first version, and stays complete and readable with motion reduced or off. Decide yourself, say why in one line, write the code; no menu of options.
+For step 4. Motion follows SKILL.md, rule 9 and the project's motion level; the page stays complete and readable with motion reduced or off. Decide yourself, say why in one line, write the code; no menu of options.
 
 ## 1. The living page and its limits
 
@@ -11,9 +11,9 @@ For step 4. The page is alive in its first version, and stays complete and reada
    - **`:focus-visible`**: a 2 px accent outline, 2 px offset, instant, never removed;
    - **`:active`**: `scale(0.97)` (0.95–0.98) or a darker fill, 100–160 ms, so a press is felt on touch;
    - disabled, loading, error, success where they apply (`build.md`, § 5).
-2. **Illustrations move** on selling surfaces at *Calm* and above; at *Still* and on working surfaces they stay still. A requested one gets motion from the object's physics (turning, rolling, rising) and the lead motion on its screen. Mockups, diagrams, hero visuals, bento tiles and decorative graphics get a short loop showing one thing (a row arriving, a value rolling, a cursor pressing, a chart drawing), a reveal on entry or a hover reaction. The motion has a cause, never random wobble. Photos stay still. **Never add a visual just to animate it**: with no illustrations, states and the entrance are enough.
+2. **Illustrations move** on selling surfaces at *Calm* and above; at *Still* and on working surfaces they stay still. A requested one gets motion from the object's physics (turning, rolling, rising) and the lead motion on its screen. The lead visual of a screen (a mockup, diagram or hero visual) gets one short loop showing one thing (a row arriving, a value rolling, a cursor pressing, a chart drawing); other graphics a reveal on entry, a hover reaction or nothing. The motion has a cause, never random wobble. Photos stay still. **Never add a visual just to animate it**: with no illustrations, states and the entrance are enough.
 3. **The first screen has an entrance** on selling surfaces at *Calm* and above: headline, line and actions in a short uneven cascade (§ 7); the hero visual starts its loop.
-4. **Sections answer the scroll**: large visuals reveal once on entry; switchers, rails and pinned panels animate state changes.
+4. **Sections answer the scroll** on selling surfaces at *Lively* and above: large visuals reveal once on entry. At any level, switchers, rails and pinned panels animate their state changes.
 
 **Limits:**
 - One lead motion per screen; the rest smaller or still. Not the same float-in on every block.

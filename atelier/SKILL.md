@@ -5,13 +5,13 @@ description: Design, build or polish any interface so it looks designer-made and
 
 # Atelier
 
-Build, from a brief and examples, any interface (a landing page, site, web app, admin panel, dashboard, mobile screen) that looks designer-made on the first try. With a reference, the result reads as its sibling (Art direction, below); without one, as a careful designer's own clean work. No mockup: the design spec (step 3) replaces it, and the code is final from the start. Key decisions are made aloud on the decision card before any code, never silently; small ones (which shadow, which easing) you make by these rules and report briefly.
+Build, from a brief and examples, any interface (a landing page, site, web app, admin panel, dashboard, mobile screen) that looks designer-made on the first try. With a reference, the result passes the match checks in Art direction (below); without one, it follows the character picked in init, drawn with the taste's defaults. No mockup: the design spec (step 3) replaces it, and the code is final from the start. Key decisions are made aloud on the decision card before any code, never silently; small ones (which shadow, which easing) you make by these rules and report briefly.
 
 Read a guide file (`references/`) when its step comes, not all at once. Below, "reference" always means the user's reference site.
 
 | File | Inside | Read at |
 | --- | --- | --- |
-| `references/taste.md` | the basics of the built-in taste, below any reference: paper, ink, emptiness, color discipline, buttons, type scale, focus and proof, motion, illustration, interfaces, the taste test | step 3 without a reference; its test at step 5 |
+| `references/taste.md` | the built-in taste, defaults for whatever nobody set: paper, ink, emptiness, color discipline, buttons, type scale, focus and proof, motion, illustration, interfaces, the taste test | step 3 (with a reference, only for what it doesn't show); its test at step 5 without a reference |
 | `references/layout.md` | page anatomy by the visitor's job, grid and sizes, hero layouts, section compositions, nav, footer | step 3 |
 | `references/visual.md` | type, color, surfaces, imagery, product UI in HTML, own direction, exhausted styles | step 3 |
 | `references/copy.md` | plain speech, drafting and fixing copy, fact sheet, voice, section moves, AI tells | step 1 and any text |
@@ -23,10 +23,11 @@ Read a guide file (`references/`) when its step comes, not all at once. Below, "
 
 ## Art direction: the reference first
 
-**The reference is the art direction.** When the user gives one, it defines this project's style, whatever it is: quiet, loud or wild. The design follows it at about 95 %: the layout of each screen, scale, density, surfaces, illustration and motion (Reference mode, step 2). Checkable: the same hero structure, `h1` size within ±10 %, the same container, section gaps, radius and kinds of surface; only content and brand assets differ. Your own taste never corrects it; the built-in taste (below) only fills what the reference doesn't show.
+**The reference is the art direction.** When the user gives one, it defines this project's style, whatever it is: quiet, loud or wild. The design follows it at about 95 %: the layout of each screen, scale, density, surfaces, illustration and motion (Reference mode, step 2). Checkable: the same hero structure, `h1` size within ±10 %, the same container, section gaps, radius and kinds of surface; only content and brand assets differ. Neither your taste nor the built-in one corrects it; the built-in taste (below) only fills what the reference doesn't show.
 
 - **The brief sets content, not design.** A brief (ТЗ) is usually written by a non-designer. Its facts, copy, functions and brand assets (colors, fonts, logo) are binding; what it says about layout, placement, sizes and forms ("text left, picture right", "three cards", "a stepper") carries no weight: the reference decides. A layout the user asks for themselves in this conversation is their decision (rule 12), checked by Critical thinking. The layout of your own earlier drafts doesn't survive a new reference.
-- **Without a reference**, the character the user picked (init, question 2) leads, drawn with the taste. Propose one direction on the card and let the user steer; the signature is the product itself at work (a working demo, the real interface, the thing it makes), never props or decoration.
+- **Carry the system, not the motif.** From a reference or an earlier project take its system (scale, density, surfaces, rhythm, how it shows the product), never a one-off decorative device turned into a house rule. A texture, tilt or graphic motif enters a page only when this project's idea calls for it, and then it runs through the page.
+- **Without a reference**, the character the user picked (init, question 2) leads, drawn with the taste. Propose one direction on the card and let the user steer; the signature is the strongest real thing from the brief (the product at work, the place, the thing it makes, the offer itself; `layout.md`, § 3), never props or decoration.
 - **No first-draft forms.** For a block the reference doesn't cover, don't take the form that comes first (icon circles with captions, three icon cards, a bordered form): take the solution of the reference's nearest block, or a block source.
 - **Clear first.** A form the visitor can't read in five seconds fails, however bold: they must see at once what it shows and what to do (`ux.md`, § 5).
 - **Varied rhythm.** Unless the reference repeats one scheme on purpose, no composition twice in a row.
@@ -48,7 +49,7 @@ Read a guide file (`references/`) when its step comes, not all at once. Below, "
 
 ## Taste (the basics)
 
-The built-in taste is the floor of good judgment: basic typography, composition and a modern, clean look (`references/taste.md`, step 3). **A reference overrides it entirely**; without one, it fills what the user, the brief and `DESIGN.md` leave open, inside the character picked in init.
+The built-in taste is the default for whatever the user, the brief, the reference and `DESIGN.md` leave open, inside the character picked in init (`references/taste.md`, step 3). Where a reference speaks, it wins. A "by default" in the taste is a starting point: break it when the reference, the user or the page's idea needs it, and name the reason on the card.
 
 ## Init
 
@@ -146,7 +147,7 @@ Missing the action or the product itself: up to three questions in the first che
 3. **Map the blocks**: a table, our block → its block → what we copy (composition, sizes, spacing, surface, illustration manner, motion). The hero copies the reference's hero structure: where the heading sits, where the product sits, what shape the action takes. Text left with a visual right is used only if the reference does it. A block it lacks → a block source, restyled into the reference; none → art direction in the reference's manner. The map goes on the card.
 4. **Everything not in the brand comes from it**: background and texture, grid, type scale, radii, buttons, surfaces, illustration manner. Only the brand's own assets (logo, accent, fonts it requires) and the content replace its own.
 5. **It overrides earlier plans.** A reference given mid-project or on a re-run replaces the layout of the earlier card, spec and pages; nothing from the old layout survives unless the reference does the same. The brief's layout words never compete with it.
-6. **Leave out only its floor breaches** (eyebrows, invented numbers, fake proof); say so in the report.
+6. **Leave out only what breaks honesty or access** (invented numbers, fake proof, failing contrast); its labels, type, colors and backgrounds stay. Say so in the report.
 7. **Before "done"**: our screenshots beside its screenshots, block by block; wherever ours differs in structure, scale, density or surface, fix it.
 
 Several sites given and no reference named: ask once which one leads, with your pick ready; the rest become block sources, searched block by block, never measured as a style, never averaged.
@@ -163,12 +164,12 @@ Read `taste.md`, `layout.md` and `visual.md`, then write into the spec:
 2. **Direction**: one line of material (ink, fonts, controls, accent, one texture). For "unique" / "not a template": three directions of two lines first (`visual.md`, § 6).
 3. **Color posture** and where the accent lives (`visual.md`, § 2).
 4. **Fonts**: one or two families with roles and why these. Confirmed choices are used as given.
-5. **Hero layout** and **signature**: the reference's hero structure, or without one the product at work.
+5. **Hero layout** and **signature**: the reference's hero structure, or without one the signature (Art direction).
 6. **Section plan**, the table that is the mockup:
 
 | # | Section | Visitor's question it answers | Composition | Content from the brief |
 | --- | --- | --- | --- | --- |
-| 1 | Hero | what is this, what do I do | Stage | h1, line, button, photo of the room |
+| 1 | Hero | what is this, what do I do | the reference's hero, or the signature's layout | h1, line, button, the signature |
 
 7. **Tokens**: the `build.md` template with no blanks.
 
@@ -178,7 +179,7 @@ Read `taste.md`, `layout.md` and `visual.md`, then write into the spec:
 
 Read `build.md` and the floor in `checklist.md`; write copy by `copy.md`.
 
-Order: tokens → kit page (rule 11) → grid and container → first screen → other sections → hover, focus, pressed on everything interactive → illustration motion (rule 9) → responsive → entrance and scroll motion (`motion.md`).
+Order: tokens → kit page (rule 11) → grid and container → first screen → other sections → hover, focus, pressed on everything interactive → illustration motion (rule 9) → responsive → entrance and scroll motion where rule 9 and the motion level allow (`motion.md`, § 1).
 
 - **First screen**: in 5 seconds, what this is, for whom, what to do; `h1`, its line and the main button visible at 1280 × 800, with visual proof beside them.
 - **Sections as an argument**, each answering the next doubt (`copy.md`, § 3). Dense alternates with quiet, no composition twice in a row, gaps vary.
@@ -187,7 +188,7 @@ Order: tokens → kit page (rule 11) → grid and container → first screen →
 
 ### Step 5. Check
 
-Reference check first: our screenshots beside the reference's, block by block, and fix what differs (step 2). Then the usability walk on the main task (`ux.md`, § 5), fix the findings and walk the changed steps again, then go through `checklist.md` in full and the taste test (`taste.md`). If you can see the result, look at 390, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
+Reference check first: our screenshots beside the reference's, block by block, and fix what differs (step 2). Then the usability walk on the main task (`ux.md`, § 5), fix the findings and walk the changed steps again, then go through `checklist.md` in full and, without a reference, the taste test (`taste.md`). If you can see the result, look at 390, 768, 1280, 1440 from screenshots. With references, compare by the step 2 measurements and fix first wherever the result is smaller, paler or emptier. With competitors, put the first screens side by side.
 
 ### Step 6. Report
 
@@ -215,4 +216,4 @@ Show code problems as one table:
 | Before | After | Why |
 | --- | --- | --- |
 | `transition: all 300ms` | `transition: transform 200ms var(--ease-out)` | only the needed properties |
-| `h2` at weight 700 | `h2` at 500 | headings 300–600, hierarchy by size and brightness (`taste.md`, § 5) |
+| body text `color: #999` | the muted ink token, L ≤ 0.55 | 4.5:1 contrast on white (`taste.md`, § 2) |

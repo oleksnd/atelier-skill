@@ -132,6 +132,8 @@ One per client; you may borrow one move from a second.
 11. **Product as hero**: almost no "we", a turn of phrase then a spec. Hardware, single-feature apps.
 12. **Hurried, conversational**: to one busy person, asides in brackets. Studios, freelancers. Fails when chummy.
 
+Pick by the client's own words and stance; the table only says where to start looking.
+
 | Trade | Try first | Avoid |
 | --- | --- | --- |
 | Cafe, bakery | 7, 8, 4 | the default voice |

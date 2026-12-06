@@ -36,11 +36,11 @@ C. Bold: big type, strong color
 
 ## 3. The questions
 
-1. **Reference.** One site to be close to (link or screenshots), and optionally 2–3 block sources and competitors (content only) and a short "never" list. Options: A. Here it is (link or screenshots) · B. No reference, propose one direction yourself. *Why:* the reference is the style of this project. The design follows it at about 95 %: its layout of each screen, scale, density, surfaces, illustration and motion (`SKILL.md`, Reference mode). Ask for screenshots if a link may not open.
+1. **Reference.** One site to be close to (link or screenshots), and optionally 2–3 block sources and competitors (content only) and a short "never" list. Options: A. Here it is (link or screenshots) · B. No reference, propose one direction yourself. *Why:* the reference is the style of this project. The design follows it at about 95 %: the same hero structure, `h1` within ±10 %, the same container, section gaps, radius and kinds of surface (`SKILL.md`, Art direction). Ask for screenshots if a link may not open. B is a full answer: the work starts on one direction, never waits for a site.
 2. **Character** (with a reference: prefilled "as the reference", skip unless the user wants to steer). A. Calm and strict · B. Warm and human · C. Bold, big type and color · D. Illustrated, drawn by hand or in line. *Why:* without a reference, this one word is the art direction.
 3. **Fonts.** Google Fonts only, with Latin, Cyrillic, an italic and the needed weights (`visual.md`, § 1): A. Inter (Inter Tight for large headings) · B. Geist · C. IBM Plex Sans · D. Wix Madefor Text · E. Fira Sans · F. Ysabeau Office · G. Libre Franklin · H. Serif headings (Source Serif 4, Literata, Spectral) with one of these for text · I. Your own (brand fonts, files, links). With a reference, recommend the closest match to its type. *Why:* type carries most of the character.
 4. **Colors.** A. White, cold grays · B. White, warm grays · C. As the reference · D. Dark · E. Brand palette (hex). Add a hex to fix the accent. *Why:* rule 8 makes white the default; anything else must be asked, never invented.
-5. **Motion.** A. Still: only feedback on hover, press, focus · B. Calm: the product and demos react to the user, a short first-screen entrance · C. Lively: illustrations move, sections reveal on scroll · D. Expressive: motion is the idea, scripted demos and scroll scenes. Text being read never moves. *Why:* sets the motion layer above the floor of rule 9.
+5. **Motion.** A. Still: only feedback on hover, press, focus · B. Calm: the product, demos and the lead visual move quietly, a short first-screen entrance · C. Lively: more graphics move, sections reveal on scroll · D. Expressive: motion is the idea, scripted demos and scroll scenes. Text being read never moves. *Why:* sets the motion layer above the floor of rule 9.
 
 ## 4. Write the rules
 
@@ -52,7 +52,7 @@ Add a **Project rules** block at the top of `DESIGN.md`, above the seven spec se
 - **What:** [landing / site / app / screens] for [product], [language(s)].
 - **Main job:** [sell / lead / show / explain]. Priority: [e.g. clarity over effect: the reader always sees what they buy, the price and how to buy].
 - **Reader:** [who, from where, what they already know].
-- **Reference:** [link]; the design follows it at about 95 %; block sources [links]; competitors [links], content only.
+- **Reference:** [link]; the design follows it at about 95 % by the Art direction checks; block sources [links]; competitors [links], content only.
 - **Look:** [character, or "as the reference"]; background [hex]; accent [hex]; fonts [family: role]; motion [still / calm / lively / expressive].
 - **Never:** [the user's list].
 - **Strictness:** balanced unless the user chose otherwise: small decisions alone, key ones on the card.
