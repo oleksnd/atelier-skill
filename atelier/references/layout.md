@@ -31,7 +31,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 
 | Role | Size at 1440 |
 | --- | --- |
-| `h1` | 56 px (44–64, restrained by default); loud 72–96 only for a short manifesto or as hero + ending bookends (`taste.md`, § 5) |
+| `h1` | 56 px (44–64, restrained); loud 72–96 for a short manifesto or as hero + ending bookends, the default on selling pages (`taste.md`, § 5) |
 | `h2` | 40 px (28–44), never under 28 |
 | `h3` | 20 px (18–24) |
 | Lead under `h1` | 18–20 px |
@@ -46,7 +46,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 - **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. The gap between groups is at least 2× the gap inside them; a label or caption sits closer to its own thing than to the next (8 px to its field, 24+ to the next). Spacing outweighs color and shape, so fix grouping with gaps first; more above a heading than below.
 - **Between sections** 160–256 px at 1440, at least 3–4× the gaps inside a block; the key block gets the largest (`taste.md`, § 6). 64 where a requested colored background changes. Cure a sparse page with mass, not smaller gaps.
 - **Fluid, not jumps**: sizes and large gaps glide by `clamp()` between their 375 and 1440 values. Large things shrink most, small ones not at all: at 375 section gaps are about half (64–96) and heading-to-content gaps about two thirds, while gaps of 16 px and under, body and captions stay the same; headings shrink so the size ratio between levels drops from ~1.33 to ~1.2.
-- **6–9 sections** with hero and footer, 5 on a thin brief, no fewer.
+- **6–9 sections** with hero and footer; a thin brief gets fewer, never padded ones (`copy.md`, § 3).
 
 **Section rules**
 - **Heading block**: `h2` up to six words, at most one lead line, on columns 1–6/1–7, or split (heading 1–5, line 7–12, baselines aligned). Centered only over a symmetric body, and less often than left.

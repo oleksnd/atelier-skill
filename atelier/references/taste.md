@@ -53,7 +53,7 @@ The eight lines of the code (paper, ink, ma, the product's voice, one flash, bre
 
 ## 5. Type is the icon
 
-Teachers: Vignelli, Bierut, Scher, Spiekermann, Yuri Gordon, Korolkova. The page must hold with every image removed.
+The page must hold with every image removed.
 
 - **The class is constant, the weight flexible.** The reference is the neutral neo-grotesque of the Helvetica and Inter line: Inter Display or Inter Tight, Geist, Helvetica Now or Neue Haas Grotesk Display, Söhne, Saans, Waldenburg and their kin (the paid ones only when the user supplies them; proposals come from Google Fonts, `visual.md`, § 1). Another face is fine if it is just as even and calm; check it against this sample. One family for everything, or a strict display + text pair; chosen deliberately, with Cyrillic and a real italic.
 - **Heading weight 300–600, by default 400–500.** Thin or dense is the project's call; never 700+, never caps headings, never rounded grotesques.
@@ -106,13 +106,13 @@ Teachers: Vignelli, Bierut, Scher, Spiekermann, Yuri Gordon, Korolkova. The page
 - **Live line graphics are a must**: a minimal line illustration (a dotted arc, ticks, a scale, a drawing) slowly showing what the product does; a "comet" runs along a scale, and each step changes the label and the scenario in the mockup.
 - Interaction instead of pictures: tabs, a live demo, a player, switching scenarios, a typing chat, a popping customer-story card, a soft sheen on a status line, arrows drifting in the main button.
 - **The product's language as graphics**: illustrate with the product's own elements (a selection frame with its size around the logo, named cursors in the margins, a scale with a comet). More honest and alive than abstraction.
-- Scripted animations (a hero assembling, demo steps) take 200–800 ms per step, one after another. Every looping animation gets a small pause button in a corner.
+- Scripted animations (a hero assembling, demo steps) take 200–800 ms per step, one after another. A loop over 5 s gets a pause control or stops after a few cycles (`motion.md`, § 1).
 - Interface micro-motion: color, background, opacity, a small shift; 100–250 ms, soft ease-out. Entrances once; `prefers-reduced-motion` always.
 - Never jumps, springs for their own sake, parallax, endless blinking, every block flying in on scroll.
 
 ## 10. Illustration as a technical drawing
 
-- No real screenshots, photos or video: draw it yourself in SVG or canvas rather than use stock or a placeholder. Line graphics in code are quick and look better than borrowed pictures.
+- Without the user's photos or screenshots (`visual.md`, § 4), draw it yourself in SVG or canvas rather than use stock or a placeholder. Line graphics in code are quick and look better than borrowed pictures.
 - Thin 1 px ink lines (0.5–1 px for isometric work), simple geometry, dotted construction lines, as in a technical drawing; no fills or color on a light surface, or one pastel fill on a few parts.
 - **Isometric exploded view**: the product as a stack of layer plates in a thin isometric outline, a grid of data dots on each plate, each layer its own pastel hue, a ruler beside it with mono labels (time, levels). In motion the layers part and the whole slowly turns.
 - **Connection diagram**: source cards, dotted lines with dots travelling along them, converging on one mark and leading into the result.
