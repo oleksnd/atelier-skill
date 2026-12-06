@@ -45,14 +45,18 @@ Here a designer wants fine control, so each question has a main choice (letter) 
    - G. *Like a reference* (link, and what in it).
    Lever, density: 1 lots of air · 2 balanced · 3 dense (working screens, catalogs).
    *Why:* one line of direction stops the default look (`visual.md`, § 6); density sets spacing and how much fits a screen.
-6. **Fonts?**
-   - A. You pick by the product's character (name the families and roles in the recommendation).
-   - B. Strict neo-grotesque (Inter Display, Söhne, Neue Haas Grotesk class).
-   - C. Grotesque with character (Saans, Waldenburg class): recognizable at a glance.
-   - D. Serif headings, sans text: editorial, calmer.
-   - E. Brand fonts (names) · F. These families (names).
+6. **Fonts?** Google Fonts only, each with Latin, Cyrillic, an italic and the needed weights (`visual.md`, § 1). Mark one recommended, with a one-line why.
+   - A. Inter, Inter Tight for large headings: neutral standard.
+   - B. Geist: stricter, technical, product look.
+   - C. IBM Plex Sans: engineering, dense data.
+   - D. Wix Madefor Text: modern, very readable.
+   - E. Fira Sans: humanist, compact for lists and tables.
+   - F. Ysabeau Office: warm, for text-heavy products.
+   - G. Libre Franklin: classic gothic with character.
+   - H. Serif headings (Source Serif 4, Literata, Spectral) with one of the above for text.
+   - I. Your own: brand fonts, files or links, or other families by name (the only way to fonts outside Google Fonts).
    Lever, headings: 1 calm sizes, weight 400–500 · 2 large, light 300 · 3 poster scale.
-   *Why:* type carries most of the character; a confirmed font is used as given; check the script (Cyrillic) in every weight.
+   *Why:* type carries most of the character; a confirmed font is used as given; a font without Cyrillic or italic breaks the first time someone asks for either.
 7. **Colors?**
    - A. Cold white, pure grays · B. Warm white, paper grays · C. Light tinted background (on request, L 92–98) · D. Dark theme · E. Brand palette (hex).
    Lever, how much color: 1 one accent in 1–3 places per screen · 2 one role only (only links, only the main button) · 3 color in content, pastel blocks and colored words · 4 one confident color field on part of the page. Add a hex to fix the accent.
