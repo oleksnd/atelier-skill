@@ -25,7 +25,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Reference** (with one, `SKILL.md`, step 2): screenshots side by side, block by block; every block on the map matches its counterpart in structure, scale, density and surface; the hero has the reference's structure.
 
-**Art direction** (`SKILL.md`, Art direction; with a reference, only the blocks it lacks): the signature illustration is built from the material world and moves with meaning; every brave move on the card is on the page; the main tool or demo is a product moment, not a boxed form; no key block passes for what plain Claude would build from the same brief; three things a designer would steal can be named.
+**Without a reference** (`SKILL.md`, Art direction): the character picked in init holds on every screen; the signature shows the product at work; the main tool or demo is a product moment, not a boxed form; no block is a template form (icon circles, three icon cards, a bordered form).
 
 **First screen**: clear in 5 seconds what, for whom, what to do; the `h1` names the category, passed the competitor test and has one hard fact near it (number, place, price, date); the signature is there (`layout.md`, § 3).
 
