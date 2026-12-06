@@ -13,7 +13,7 @@ The point: the agent that builds the project knows from the first line what the 
 
 ## 2. How to ask
 
-- Use the environment's multiple-choice tool when there is one (in Claude Code, `AskUserQuestion`: up to 4 questions per call, 2–4 options each, a free answer is always possible). Otherwise post a numbered list with lettered options; the user answers like `1A 2C 3 own answer`.
+- Use the environment's multiple-choice tool when there is one (in Claude Code, `AskUserQuestion`: up to 4 questions per call, 2–4 options each, a free answer is always possible). Otherwise post a numbered list with lettered options; the user answers like `1A 2C 3 own answer` (Round 2 adds a lever digit, see there).
 - One questionnaire: all open questions in one message (or consecutive tool calls), ten at most, in the user's language. The rounds below order the questions; they are not separate turns.
 - Number what the user sees from 1, with no gaps: prefilled questions drop out and the rest are renumbered (the 3rd open question is "3" even if below it is question 7). The numbers below are for you only.
 - Where a sensible default exists, mark one option recommended and list it first, so "ok" accepts it; facts only the user knows (reader, material) need their answer.
@@ -28,15 +28,44 @@ Each comes with why it matters. If you know the why, you can adapt the wording t
 
 1. **What are we making?** Landing or promo page · multi-page site · web app, admin panel or dashboard · mobile screens. *Why:* sets the surface type (step 1) and how bold the page may be.
 2. **The page's main job?** Sell (the reader must understand what they buy, what it costs, how to buy) · get a lead or sign-up · show work or a brand · explain or teach. *Why:* the job decides what wins every trade-off. A selling page that chases effect over clarity fails, and nobody notices until launch.
-3. **Who reads it and where do they come from?** Cold, from an ad or search · already knows us · professionals, B2B · own answer. *Why:* a cold reader needs the offer in 5 seconds and proof before the ask; a warm one needs the next step.
-4. **What material exists?** Copy and facts ready · some of it · nothing yet. *Why:* without facts you write a realistic draft with honest slots (rule 4) and never invent proof.
+3. **Who reads it and where do they come from?** Cold, from an ad · comparing options, from search · already knows us · professionals evaluating for a team (B2B) · own answer. *Why:* a cold reader needs the offer in 5 seconds and proof before the ask; a warm one needs the next step.
+4. **What material exists?** Copy and facts ready · facts without copy · some of it · nothing yet. *Why:* without facts you write a realistic draft with honest slots (rule 4) and never invent proof.
 
 **Round 2. How it looks**
 
-5. **Direction?** Clean and strict, lots of air · warm and human · bold and loud · like a reference (link). *Why:* one line of direction stops the default look (`visual.md`, § 6).
-6. **Fonts?** You pick, Cyrillic checked if needed · we have brand fonts (names) · these families (names). *Why:* type carries most of the character; a confirmed font is used as given.
-7. **Colors?** White or near-white background (cold or warm row) and one accent you pick · brand colors (hex) · dark theme or another background. *Why:* rule 8 makes white the default; anything else must be asked for, never invented.
-8. **How alive?** Calm, feedback only · lively, entrances and animated illustrations · expressive. *Why:* sets the motion layer above the floor of rule 9.
+Here a designer wants fine control, so each question has a main choice (letter) and, where it helps, a second lever (digit): the user answers `5A2 6B1 7B1 #0f7a53 8C1`, or "ok" for the recommended set. Give every option a short example of what it means on this page, in words. These questions hold more options than a choice tool fits: post them as the lettered list even where a tool exists. Recommend per project, not always A.
+
+5. **Direction?**
+   - A. *Instrument* (the taste's default): white sheet, ink, the live product in the middle, one accent.
+   - B. *Editorial*: type leads, large headings, reading rhythm, photos as plates.
+   - C. *Warm*: warm paper, pastels, painted illustrations, softer corners (`taste.md`, § 1).
+   - D. *Color with discipline*: pastel blocks one hue each, colored key words; chrome stays ink (`taste.md`, § 3).
+   - E. *Engineering drawing*: thin lines, scales, specs in tables, line illustrations as diagrams.
+   - F. *Poster*: huge type, one color field over a large share of the page.
+   - G. *Like a reference* (link, and what in it).
+   Lever, density: 1 lots of air · 2 balanced · 3 dense (working screens, catalogs).
+   *Why:* one line of direction stops the default look (`visual.md`, § 6); density sets spacing and how much fits a screen.
+6. **Fonts?**
+   - A. You pick by the product's character (name the families and roles in the recommendation).
+   - B. Strict neo-grotesque (Inter Display, Söhne, Neue Haas Grotesk class).
+   - C. Grotesque with character (Saans, Waldenburg class): recognizable at a glance.
+   - D. Serif headings, sans text: editorial, calmer.
+   - E. Brand fonts (names) · F. These families (names).
+   Lever, headings: 1 calm sizes, weight 400–500 · 2 large, light 300 · 3 poster scale.
+   *Why:* type carries most of the character; a confirmed font is used as given; check the script (Cyrillic) in every weight.
+7. **Colors?**
+   - A. Cold white, pure grays · B. Warm white, paper grays · C. Light tinted background (on request, L 92–98) · D. Dark theme · E. Brand palette (hex).
+   Lever, how much color: 1 one accent in 1–3 places per screen · 2 one role only (only links, only the main button) · 3 color in content, pastel blocks and colored words · 4 one confident color field on part of the page. Add a hex to fix the accent.
+   *Why:* rule 8 makes white the default; anything else must be asked for, never invented. The lever is the color posture (`visual.md`, § 2).
+8. **How alive?** Each level includes the ones above it.
+   - A. *Still*: only feedback (hover, press, focus, loading); nothing moves on its own. Fits working tools.
+   - B. *Calm and interactive*: things answer the user: tabs, a working demo, switching scenarios; nothing moves without a cause.
+   - C. *Calm with live graphics*: plus a quiet line illustration that shows the product at work (a dot running along a scale) and a short first-screen entrance.
+   - D. *Lively*: plus large visuals revealing on scroll, animated illustrations, a typing chat, staggered entrances.
+   - E. *Scripted*: plus a demo that plays itself step by step (a cursor clicking through), sections pinned while their state changes on scroll.
+   - F. *Expressive*: motion is the idea: scroll-driven scenes, a color wave through headings. Text being read still never moves.
+   Lever, character: 1 crisp, short ease-out, no overshoot · 2 soft, longer curves, slow loops · 3 tactile, springs on drag and press only.
+   *Why:* sets the motion layer above the floor of rule 9 and its feel (`motion.md`, § 4).
 
 **Round 3. How we work**
 
@@ -57,7 +86,7 @@ Add a **Project rules** block at the top of `DESIGN.md`, above the seven spec se
 - **What:** [landing / site / app / screens] for [product], [language(s)].
 - **Main job:** [sell / lead / show / explain]. Priority: [e.g. clarity over effect: the reader always sees what they buy, the price and how to buy].
 - **Reader:** [who, from where, what they already know].
-- **Look:** [direction in one line]; background [hex]; accent [hex]; fonts [family: role]; motion [calm / lively / expressive].
+- **Look:** [direction in one line]; background [hex]; accent [hex]; fonts [family: role]; density [1–3]; motion [level and character, e.g. calm with live graphics, crisp].
 - **Never:** [the user's list].
 - **Strictness:** [strict / balanced / free]: [what that means here, one line].
 - **Critical thinking:** on. Check every request against `ux.md` before building; if it holds, build silently; if it breaks a principle, name it and propose the better option in one line, act by strictness (SKILL.md, "Critical thinking"). Off: "/atelier critical off".
