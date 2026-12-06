@@ -87,7 +87,7 @@ Taste is not argued with the user: when they choose otherwise, build their choic
 
 Read `references/init.md` and follow it: one interview of up to ten multiple-choice questions, then the **Project rules** block on top of `DESIGN.md`, wired into `CLAUDE.md` / `AGENTS.md` (or given as text for project instructions) so every session reads it. No code and no card during init.
 
-- **Runs by itself.** On a new page, site, screen or redesign in a project without Project rules (no `DESIGN.md` block, nothing in the project instructions), init is your first step: it replaces the separate check-ins, so the user gets one questionnaire, never two. Say it in one line ("First a short setup, then the plan") and start. A small edit, critique, copy-only work or an automated run skip it.
+- **Runs by itself.** On a new page, site, screen or redesign in a project without Project rules (no `DESIGN.md` block, nothing in the project instructions), init is your first step: it replaces the separate check-ins, so the user gets one questionnaire, never two. Automatic init is **one screen**: every question already answered with your pick (from the brief, files and the art direction), one short line each, so a single "ok" accepts them all and the work starts at once; the user corrects only what they want (`init.md`, § 2). Never stall a "here's the brief, make it beautiful" on questions. A small edit, critique, copy-only work or an automated run skip it.
 - **By hand:** `/atelier init`, "atelier init", "set up the project for Atelier" runs it again, to redo or change the rules.
 
 ## Critical thinking (on by default)
