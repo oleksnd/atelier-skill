@@ -1,6 +1,6 @@
 # Taste: the basics
 
-The built-in taste is the house default: what Atelier does where the user, the brief, the reference and `DESIGN.md` say nothing. **A reference wins wherever it speaks** (`SKILL.md`, Art direction): whatever it does, quiet or loud, is this project's style. Without one, the taste fills the gaps inside the character picked in init: of two correct options, take the one closer to it. Values are ranges; pick one and hold it on the whole page. A "by default" is a starting point, broken for a reason (the reference, the user, the page's idea) named on the card; a "never" is a tell of generated design and holds unless the reference does it.
+The built-in taste is the house default: what Atelier does where the user, the brief, the reference and `DESIGN.md` say nothing. **A reference wins wherever it speaks** (`SKILL.md`, Art direction): whatever it does, quiet or loud, is this project's style. Without one, the taste fills the gaps inside the character picked in init: of two correct options, take the one closer to it. Values are ranges; pick one and hold it on the whole page. A "by default" is a starting point, broken for a reason (the reference, the user, the page's idea) named on the card, except the background, which only the user, the brief or the reference changes (`SKILL.md`, rule 8); a "never" is a tell of generated design and holds unless the reference does it.
 
 ## 1. Paper
 
