@@ -115,7 +115,7 @@ On a new page or a redesign, ask at the moment a decision comes up, not in one q
 | Start | 2–3 live sites they like (links or screenshots) and what exactly in each, one they dislike; competitors' sites; critical gaps (step 1) | the kind of site you'd look for |
 | Step 3, before the spec is final | font, background, primary color | named families with roles (Cyrillic checked), `#ffffff`, a hex |
 | When the plan needs imagery | their own photos, product shots, logo, or 1–2 examples of the style | kind and style for the topic |
-| Before the motion layer | how alive, with an example they like | calm, lively or expressive, and what moves (rule 9 is the floor) |
+| Before the motion layer | how alive, with an example they like | a level and character from init (`init.md`, question 8), and what moves (rule 9 is the floor) |
 
 - Ask only what is still open; merge check-ins that fall together. A partial answer: use it, pick the rest.
 - Number the questions the user sees from 1 in every message, with no gaps; never carry internal numbers (from init or this table) into the chat.
