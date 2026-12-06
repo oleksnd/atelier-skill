@@ -31,24 +31,8 @@ Read a reference when a step reaches it, not all at once.
 - **The first idea is everyone's.** The model's first form for a section is the same on every run and for every user (the stepper of icon circles with captions, the three icon cards, the bordered form): that is the default to beat, not a draft. For each key section: write the first form down and drop it, sketch three different concepts in one line each, pick the one that is most interesting *and* easiest to read. Name the dropped default and the pick on the card.
 - **Clear first, then bold.** A bold form that the visitor can't read in three seconds is a failure too: they must see at once what it shows and what to do. Too much text: cut it. Hard to read: redo the form, not the font size. Every idea passes the usability walk (`ux.md`, § 5) like any control.
 - **Varied rhythm.** The page is a sequence of different moves, never one heading-plus-grid repeated: an asymmetric split, a centered moment, a plate with the main benefit, a dense strip, a wide visual, two short texts set off-axis.
-- **Plain-Claude test** on every key block: would a model without this skill build it the same way (icon cards, numbered circles, a bordered form, a lone banner)? Then it is not done: take a move below or invent a better one.
+- **Plain-Claude test** on every key block: would a model without this skill build it the same way (icon cards, numbered circles, a bordered form, a lone banner)? Then it is not done: look again at the reference, then find a form that shows this product's work.
 - Art direction ranks with the floor: a page without its signature and moves is not done, even if every other check passes. Taste limits palette and noise, never the idea.
-
-**Moves by block**: for blocks the reference and block sources don't solve (rule 3); a starting point, not a menu to copy; one move per block, the material world carried through.
-
-| Block | Instead of | Brave move |
-| --- | --- | --- |
-| Hero | text left, boxed form right | centered heading over a live line instrument (a dial or a route with a comet; each lap changes the label and the demo), the product right under it; or the working tool itself as the hero |
-| Calculator, demo | bordered inputs and selects | invisible fields: a muted label, the value in large type with no border, unit or country as a chip; the result arrives in steps (rows one by one, digits rolling) |
-| Steps, process, journey | numbered circles on a line | the path is the illustration: the object travels a route, each stop opens its story; on click or tied to scroll |
-| Problems, pain | three icon cards | one plain list or a two-tone statement per problem, the cost in a real number from the brief |
-| Feature catalog | a grid of icon cards | a menu plus a live preview: the selected item shows a tiny working example |
-| Audiences | three cards with chips | one switcher that rewrites the block's example for the chosen reader |
-| Proof, comparison | logos, quote cards | a live calculation: bars from the visitor's own input, ours the only one in color |
-| Headings | static text | color in time (`taste.md`, § 3), a two-tone phrase, a word as the picture |
-| Mockups | a bare screenshot | designer's margin notes: a thin drawn arrow, a small mono "Note", two muted lines |
-| Ending, footer | a banner card, a grid of links | a loud closing phrase, the signature illustration returning to end the story, a large wordmark; a dark curtain only if the user agreed |
-| A lone strip (API, contact) | a banner between sections | folded into a neighbor: a second action in the final call ("Read the API docs"), a FAQ answer, the nav; said on the Critical line |
 
 ## Hard rules
 
@@ -98,7 +82,7 @@ You are the UX expert and the art director in the room. Every block of the brief
 **The questions** (each answer points to the fix):
 - *Did a non-designer decide this?* Any layout or form the brief prescribes: rebuilt from the reference and art direction, not followed. The brief's content stays.
 - *Why this block at all?* A block that answers no visitor question, or a lone strip between sections ("Explore our API" between features and FAQ) → fold it into a neighbor or cut it.
-- *Is it boring?* Asked of every block you build, the brief's and your own: a template form, a static run of text, the same composition as the last block → the art-direction moves (above).
+- *Is it boring?* Asked of every block you build, the brief's and your own: a template form, a static run of text, the same composition as the last block → the reference's solution, else Art direction (above).
 - *Why this form?* Comparing items across attributes → table; browsing by picture or one at a time → cards; scanning names → list. 2–5 options → radios or segments, not a select; a long known list → select, past ~15 searchable; yes or no → one checkbox (`build.md`, § 6).
 - *Why this many?* Three buttons for one goal → one action with its options inside; two controls doing the same → one; two filled buttons → one primary.
 - *Why this step or field?* Can the task vanish, or the code carry it (`ux.md`, § 2)?

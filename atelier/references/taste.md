@@ -156,4 +156,4 @@ Admin panels, CMS, dashboards: the same code, denser. There is little emptiness,
 7. One focus per screen, clear in five seconds, and is it the product?
 8. Is something alive (line graphics, a live demo), and is all motion quiet?
 9. Does the page end with words and a button on its own background?
-10. Name three things a designer would steal from this page. Fewer than three, or plain Claude would have made them too: the page is neat, not designed. Go back to the moves (`SKILL.md`, Art direction).
+10. Name three things a designer would steal from this page. Fewer than three, or plain Claude would have made them too: the page is neat, not designed. Go back to the reference and Art direction (`SKILL.md`).
