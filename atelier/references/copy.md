@@ -2,7 +2,7 @@
 
 For step 1 and any text on the page. Examples are for clients that don't exist: learn the move, not the line.
 
-Model copy is recognizable not by old clichés but by good-looking devices used the same way everywhere: one warm, wry voice for every client; the same tricks in every section (three invented figures, "X. Y." headings, "X, not Y", a dry joke closing each paragraph); sincerity stated instead of shown; invented details meant to look specific. Strong copy has **true** details, uses each device **once**, has a voice of its **own**, **takes risks** (names an enemy, admits a limit) and is **uneven**. The cause is missing input, so **the fix is facts and decisions, never synonyms**.
+Weak copy comes from missing facts, so **the fix is facts and decisions, never synonyms**. Model copy uses the same good-looking devices everywhere (§ 7–8); strong copy has true details, uses each device once and has the client's own voice.
 
 ## Plain speech: every line on the page
 
@@ -21,7 +21,7 @@ Applies to everything visible: headings, body, buttons, labels, errors, alt text
 - **No fake intimacy** (honestly, I'll admit; «честно говоря», «признаюсь»). A real person speaks only in a named quote from the brief.
 - **No vague authorities** (experts say, studies show; «эксперты считают»). Name the source from the brief or drop the line.
 - **No repeats**: a sentence restating the previous one goes, so does a closing paragraph retelling the section.
-- **Say it as at the counter**: common words, verb early, one idea per sentence.
+- **Plain words**: common words, verb early, one idea per sentence.
 
 ## No copy yet, or raw copy
 
@@ -113,7 +113,7 @@ Mood, an enemy or product news never take the `h1`; they may open the sub-line o
 
 **Microcopy**: a label says what goes in ("Arrival date") and is not replaced by a placeholder. An error names the field and what to enter ("We're closed on Mondays. Choose Tuesday to Sunday."). A confirmation says what happened in the button's words, with the timing from the brief. Empty states and 404s are one sentence with a fact and a link.
 
-**Footer**: brand, current year, legal, contacts, hours for a place; during development a small "UI kit" link by the copyright (`build.md`, § 9). No sign-off line, no pun.
+**Footer**: brand, current year, legal, contacts, hours for a place. No sign-off line, no pun.
 
 ## 6. Registers
 
@@ -162,7 +162,7 @@ One per client; you may borrow one move from a second.
 
 One tell proves little; slop is the sum. Fix content tells first (nothing checkable, repeated points, uncounted numbers, nobody behind the page), then wording.
 
-- **Words** (each stands in for a fact): delve, tapestry, elevate, unlock, unleash, empower, seamless, effortless, cutting-edge, revolutionary, transformative, holistic, next-level, world-class, game-changing, robust, powerful, leverage, reimagine, innovative, unique, one-stop shop, turnkey, team of professionals, years of experience (no number), affordable prices, reliable partner. Russian: инновационный, уникальный, комплексный подход, индивидуальный подход к каждому клиенту, решения под ключ, высокое качество, команда профессионалов, многолетний опыт, широкий ассортимент, доступные цены, надёжный партнёр, мы предлагаем, качественно и в срок, с любовью к своему делу, откройте для себя, идеальное решение для.
+- **Words** in marketing copy (each stands in for a fact; UI terms like "Unique ID" are fine): delve, tapestry, elevate, unlock, unleash, empower, seamless, effortless, cutting-edge, revolutionary, transformative, holistic, next-level, world-class, game-changing, robust, powerful, leverage, reimagine, innovative, unique, one-stop shop, turnkey, team of professionals, years of experience (no number), affordable prices, reliable partner. Russian: инновационный, уникальный, комплексный подход, индивидуальный подход к каждому клиенту, решения под ключ, высокое качество, команда профессионалов, многолетний опыт, широкий ассортимент, доступные цены, надёжный партнёр, мы предлагаем, качественно и в срок, с любовью к своему делу, откройте для себя, идеальное решение для.
 - **Stock lines**: "In today's fast-paced world", "The future of X is here", "Say goodbye to", "in just a few clicks", "It's not just X, it's Y", "Imagine a world where", "Ready to transform your X?", "Look no further", "Let's break it down"; «В этой статье мы рассмотрим», «Давайте разберёмся», «Это не просто X, а Y».
 - **Shapes**: an -ing rider (", ensuring a smooth start"); a question answered at once ("The result? Three hours back."); "serves as" for "is"; the page talking about itself ("Below you'll find"); a paragraph opening with a recap of the last ("Now that…", «Теперь, когда…»); spec-sheet voice ("provides", "is configurable", «обеспечивает», «позволяет осуществлять»); a vague amount ("significantly", "many", "near-instant", «в разы») where the brief has the figure; residue ([Company Name], `{{tokens}}`, markdown asterisks); emoji bullets; an arrow after every link; dead metaphors (ecosystem, journey, "in the heart of"); a stale copyright year.
 - **Second generation**: a strip of three figures under the hero; virtue words (honest, calm, careful, genuinely, simply); the default cast of example names; three polished testimonials with a number and a punchline; "Most popular" on the middle plan by habit; perfect evenness of cards, sentences and paragraphs; three adjectives in a row; bullets where two sentences would do; intro, list, summary that restates the list.
@@ -185,5 +185,5 @@ One tell proves little; slop is the sum. Fix content tells first (nothing checka
 2. Count devices and tells against § 7–8; fix or keep on purpose and say why.
 3. **Competitor test**: put a competitor's name into the `h1`, sub-line and every heading. A line still true says nothing; rewrite it from the fact sheet.
 4. If this session wrote other pages, lay their headings side by side: a shared cadence or joke is a tic.
-5. Read it aloud as the client and cut what they wouldn't say. Then look for the habit that replaced the one you removed.
+5. Compare it with the client's own voice (the brief, their old site, their messages) and cut what they wouldn't say. Then look for the habit that replaced the one you removed.
 6. Read only headings and the first screen: if the story is clear, the length is right.

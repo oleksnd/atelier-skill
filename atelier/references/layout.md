@@ -44,7 +44,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 - **Focal point by exception**: in a group of like items the one to see first breaks exactly one property (size, fill, color, position). One exception per group, otherwise nothing leads.
 - Heading to its line 16–24 px; heading block to content 48–64; card padding 32–40.
 - **Spacing scale** 2, 4, 8, 12, 16, 24, 40, 64, 96, 144 as tokens, at most three optical exceptions. The gap between groups is at least 2× the gap inside them; a label or caption sits closer to its own thing than to the next (8 px to its field, 24+ to the next). Spacing outweighs color and shape, so fix grouping with gaps first; more above a heading than below.
-- **Between sections** 160–256 px at 1440, at least 3–4× the gaps inside a block; the key block gets the largest (`taste.md`, § 6). 64 where a requested colored background changes. Cure a sparse page with mass, not smaller gaps.
+- **Between sections**: the `--section` token, outside the scale, 160–256 px at 1440, at least 3–4× the gaps inside a block; the key block gets the largest (`taste.md`, § 6). 64 where a requested colored background changes. Cure a sparse page with mass, not smaller gaps.
 - **Fluid, not jumps**: sizes and large gaps glide by `clamp()` between their 375 and 1440 values. Large things shrink most, small ones not at all: at 375 section gaps are about half (64–96) and heading-to-content gaps about two thirds, while gaps of 16 px and under, body and captions stay the same; headings shrink so the size ratio between levels drops from ~1.33 to ~1.2.
 - **6–9 sections** with hero and footer; a thin brief gets fewer, never padded ones (`copy.md`, § 3).
 
@@ -59,18 +59,18 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 
 Choose by the visitor's job and vary between projects. Text left / image right / numbers below is the most generated hero: use it only when the image is truly the strongest thing, never trap the `h1` in half the width by habit.
 
-| Layout | Height | Structure |
-| --- | --- | --- |
-| **Even** | full | text 6 cols, visual 6, centered vertically |
-| **Stage** | full | text 5 cols, visual 7 at 60–75 % height, may bleed off the edge |
-| **Monument** | full | huge centered `h1` across 70–92 % width, a wide stage below, above the fold |
-| **Banner** | 50–60 % | the first section shows above the fold; directories, docs, utilities |
-| **Ledge** | full | a tall field on top, headline on the bottom edge |
-| **Corridor** | full | one central column up to 44ch, larger headline |
-| **Poster** | 92–100svh | full-width photo or canvas from the top under a transparent nav; text on its area with least detail |
-| **Depth** | full | giant letters behind a cut-out object, headline and button at the bottom |
-| **Counter** | full | the action is the visual: subscribe field with the latest issue, slots, purchase block |
-| **Contents** | full | the content is the visual: lineup, menu, episodes, small headline on top |
+| Layout | Height | Structure | For |
+| --- | --- | --- | --- |
+| **Even** | full | text 6 cols, visual 6, centered vertically | text and visual equally strong |
+| **Stage** | full | text 5 cols, visual 7 at 60–75 % height, may bleed off the edge | software, the product window leads |
+| **Monument** | full | huge centered `h1` across 70–92 % width, a wide stage below, above the fold | a short, strong statement |
+| **Banner** | 50–60 % | the first section shows above the fold; directories, docs, utilities | content right away |
+| **Ledge** | full | a tall image or color field on top, headline on the bottom edge | a striking photo or scene |
+| **Corridor** | full | one central column up to 44ch, larger headline | a manifesto, one idea, no visual |
+| **Poster** | 92–100svh | full-width photo or canvas from the top under a transparent nav; text on its area with least detail | place, food, event: the photo sells |
+| **Depth** | full | giant letters behind a cut-out object, headline and button at the bottom | a real object photo with a clean cut-out |
+| **Counter** | full | the action is the visual: subscribe field with the latest issue, slots, purchase block | the action itself is the offer |
+| **Contents** | full | the content is the visual: lineup, menu, episodes, small headline on top | the program or catalog is the reason to come |
 
 - **Heights in `svh`**, never `vh` or `dvh`: `dvh` recalculates as the phone toolbar hides and the section jumps. `dvh` only for full-screen overlays.
 - Even, Stage, Banner, Corridor: space below content 1–1.5× the space above, content bottom within 160 px of the fold. Extra height goes to the visual or type, never text.
@@ -108,6 +108,6 @@ Use 3–6 per page, never the same twice in a row; dense (grid, table, bento, li
 
 ## 5. Opening a section without an eyebrow
 
-An eyebrow (small caps above a heading: "OUR ADVANTAGES", "01 / SERVICES", a pill above the `h1`) is off by default. Ask what the reader doesn't know yet; if nothing, add nothing. Instead: air and the heading; a heading whose first two words name the subject (usually best); bolder opening words in a paragraph; one drop cap per page; a rule that does work; a large number only when real and the point (issue, year, price); a real `<ol>`; a caption under the content; margin notes; a running header; a heading that sticks while content scrolls.
+An eyebrow (small caps above a heading: "OUR ADVANTAGES", "01 / SERVICES", a pill above the `h1`) is off by default. Ask what the reader doesn't know yet; if nothing, add nothing. Instead: air and a heading whose first two words name the subject (usually best); a large number only when real and the point (issue, year, price); a real `<ol>` when the order matters.
 
 Legitimate labels name what is there (`<figcaption>`, `<th>`, `<label>`, a tab, author and date, a unit, a live status): body font one step smaller, sentence case, no letter-spacing.
