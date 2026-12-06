@@ -113,7 +113,7 @@ On a new page or a redesign, ask at the moment a decision comes up, not in one q
 | When | Ask about | Your pick |
 | --- | --- | --- |
 | Start | 2–3 live sites they like (links or screenshots) and what exactly in each, one they dislike; competitors' sites; critical gaps (step 1) | the kind of site you'd look for |
-| Step 3, before the spec is final | font, background, primary color | named families with roles (Cyrillic checked), `#ffffff`, a hex |
+| Step 3, before the spec is final | font, background, primary color | Google Fonts families with roles (Cyrillic and italic checked, `visual.md`, § 1), `#ffffff`, a hex |
 | When the plan needs imagery | their own photos, product shots, logo, or 1–2 examples of the style | kind and style for the topic |
 | Before the motion layer | how alive, with an example they like | a level and character from init (`init.md`, question 8), and what moves (rule 9 is the floor) |
 

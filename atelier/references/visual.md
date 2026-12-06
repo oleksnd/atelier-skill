@@ -14,11 +14,24 @@ For step 3, after `taste.md`, which sets the defaults this file works within. Ev
 
 **Banned as a default** (picked first, so they read as unchosen): Roboto, Open Sans, Lato, Poppins, Source Sans, Nunito, Montserrat, Raleway, Work Sans, DM Sans, Plus Jakarta Sans, system font, Arial for headings, and Inter or Helvetica in their text cuts at default tracking; Merriweather, Lora, Georgia for body; rounded grotesques. Allowed if the user asks, the project has them, or as body text of a working surface.
 
-**The taste's reference class** (`taste.md`, § 5): Inter Display or Inter Tight, Helvetica Now Display or Neue Haas Grotesk Display, Söhne, Saans, Waldenburg, Geist, with tuned tracking and optical size. Chosen deliberately, they are the default direction for headings, not a fallback.
+**Source: Google Fonts only.** Propose and use only families from Google Fonts (linked or self-hosted from there), no other libraries or foundries, unless the user names or supplies their own fonts. **Quality bar**, every family checked before you name it: Latin and Cyrillic, a real italic, at least the weights the page uses (400, 500, 600; 300 for light headings), ideally variable. Missing one of them, it is not proposed; the user may still ask for it.
+
+**Shortlist for interfaces** (all pass the bar, checked December 2026); recommend one per project with a one-line why and offer the rest:
+- *Inter*, with *Inter Tight* for large headings: the neutral standard, optical sizes; the taste's reference.
+- *Geist*: stricter and more technical, a product look.
+- *IBM Plex Sans*: engineering character, dense data, dashboards.
+- *Wix Madefor Text*: modern grotesque, very readable; no 300.
+- *Fira Sans*: humanist and compact, long lists and tables.
+- *Ysabeau Office*: warm humanist, text-heavy and friendly products.
+- *Libre Franklin*: classic American gothic with character for headings.
+- Serif headings: *Source Serif 4*, *Literata*, *Spectral*. Mono for code and data only: *Geist Mono*, *JetBrains Mono*, *IBM Plex Mono*.
+- Popular but without italic (Onest, Manrope, Golos Text, Geologica): only on request.
+
+**The taste's reference class** (`taste.md`, § 5): the neutral neo-grotesque, which on Google Fonts is Inter (display optical size) or Inter Tight and Geist, with tuned tracking. Helvetica Now, Neue Haas Grotesk, Söhne, Saans, Waldenburg are paid: the sample to measure against, used only when the user supplies them.
 
 **Saturated** (fine, but need a reason): Playfair Display, Cormorant Garamond, DM Serif Display, Fraunces, Instrument Serif, Space Grotesk, Bebas Neue, Unbounded for headings; Instrument Sans, Mona Sans for text.
 
-**Non-Latin scripts**: check the family covers the script in every weight used. Many fashionable Latin fonts (most of Fontshare) lack Cyrillic and the browser silently substitutes.
+**Non-Latin scripts**: check the family covers the script in every weight and style used. Many fashionable Latin fonts lack Cyrillic or an italic and the browser silently substitutes or fakes them.
 
 ## 2. Color (OKLCH)
 
