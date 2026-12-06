@@ -74,6 +74,10 @@ To get new versions later, run `/plugin marketplace update atelier-skill`. The p
 - **claude.ai / Claude app:** zip the `atelier` folder and upload it in Settings, under Skills.
 - **Other AI assistants:** paste `SKILL.md` into the system instructions and attach the files you need from `references/`.
 
+## Versions
+
+Stable points are tagged and published on the [Releases](https://github.com/oleksnd/atelier-skill/releases) page, each with ready `atelier.zip` / `atelier.skill` archives for claude.ai. **v1.0.0** is the first: the version whose first-run pages already stand on a solid visual base. `main` may be ahead of the latest release.
+
 ## Principles
 
 - The skill is plain Markdown instructions only.
