@@ -32,7 +32,7 @@ Each comes with why it matters. If you know the why, you can adapt the wording t
 
 5. **Direction?** Clean and strict, lots of air · warm and human · bold and loud · like a reference (link). *Why:* one line of direction stops the default look (`visual.md`, § 6).
 6. **Fonts?** You pick, Cyrillic checked if needed · we have brand fonts (names) · these families (names). *Why:* type carries most of the character; a confirmed font is used as given.
-7. **Colors?** White background and one accent you pick · brand colors (hex) · dark theme or another background. *Why:* rule 8 makes white the default; anything else must be asked for, never invented.
+7. **Colors?** White or near-white background (cold or warm row) and one accent you pick · brand colors (hex) · dark theme or another background. *Why:* rule 8 makes white the default; anything else must be asked for, never invented.
 8. **How alive?** Calm, feedback only · lively, entrances and animated illustrations · expressive. *Why:* sets the motion layer above the floor of rule 9.
 
 **Round 3. How we work**

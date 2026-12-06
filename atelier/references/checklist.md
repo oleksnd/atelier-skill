@@ -6,17 +6,17 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 1. Colors and fonts only through tokens (`build.md`).
 2. No `transition: all`; no animating `width`, `height`, `top`, `left`, `margin` (`motion.md`).
-3. A headline is one weight, style and color: no lone italic, colored or gradient word. Emphasis by a line break or a second line of another size.
+3. A headline is one weight, style and color: no lone italic, colored or gradient word. Emphasis by a line break, a second line of another size, or the two-tone phrase (the continuation in the muted gray, `taste.md`, § 5).
 4. `overflow-x: clip` on `html` and `body`, never `100vw`; no horizontal scroll at 320–1920.
 5. Every interactive element has hover (mouse), visible `:focus-visible` and `:active`; every illustration and mockup the page has is animated, none added to animate (`motion.md`, § 1).
 6. Every animation has a reduced-motion variant; content visible with JS off.
 7. No invented numbers, testimonials, logos, names, awards or prices; forms never fake success; no pressure or tricks: fake countdowns or scarcity, pre-ticked consent, shaming declines, exits harder than entries, fees shown late (`ux.md`, § 4).
 8. No eyebrows, decorative badges or chips, `01 / 02` without a real sequence, fake "LIVE" or "SCROLL" cues.
 9. No `A · B · C` lines, `Learn more →` arrows, decorative colored dots before captions.
-10. No purple-blue gradients, neon on dark, card in a card, emoji for icons, drawn browser window, decorative glass or glow.
+10. No purple-blue gradients, gradients through three hues or as section transitions, neon on dark, card in a card, emoji for icons, drawn browser window, decorative glass or glow on interface elements.
 11. `h1`, its line and the main button fully visible at 1280 × 800; no strip of numbers at the bottom of the first screen.
 12. Bounded container: at 1920 the margins grow, not the lines.
-13. Page and sections `#ffffff` unless the user or brief asked otherwise.
+13. Page and sections `#ffffff` or near-white in one neutral row unless the user or brief asked otherwise.
 14. No lorem ipsum, "[Name]", TODO, `href="#"` or markdown asterisks on the page.
 15. No em dash and no colon inside a sentence anywhere in page copy (`copy.md`).
 16. A kit page exists (`build.md`, § 9) and every component on the pages comes from it with all its states; a new component went into the kit first; the reply carries the match table (SKILL.md, rule 11), all ✓.
@@ -27,7 +27,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Hierarchy and rhythm**
 - Squint test: blurred and in grayscale, you still see first, second and the groups, and no screen tips to one side.
-- `h2` ≥ 40 px at 1440; scrolling 1440 × 900 screen by screen, each screen has an `h2`-size line or a visual from 360 px.
+- `h2` ≥ 28 px at 1440, headings 300–600; scrolling 1440 × 900 screen by screen, each screen has an `h2`-size line or a visual from 360 px.
 - Spacing from the scale, tighter inside groups; section gaps vary.
 - 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow.
 
@@ -61,4 +61,4 @@ From screenshots, not code (nothing to look with: say so and go through the code
 
 If the user allowed extra agents, a reviewer without the chat history may get only screenshots, page text and the brief with these questions; its findings are input, not commands.
 
-Fix, recheck only the affected items. Then close the decision card (SKILL.md): each line ticked with its proof.
+Fix, recheck only the affected items. Then run the taste test (`taste.md`) and close the decision card (SKILL.md): each line ticked with its proof.
