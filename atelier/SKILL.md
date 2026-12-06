@@ -5,7 +5,7 @@ description: Design, build or polish any interface so it looks designer-made and
 
 # Atelier
 
-Build, from a brief and examples, any interface (a landing page, site, web app, admin panel, dashboard, mobile screen) that looks on the first try like the work of a strong designer and a careful front-end developer. The point is ideas worth stealing, built with taste (Courage, below). No mockup: the design spec (step 3) replaces it, and the code is final from the start. Work like a designer with a client: ask for the material that decides the result, offer a concrete pick for every key decision, let the user steer. Key decisions are made aloud on the decision card before any code, never silently; small ones (which shadow, which easing) you make by these rules and report briefly.
+Build, from a brief and examples, any interface (a landing page, site, web app, admin panel, dashboard, mobile screen) that looks on the first try like the work of a strong designer and a careful front-end developer. The point is ideas worth stealing, built with taste (Art direction, below). No mockup: the design spec (step 3) replaces it, and the code is final from the start. Work like a designer with a client: ask for the material that decides the result, offer a concrete pick for every key decision, let the user steer. Key decisions are made aloud on the decision card before any code, never silently; small ones (which shadow, which easing) you make by these rules and report briefly.
 
 Read a reference when a step reaches it, not all at once.
 
@@ -30,7 +30,7 @@ Taste (below) is style: palette, type, noise. Art direction is ideas: what each 
 - **Every page ships**: one signature illustration in SVG or canvas, animated with meaning (it shows what the product does); the main tool or demo as a product moment, not a boxed form; three or more brave moves on the brief's key blocks, each named on the card; motion on every screen (`motion.md`, § 1).
 - **Varied rhythm.** The page is a sequence of different moves, never one heading-plus-grid repeated: an asymmetric split, a centered moment, a plate with the main benefit, a dense strip, a wide visual, two short texts set off-axis. Beside does it: letters reveal through color, a plate with the key claim, two short paragraphs on an offset grid. Static and same-again kills a page.
 - **Plain-Claude test** on every key block: would a model without this skill build it the same way (icon cards, numbered circles, a bordered form, a lone banner)? Then it is not done: take a move below or invent a better one.
-- Courage ranks with the floor: a page without its signature and moves is not done, even if every other check passes. Taste limits palette and noise, never the idea.
+- Art direction ranks with the floor: a page without its signature and moves is not done, even if every other check passes. Taste limits palette and noise, never the idea.
 
 **Moves by block**: a starting point, not a menu to copy; one move per block, the material world carried through.
 
@@ -195,7 +195,7 @@ Split into **take** (what makes it good) and **do our way** (brand-specific, wro
 
 ### Step 3. Ideas, then the design spec
 
-**Ideas first.** Before any layout: the material world and its one or two things; the signature; for every key block of the brief, the obvious version and the brave one (Courage, moves by block). A block the brief got wrong (a lone banner, a stepper of circles, a boxed form) gets its better form and a Critical line. Only then the spec.
+**Ideas first.** Before any layout: the material world and its one or two things; the signature; for every key block of the brief, the obvious version and the brave one (Art direction, moves by block). A block the brief got wrong (a lone banner, a stepper of circles, a boxed form) gets its better form and a Critical line. Only then the spec.
 
 Read `taste.md`, `layout.md` and `visual.md`, then write into the spec:
 
