@@ -28,6 +28,8 @@ Taste (below) is style: palette, type, noise. Art direction is ideas: what each 
 - **The brief sets content and order, not form.** Its cards, stepper, selects, banner and calculator stand for a job; give each key block the form a strong designer would. Every fact and function the brief asks for stays.
 - **Ideas come from the material world.** Before the plan, list 5–8 physical things of the product's trade (shipping: label, stamp, customs form, route, barcode, scale; money: receipt, banknote, ledger; voice: dial, waveform). Pick one or two as the page's visual language: the signature illustration, the frame of the demo, the empty states, the dividers. Never from "make it modern".
 - **Every page ships**: one signature illustration in SVG or canvas, animated with meaning (it shows what the product does); the main tool or demo as a product moment, not a boxed form; three or more brave moves on the brief's key blocks, each named on the card; motion on every screen (`motion.md`, § 1).
+- **The first idea is everyone's.** The model's first form for a section is the same on every run and for every user (the stepper of icon circles with captions, the three icon cards, the bordered form): that is the default to beat, not a draft. For each key section: write the first form down and drop it, sketch three different concepts in one line each, pick the one that is most interesting *and* easiest to read. Name the dropped default and the pick on the card.
+- **Clear first, then bold.** A bold form that the visitor can't read in three seconds is a failure too: they must see at once what it shows and what to do. Too much text: cut it. Hard to read: redo the form, not the font size. Every idea passes the usability walk (`ux.md`, § 5) like any control.
 - **Varied rhythm.** The page is a sequence of different moves, never one heading-plus-grid repeated: an asymmetric split, a centered moment, a plate with the main benefit, a dense strip, a wide visual, two short texts set off-axis. Beside does it: letters reveal through color, a plate with the key claim, two short paragraphs on an offset grid. Static and same-again kills a page.
 - **Plain-Claude test** on every key block: would a model without this skill build it the same way (icon cards, numbered circles, a bordered form, a lone banner)? Then it is not done: take a move below or invent a better one.
 - Art direction ranks with the floor: a page without its signature and moves is not done, even if every other check passes. Taste limits palette and noise, never the idea.
@@ -124,7 +126,7 @@ The user sees every key decision before code and sees each one closed at the end
 - [ ] Own kit: its look taken from (which reference or the direction), anatomy checked against shadcn/ui; kit page at …
 - [ ] Material world: the 5–8 things of the trade; the one or two that become the page's language
 - [ ] Signature: the illustration, what it shows, how it moves
-- [ ] Brave moves: block → move, three or more, each passing the plain-Claude test (Art direction)
+- [ ] Brave moves: section → dropped default → pick, three or more, each passing the plain-Claude test and readable in three seconds (Art direction)
 - [ ] Hero layout
 - [ ] Sections: how many, compositions in order
 - [ ] Main task: steps from the first screen to done, the worry at the action and its answer, what happens after (`ux.md`, § 1)
@@ -195,7 +197,7 @@ Split into **take** (what makes it good) and **do our way** (brand-specific, wro
 
 ### Step 3. Ideas, then the design spec
 
-**Ideas first.** Before any layout: the material world and its one or two things; the signature; for every key block of the brief, the obvious version and the brave one (Art direction, moves by block). A block the brief got wrong (a lone banner, a stepper of circles, a boxed form) gets its better form and a Critical line. Only then the spec.
+**Ideas first.** Before any layout: the material world and its one or two things; the signature; for every key section of the brief, the default form dropped, three concepts, the pick that is both the most interesting and the clearest (Art direction). A block the brief got wrong (a lone banner, a stepper of circles, a boxed form) gets its better form and a Critical line. Only then the spec.
 
 Read `taste.md`, `layout.md` and `visual.md`, then write into the spec:
 
