@@ -41,7 +41,7 @@ Read a guide file (`references/`) when its step comes, not all at once. Below, "
 5. **Card first, then code.** The first reply on any new page, screen or redesign is the decision card (below), with no code in it. Stop for the user only at a check-in or when they asked to approve; otherwise show the card and keep building.
 6. **Done means checked** against `checklist.md`. Never report "all checked" without a check: a made-up green status is a defect.
 7. **No tool? Say so once and continue.** Can't view the page: say it and check from the code. A site won't open: try another browser you have; still blocked, ask the user to allow it or send screenshots. No retry loops.
-8. **Light background by default** (values in `taste.md`, § 1) for the page and every section. Another background, a dark theme or a style only when the user, the brief or the reference has it; never invent one (cream, beige, gradient, dark, colored fills), not even for the page's idea.
+8. **Light theme by default** (values in `taste.md`, § 1) for the page and every section: white or a light neutral (a soft gray, a cool or warm off-white), the tone yours to pick. A dark theme, colored fills, gradients or another style only when the user, the brief or the reference has them; never invent one (dark, cream, beige, gradient, colored sections), not even for the page's idea. Dark is a night mode, not a default.
 9. **Alive by default.** Every interactive element ships in the first version with hover (mouse only), an instant focus ring and a felt press (values in `motion.md`, § 1). On a selling surface at motion level *Calm* or above, illustrations and mockups move and the first screen has an entrance; at *Still* and on working surfaces only the states move. Nothing is added just to animate.
 10. **Copy reads like a person wrote it.** No copy: write a realistic draft at final length, never lorem ipsum, missing facts as slots. Raw copy: keep its facts, rewrite plainly. On the page, in any language: no em dashes, no colon inside a sentence, no lofty words, filler, corporate fog, fake intimacy or repeats (`copy.md`, "Plain speech").
 11. **Consistency: one role, one look, one source. Mandatory, every time.** The source is the project's kit page (`build.md`, § 9), read before any UI work: a component goes into it first with every state, then onto pages, which take it from the kit and never copy a neighbor. Once the kit exists, no new size, radius, color or shape without the user's yes. **Match gate:** a reply that adds or changes a component carries the match table (`build.md`, § 9), every line ✓; a reply that touches no component needs none.
@@ -160,7 +160,7 @@ Several sites given and no reference named: ask once which one leads, with your 
 
 Read `taste.md`, `layout.md` and `visual.md`, then write into the spec:
 
-1. **Background**: white or near-white in one neutral row (cold or warm) unless asked; if otherwise, which and why.
+1. **Background**: which light tone (white or a light neutral, cold or warm) and why; dark or colored only if asked.
 2. **Direction**: one line of material (ink, fonts, controls, accent, one texture). For "unique" / "not a template": three directions of two lines first (`visual.md`, § 6).
 3. **Color posture** and where the accent lives (`visual.md`, § 2).
 4. **Fonts**: one or two families with roles and why these. Confirmed choices are used as given.

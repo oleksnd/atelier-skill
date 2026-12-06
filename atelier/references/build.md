@@ -9,10 +9,10 @@ Every color and font goes through a token; after this block, no color literals a
 ```css
 :root {
   /* color roles, OKLCH */
-  --bg: #ffffff;     /* white or near-white (taste.md, § 1) unless the user asked otherwise */
+  --bg: ;           /* white or a light neutral (taste.md, § 1); dark only if asked */
   --surface: ;       /* inner panels, light neutral */
   --text: ;
-  --text-muted: ;    /* ≥ 4.5:1 on white */
+  --text-muted: ;    /* ≥ 4.5:1 on --bg */
   --accent: ;        /* focus, links, highlights; the main button is ink unless the brand or reference fills it with the accent */
   --accent-text: ;
   --border: ;

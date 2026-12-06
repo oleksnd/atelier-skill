@@ -1,17 +1,17 @@
 # Taste: the basics
 
-The built-in taste is the house default: what Atelier does where the user, the brief, the reference and `DESIGN.md` say nothing. **A reference wins wherever it speaks** (`SKILL.md`, Art direction): whatever it does, quiet or loud, is this project's style. Without one, the taste fills the gaps inside the character picked in init: of two correct options, take the one closer to it. Values are ranges; pick one and hold it on the whole page. A "by default" is a starting point, broken for a reason (the reference, the user, the page's idea) named on the card, except the background, which only the user, the brief or the reference changes (`SKILL.md`, rule 8); a "never" is a tell of generated design and holds unless the reference does it.
+The built-in taste is the house default: what Atelier does where the user, the brief, the reference and `DESIGN.md` say nothing. **A reference wins wherever it speaks** (`SKILL.md`, Art direction): whatever it does, quiet or loud, is this project's style. Without one, the taste fills the gaps inside the character picked in init: of two correct options, take the one closer to it. Values are ranges; pick one and hold it on the whole page. A "by default" is a starting point, broken for a reason (the reference, the user, the page's idea) named on the card, except the light theme, which only the user, the brief or the reference turns dark or colored (`SKILL.md`, rule 8); a "never" is a tell of generated design and holds unless the reference does it.
 
 ## 1. Paper
 
-- Page `#ffffff` or near-white (L ≥ 0.97, chroma ≤ 0.005), in one neutral row: cold (pure gray) or warm (a drop of brown); every gray stays in it.
+- Page white or a light neutral (L 0.95–1, chroma ≤ 0.015): pure white, a soft gray, a cool or warm off-white, in one neutral row: cold (pure gray) or warm (a drop of brown); every gray stays in it. The tone follows the character or the brand, never the niche (books are not cream).
 - Surfaces (panels, fields, the light button) sit 2–5 % lightness off the page. No colored section backgrounds unless asked.
 - Dark only as a function (a night mode) or on request.
 - **Warm** (when the brief or init asks for warmth): the warm row of paper; ink with a natural hue (hue 40–80, chroma ≤ 0.02); pastels at L 0.90–0.95, chroma 0.03–0.06, plus one earth tone (L 0.45–0.60, chroma 0.06–0.12, hue 40–70); softer radii (16–20 px). Emptiness, type and the single main button stay.
 
 ## 2. Ink and hierarchy
 
-- Hierarchy by brightness, not by color: one ink in 3–4 solid levels, never opacity: text L 0.16–0.24; secondary and muted text no lighter than L 0.55 (4.5:1 on white); lighter only for lines and disabled states. Secondary text never takes a hue of its own.
+- Hierarchy by brightness, not by color: one ink in 3–4 solid levels, never opacity: text L 0.16–0.24; secondary and muted text at 4.5:1 on the actual page (L ≤ 0.55 on white, ≤ 0.50 on a gray page); lighter only for lines and disabled states. Secondary text never takes a hue of its own.
 - Never colored headings at rest, colored icons without meaning, gradient text.
 
 ## 3. Color

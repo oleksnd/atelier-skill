@@ -23,7 +23,7 @@ Five questions at most, only what changes the look. What we build, the main acti
 
 ```
 **2. Character**
-A. Calm and strict: white, ink, quiet type ← my pick
+A. Calm and strict: light, ink, quiet type ← my pick
 B. Warm and human: soft colors, friendly shapes
 C. Bold: big type, strong color
 ```
@@ -39,7 +39,7 @@ C. Bold: big type, strong color
 1. **Reference.** One site to be close to (link or screenshots), and optionally 2–3 block sources and competitors (content only) and a short "never" list. Options, which also settle who owns the layout: A. Here it is, rebuild by it: the brief gives content only · B. Here it is, keep the brief's layout: the reference gives the style · C. No reference, keep the brief's layout · D. No reference, propose one direction yourself. Prefill A with a reference and D without; B or C when the brief or the user says its layout is binding ("strictly as in the brief", a wireframe, a client's sketch). *Why:* the reference is the style of this project, and a brief that places things left and right otherwise pulls against it. The design follows it at about 85 %: the same hero structure, `h1` within ±10 %, the same container, section gaps, radius and kinds of surface (`SKILL.md`, Art direction); the rest is our own. Ask for screenshots if a link may not open. C and D are full answers: the work never waits for a site.
 2. **Character** (with a reference: prefilled "as the reference", skip unless the user wants to steer). A. Calm and strict · B. Warm and human · C. Bold, big type and color · D. Illustrated, drawn by hand or in line. *Why:* without a reference, this one word is the art direction.
 3. **Fonts.** Google Fonts only, with Latin, Cyrillic, an italic and the needed weights (`visual.md`, § 1): A. Geist · B. IBM Plex Sans · C. Wix Madefor Text · D. Fira Sans · E. Ysabeau Office · F. Libre Franklin · G. Serif headings (Source Serif 4, Literata, Spectral) with one of these for text · H. Your own (brand fonts, files, links). With a reference, recommend the closest match to its type; without one, the best fit for the character (question 2), not the first in the list. *Why:* type carries most of the character.
-4. **Colors.** A. White, cold grays · B. White, warm grays · C. As the reference · D. Dark · E. Brand palette (hex). Add a hex to fix the accent. *Why:* rule 8 makes white the default; anything else must be asked, never invented.
+4. **Colors.** A. Light, cold grays · B. Light, warm grays · C. As the reference · D. Dark · E. Brand palette (hex). Add a hex to fix the accent. *Why:* rule 8 makes a light theme the default; dark or colored must be asked, never invented.
 5. **Motion.** A. Still: only feedback on hover, press, focus · B. Calm: the product, demos and the lead visual move quietly, a short first-screen entrance · C. Lively: more graphics move, sections reveal on scroll · D. Expressive: motion is the idea, scripted demos and scroll scenes. Text being read never moves. *Why:* sets the motion layer above the floor of rule 9.
 
 ## 4. Write the rules
