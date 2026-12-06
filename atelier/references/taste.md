@@ -68,7 +68,7 @@ The page must hold with every image removed.
 ## 6. Emptiness and structure
 
 - Pauses between major blocks 160–256 px at 1440 (about half on mobile), at least 3–4× the gaps inside a block. The key block (an ending, a live demo) gets the largest.
-- Groups hold on emptiness and alignment to one grid, not on frames.
+- Groups hold on emptiness and alignment to one grid, not on frames. Everything sits straight on the grid: no tilted cards, labels, photos or text.
 - **A surface is separated by tone or by a line, never tone + border + shadow.** By tone: 3–5 % darker than the page, no border or shadow. By line: page color, 1 px at 6–10 % black.
 - **Gray + white**: white cards and fields on a light gray panel (L 0.93–0.97) look clean and expensive. Here a multi-layer micro-shadow at 1–8 % is allowed; it barely lifts white off gray and creates no "depth":
   ```css
@@ -85,7 +85,7 @@ The page must hold with every image removed.
 - The first screen holds on the heading and one main object, with emptiness around it. In a second the visitor sees what is sold. The best objects, in order:
   - **The product in motion**: the app window assembling and working by itself (video or a scripted animation), not abstract art.
   - **A working tool** when the product can be tried in five seconds (calculator, converter, search, text check). Fields are "invisible": a small muted label, the value in large figures with no border or fill, the unit or currency as a chip beside it, the result in rows below.
-  - **A desk**: the product's main artifact as a thing in the hand (an invoice, a calculator, a report; the top sheet straight, one or two rotated under it), with 3–4 real objects seen from above at the corners (a paper clip, a keyboard, a laptop corner), cropped by the screen edge, with soft shadows. Objects only at the edges; the center with the heading stays empty.
+  - **A desk**: the product's main artifact as a thing in the hand (an invoice, a calculator, a report, laid straight), with 3–4 real objects seen from above at the corners (a paper clip, a keyboard, a laptop corner), cropped by the screen edge, with soft shadows. Objects only at the edges; the center with the heading stays empty.
   - **Pure type**: an empty full-height first screen with only the mark, one phrase and the buttons, for a strong message (launch, rebrand).
 - One point of attraction per screen; everything else balances it with emptiness (calm asymmetry). The same in interfaces: one main task per screen, the rest quieter.
 - **Proof by reality**: the real interface or product, muted, almost monochrome, dissolving into the background (`linear-gradient(to top, var(--bg), transparent)` over the bottom 120–200 px) instead of a frame and shadow. A live fragment beats a screenshot: a demo player, code, a chart, a scenario in a phone mockup. Mockups may carry designer's margin notes (a thin drawn arrow, a mono "NOTE", 2–3 muted lines).

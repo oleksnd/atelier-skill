@@ -143,4 +143,4 @@ Reply in a few lines: the rules block as written, which files were created or ch
 
 ## Running it again
 
-Init on a project that has rules (only by hand) updates them: the current answers are the defaults, only what the user changes is changed, and each change is logged under decisions.
+Init on a project that has rules (only by hand) updates them: the current answers are the defaults, only what the user changes is changed, and each change is logged under decisions. A new reference is the exception: it replaces the earlier layout decisions instead of being blended with them (`SKILL.md`, Reference mode).
