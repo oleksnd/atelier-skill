@@ -54,7 +54,7 @@ Only when colored backgrounds or a bold style are asked: *Confident* (one satura
 - **Separation ladder**: air → thin line → light neutral panel without border (inside a section) → card (border or shadow, not both, only for something independently interactive). Different seams use different steps. A line only where air can't do the job, dividers soft (about L 0.90 on white; control borders still 3:1). Each border is drawn once: adjacent cells share one line, never a doubled seam or overlapping translucent edges. A box means a group: never one container around unrelated things, never one group split across two.
 - **Forbidden**: card inside a card; white cards on a colored page background (white cards and fields on a light gray panel with the taste's micro-shadow are the allowed form, `taste.md`, § 6); a colored stripe on one edge of a rounded card; glass and backdrop blur as decoration; colored glow instead of shadow on interface elements (a soft single-hue glow behind a product mockup is atmosphere, `taste.md`, § 3); hard offset shadows (`4px 4px 0`) outside neo-brutalism; two `position: sticky; top: 0` at once.
 - **One shadow token and one lift token per page.** The shadow is soft, downward and tinted, not black (the default token in `build.md`, § 1); white surfaces on a gray panel share it. The lift, a soft multi-layer version in the same tint, goes on one elevated element (modal, main card, the product window). Dark themes use lightness steps, not shadows.
-- **One radius** for the page (plus at most one for buttons); nested radii concentric (inner = outer − padding).
+- **One radius** for the page (plus at most one for buttons); nested radii concentric (inner = outer − padding, at least 4 px).
 
 ## 4. Imagery
 

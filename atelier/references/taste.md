@@ -77,7 +77,7 @@ The built-in taste is the house default: what Atelier does where the user, the b
 
 Admin panels, CMS, dashboards: the same basics, denser. One app background, the sidebar a tone darker; one main figure or action per screen (equal stat cards in a row are fine); one grid on a 4/8 step; tables without vertical lines; color only for state; one dark main button per screen; micro-motion only.
 
-Data: one main chart, clearly the largest thing on the screen; other data takes another form (a ranked list with thin bars, a short table), never a second chart of the same size. Chart type follows the data: trend → line, comparison → bars, share → one stacked bar, a goal → progress bar. One accent per chart on the series that matters, the rest in neutral steps. A stat card is a label, a figure and its change against what ("+12% vs last month"); no sparklines, mini bars or icons as filler.
+Data: one main chart, clearly the largest thing on the screen; the rest takes another form (a ranked list with thin bars, a short table), never a second chart of the same size. Chart by the data: trend → line, comparison → bars, share → one stacked bar, goal → progress bar. One accent per chart on the series that matters, the rest in neutral steps. A stat card is a label, a figure and its change against what ("+12% vs last month"); no sparklines, mini bars or icons as filler.
 
 ## Taste test before "done"
 

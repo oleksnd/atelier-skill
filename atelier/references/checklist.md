@@ -33,7 +33,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 - Squint test: blurred and in grayscale, you still see first, second and the groups, and no screen tips to one side.
 - `h2` ≥ 28 px at 1440, headings 300–600 unless the card names a reason; scrolling 1440 × 900 screen by screen, each screen has an `h2`-size line or a visual from 360 px.
 - Spacing from the scale, tighter inside groups; section gaps vary.
-- 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow token and one lift token; nested corners: inner radius = outer − the padding between them, never under 4 px.
+- 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow token and one lift token; nested radii concentric.
 
 **Typography**: at most two families, every weight covers the script; body ≥ 16 px, 1.5–1.65, ≤ 65ch; tracking in `em` by the `visual.md` values, caps opened; `balance` / `pretty`, no orphan words in headings; `tabular-nums` in prices and tables.
 
