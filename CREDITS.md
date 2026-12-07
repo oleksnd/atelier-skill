@@ -11,10 +11,12 @@ Atelier was inspired by the work of these authors, credited here in accordance w
 - **Skills by Ibelick**: [ibelick/skills](https://github.com/ibelick/skills), Julien Thibeaut, MIT License.
 - **svg-diagram**: [bybit-exchange/svg-diagram](https://github.com/bybit-exchange/svg-diagram), bybit-exchange, MIT License.
 - **Diagram Design**: [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design), Cathryn Lavery, MIT License.
+- **unslop**: [heydamir/unslop](https://github.com/heydamir/unslop), Damir Sokolovsky, ideas adapted in our own words, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Open Design**: [nexu-io/open-design](https://github.com/nexu-io/open-design), the critique discipline, Apache License 2.0.
 - **Vercel Writing Guidelines**: [vercel-labs/writing-guidelines](https://github.com/vercel-labs/writing-guidelines), Vercel, three copy tells, MIT License.
+- **Reverse-brand prompt**: [amirmushichge](https://gist.github.com/amirmushichge/ede82d51439e4bd70817c329e36c4cc7), Amir Mushich, the method for measuring a reference site.
 
-The UX knowledge in `references/ux.md` is an editorial digest, in our own words, of ideas published by **Nielsen Norman Group** ([nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/)), including Jakob Nielsen's 10 usability heuristics, and of ideas from Don Norman (*The Design of Everyday Things*, [jnd.org](https://jnd.org/)), John Maeda (*The Laws of Simplicity*), Larry Tesler's law of conservation of complexity (as presented by [Laws of UX](https://lawsofux.com/)), the [GOV.UK design principles](https://www.gov.uk/guidance/government-design-principles), IDEO's design thinking ([ideo.com](https://www.ideo.com/)) and Jessica Enders on form design.
+The UX knowledge in `references/ux.md` is an editorial digest, in our own words, of ideas published by **Nielsen Norman Group** ([nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/)), including Jakob Nielsen's 10 usability heuristics, and of ideas from Don Norman (*The Design of Everyday Things*, [jnd.org](https://jnd.org/)), John Maeda (*The Laws of Simplicity*), Larry Tesler's law of conservation of complexity (as presented by [Laws of UX](https://lawsofux.com/)), the [GOV.UK design principles](https://www.gov.uk/guidance/government-design-principles), IDEO's design thinking ([ideo.com](https://www.ideo.com/)), Jessica Enders on form design, Kenya Hara's idea of emptiness and Rinako Kanaya's study of *ma* in Japanese web design ([Uism](https://uism.co.jp/en/blog/redefining-ma-in-japanese-digital-aesthetics)).
 
 Thank you for sharing your work openly.
 
