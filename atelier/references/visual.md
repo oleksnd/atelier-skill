@@ -95,3 +95,5 @@ For "unique", "not a template", or a brief with room:
 Direction is one line of material (ink, fonts, controls, accent, one texture; a light background unless asked), inside the taste. It sets palette and surfaces, never the section order.
 
 **Exhausted right now** (the tells of current generated design; review the list as fashions move), refused on sight unless the brand or the reference has it: cream + high-contrast serif + terracotta; near-black + one neon + glow; purple-blue or purple-pink gradients; teal on dark; "space" unrelated to the product; the "newspaper" look (hairlines, italic serif, mono captions); flat brights with thick black borders and offset shadows; gradient text; mono "for a technical feel" with no code on the page; color by niche (blue software, green health); texture or props of the product's trade as decoration (SKILL.md, "Carry the system, not the motif").
+
+**Over-correction**: removed decoration is not replaced by the next trend (glow → glass, purple → teal on dark, blobs → grain or noise, cards → bento). A clean but faceless screen is not done: the idea and the signature finish it, not a new effect.

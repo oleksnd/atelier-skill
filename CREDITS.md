@@ -11,6 +11,7 @@ Atelier was inspired by the work of these authors, credited here in accordance w
 - **Skills by Ibelick**: [ibelick/skills](https://github.com/ibelick/skills), Julien Thibeaut, MIT License.
 - **svg-diagram**: [bybit-exchange/svg-diagram](https://github.com/bybit-exchange/svg-diagram), bybit-exchange, MIT License.
 - **Diagram Design**: [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design), Cathryn Lavery, MIT License.
+- **unslop**: [heydamir/unslop](https://github.com/heydamir/unslop), Damir Sokolovsky, ideas adapted in our own words, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Open Design**: [nexu-io/open-design](https://github.com/nexu-io/open-design), the critique discipline, Apache License 2.0.
 - **Vercel Writing Guidelines**: [vercel-labs/writing-guidelines](https://github.com/vercel-labs/writing-guidelines), Vercel, three copy tells, MIT License.
 
