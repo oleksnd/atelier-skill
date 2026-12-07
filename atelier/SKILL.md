@@ -53,7 +53,7 @@ The built-in taste is the default for whatever the user, the brief, the referenc
 
 ## Init
 
-Read `references/init.md` and follow it: one interview of up to five multiple-choice questions, then the **Project rules** block on top of `DESIGN.md`, wired into `CLAUDE.md` / `AGENTS.md` (or given as text for project instructions) so every session reads it. No code and no card during init.
+Read `references/init.md` and follow it: one interview of up to six multiple-choice questions, then the **Project rules** block on top of `DESIGN.md`, wired into `CLAUDE.md` / `AGENTS.md` (or given as text for project instructions) so every session reads it. No code and no card during init.
 
 - **Runs by itself.** On a new page, site, screen or redesign in a project without Project rules (no `DESIGN.md` block, nothing in the project instructions), init is your first step: it replaces the separate check-ins, so the user gets one questionnaire, never two. Automatic init is **one screen**: every question already answered with your pick (from the brief, files and the art direction), shown as buttons where the environment has them, else each question on its own line with its options listed below and your pick marked, so a single "ok" accepts them all and the work starts at once; the user corrects only what they want (`init.md`, § 2). Never stall a "here's the brief, make it beautiful" on questions. A small edit, critique, copy-only work or an automated run skip it.
 - **By hand:** `/atelier init`, "atelier init", "set up the project for Atelier" runs it again, to redo or change the rules.
@@ -197,6 +197,14 @@ After updating the spec: the closed card (Decision card), then 3–5 lines: the 
 ## Short request ("make it beautiful")
 
 A short request still gets the full process, never a plain page. Init's reference question comes prefilled ("no reference, own direction"), so the work never waits on it. Ask only what blocks the work (the product or the one action, if missing), then the same steps, compressed: the card as the spec, copy on the facts there are with slots for the rest, the full check, the closed card.
+
+## By parts (led by the designer)
+
+With "Assembly: by parts" in the Project rules, or when the user asks, the designer leads: the page is assembled one part at a time on one shared page, and no part is built until the designer names it.
+
+- **Start**: the card and spec as usual, minus the section plan (the designer sets the parts and their order); build only the tokens and the kit page, then ask one question, "Which part do we build now?", with no list of suggestions.
+- **Each part** (header, hero, footer, a form, one section) is interface work (Edit modes) on the shared page, following its block on the reference map: build only it, in place; earlier parts change only when named. Every component comes from the kit; a new one (logo, menu, button, field) enters the kit first with all its states, and every later part reuses it (rule 11).
+- **Each reply**: what was built, what was added to the kit, the match table, the floor (`checklist.md`) on this part, then the same question. The full check (step 5) and the closed card come when the designer says the page is done.
 
 ## Edit modes
 

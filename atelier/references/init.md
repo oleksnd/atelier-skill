@@ -13,7 +13,7 @@ Write the rules as orders you and the next session will follow.
 
 ## 2. How to ask
 
-Five questions at most, only what changes the look. What we build, the main action, the reader and the material come from the brief: put them on the card as stated assumptions, never as questions. Strictness is *balanced* unless the user says otherwise.
+Six questions at most, only what changes the look or the way we work. What we build, the main action, the reader and the material come from the brief: put them on the card as stated assumptions, never as questions. Strictness is *balanced* unless the user says otherwise.
 
 **Automatic run.** When init starts by itself, every question gets your pick, prefilled from the brief, files and conversation. "ok" accepts all and the work goes on; a correction changes only its number. `/atelier init` by hand asks the same questions the same way.
 
@@ -41,6 +41,7 @@ C. Bold: big type, strong color
 3. **Fonts.** Google Fonts only, with Latin, Cyrillic, an italic and the needed weights (`visual.md`, § 1): A. Fira Sans · B. Geist · C. IBM Plex Sans · D. Libre Franklin · E. Wix Madefor Text · F. Ysabeau Office · G. Serif headings (Source Serif 4, Literata, Spectral) with one of these for text · H. Your own (brand fonts, files, links). With a reference, recommend the closest match to its type; without one, the best fit for the character (question 2); the order is alphabetical. *Why:* type carries most of the character.
 4. **Colors.** A. Light, cold grays · B. Light, warm grays · C. As the reference · D. Dark · E. Brand palette (hex). Add a hex to fix the accent. *Why:* rule 8 makes a light theme the default; dark or colored must be asked, never invented.
 5. **Motion.** A. Still: only feedback on hover, press, focus · B. Calm: the product, demos and the lead visual move quietly, a short first-screen entrance · C. Lively: more graphics move, sections reveal on scroll · D. Expressive: motion is the idea, scripted demos and scroll scenes. Text being read never moves. *Why:* sets the motion layer above the floor of rule 9.
+6. **Assembly.** A. All at once: the whole page in one go · B. By parts, led by the designer: the user names each part (header, footer, a section), you build only it and add its components to the kit. Prefill A unless the user or the brief asks for parts. *Why:* by parts, the designer controls every part and the kit keeps them one system (SKILL.md, "By parts").
 
 ## 4. Write the rules
 
@@ -54,6 +55,7 @@ Add a **Project rules** block at the top of `DESIGN.md`, above the seven spec se
 - **Reader:** [who, from where, what they already know].
 - **Reference:** [link]; the design follows it at about 85 % by the Art direction checks; **layout from:** [the reference, brief = content / the brief, reference = style / the brief / own direction]; block sources [links]; competitors [links], content only.
 - **Look:** [character, or "as the reference"]; background [hex]; accent [hex]; fonts [family: role]; motion [still / calm / lively / expressive].
+- **Assembly:** [all at once / by parts, led by the designer: one part per request, named by the user].
 - **Never:** [the user's list].
 - **Strictness:** balanced unless the user chose otherwise: small decisions alone, key ones on the card.
 - **Critical thinking:** on. Check every request against `ux.md` before building; if it holds, build silently; if it breaks a principle, name it and propose the better option in one line, act by strictness (SKILL.md, "Critical thinking"). Off: "/atelier critical off".
