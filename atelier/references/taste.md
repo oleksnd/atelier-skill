@@ -7,7 +7,7 @@ The built-in taste is the house default: what Atelier does where the user, the b
 - Page white or a light neutral (L 0.95–1, chroma ≤ 0.015): pure white, a soft gray, a cool or warm off-white, in one neutral row: cold (pure gray) or warm (a drop of brown); every gray stays in it. The tone follows the character or the brand, never the niche (books are not cream).
 - Surfaces (panels, fields, the light button) sit 2–5 % lightness off the page. No colored section backgrounds unless asked.
 - Dark only as a function (a night mode) or on request.
-- **Warm** (when the brief or init asks for warmth): the warm row of paper; ink with a natural hue (hue 40–80, chroma ≤ 0.02); pastels at L 0.90–0.95, chroma 0.03–0.06, plus one earth tone (L 0.45–0.60, chroma 0.06–0.12, hue 40–70); softer radii (16–20 px). Emptiness, type and the single main button stay.
+- **Warm** (when the brief or init asks for warmth): the warm row of paper; ink with a natural hue (hue 40–80, chroma ≤ 0.02); pastels (L 0.90–0.95, chroma 0.03–0.06) only on small surfaces, never a page or section background; one earth tone (L 0.45–0.60, chroma 0.06–0.12, hue 40–70); softer radii (16–20 px). Emptiness, type and the single main button stay.
 
 ## 2. Ink and hierarchy
 
@@ -33,7 +33,7 @@ The built-in taste is the house default: what Atelier does where the user, the b
 
 - A calm neo-grotesque from the Google Fonts shortlist (`visual.md`, § 1); one family, or a strict display + text pair.
 - **Headings 300–600 by default, usually 400–500**: hierarchy by size, brightness and space, not by bold. 700+ and all caps are tools that need a reason (a short display word, a poster character, the reference); rounded grotesques only on request.
-- **Restrained scale by default**: `h1` about 3–3.5× body (44–64 px at 1440), `h2` 2–2.6× (28–44 px). **Loud** (72–96 px) sits on the page's strongest statement: a 2–4 word line, the hero, the ending or one climax between them. A selling page has at least one loud moment, at most two.
+- **Restrained scale by default**: `h1` about 3–3.5× body (44–64 px at 1440), `h2` 2–2.6× (28–44 px). **Loud** (72–96 px) sits on the page's strongest statement: a 2–4 word line, the hero, the ending or one climax between them. At most two per page; a calm page may have none.
 - Heading `line-height` 1.0–1.15, tracking 0 to −0.06em (larger is tighter), `text-wrap: balance`. Change one property per level: size, or weight, or brightness. More space above a heading than below.
 - **Two-tone phrase**: the core of a statement in the text color, the continuation in muted gray. One way to emphasize without bold or color, beside a line break or a smaller second line; never on every heading.
 - Labels and captions in sentence case, muted. Mono only with a function (code, numbers, status).
@@ -77,7 +77,7 @@ The built-in taste is the house default: what Atelier does where the user, the b
 
 Admin panels, CMS, dashboards: the same basics, denser. One app background, the sidebar a tone darker; one main figure or action per screen (equal stat cards in a row are fine); one grid on a 4/8 step; tables without vertical lines; color only for state; one dark main button per screen; micro-motion only.
 
-Data: one main chart, clearly the largest thing on the screen; the rest takes another form (a ranked list with thin bars, a short table), never a second chart of the same size. Chart by the data: trend → line, comparison → bars, share → one stacked bar, goal → progress bar. One accent per chart on the series that matters, the rest in neutral steps. A stat card is a label, a figure and its change against what ("+12% vs last month"); no sparklines, mini bars or icons as filler.
+Data: one main chart, clearly the largest thing on the screen, unless the screen exists to compare charts; the rest takes another form (a ranked list with thin bars, a short table). Chart by the data: trend → line, comparison → bars, share → one stacked bar, goal → progress bar. One accent per chart on the series that matters, the rest in neutral steps. A stat card is a label, a figure and its change against what ("+12% vs last month"); sparklines and mini bars only where a row's trend matters, never as filler.
 
 ## Taste test before "done"
 

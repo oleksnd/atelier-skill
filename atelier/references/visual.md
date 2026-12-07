@@ -18,12 +18,12 @@ For step 3, after `taste.md`, which sets the defaults this file works within. Ev
 **Source: Google Fonts only.** Propose and use only families from Google Fonts (linked or self-hosted from there), no other libraries or foundries, unless the user names or supplies their own fonts. **Quality bar**, every family checked before you name it: Latin and Cyrillic, a real italic, at least the weights the page uses (400, 500, 600; 300 for light headings), ideally variable. Missing one of them, it is not proposed; the user may still ask for it.
 
 **Shortlist for interfaces** (all pass the bar, checked December 2026); recommend one per project by its character, with a one-line why, and offer the rest. No family is the default for every project: the same face on every page is the next tell.
+- *Fira Sans*: humanist and compact, long lists and tables.
 - *Geist*: neutral, strict and technical, a product look.
 - *IBM Plex Sans*: engineering character, dense data, dashboards.
-- *Wix Madefor Text*: modern grotesque, very readable; no 300.
-- *Fira Sans*: humanist and compact, long lists and tables.
-- *Ysabeau Office*: warm humanist, text-heavy and friendly products.
 - *Libre Franklin*: classic American gothic with character for headings.
+- *Wix Madefor Text*: modern grotesque, very readable; no 300.
+- *Ysabeau Office*: warm humanist, text-heavy and friendly products.
 - Serif headings: *Source Serif 4*, *Literata*, *Spectral*. Mono for code and data only: *Geist Mono*, *JetBrains Mono*, *IBM Plex Mono*.
 - Popular but without italic (Onest, Manrope, Golos Text, Geologica): only on request.
 
@@ -97,4 +97,4 @@ Direction is one line of material (ink, fonts, controls, accent, one texture; a 
 
 **Exhausted right now** (the tells of current generated design; review the list as fashions move), refused on sight unless the brand or the reference has it: cream + high-contrast serif + terracotta; near-black + one neon + glow; purple-blue or purple-pink gradients; teal on dark; "space" unrelated to the product; the "newspaper" look (hairlines, italic serif, mono captions); flat brights with thick black borders and offset shadows; gradient text; mono "for a technical feel" with no code on the page; color by niche (blue software, green health); texture or props of the product's trade as decoration (SKILL.md, "Carry the system, not the motif").
 
-**Over-correction**: removed decoration is not replaced by the next trend (glow → glass, purple → teal on dark, blobs → grain or noise, cards → bento). A clean but faceless screen is not done: the idea and the signature finish it, not a new effect.
+**Over-correction**: removed decoration is not replaced by the next trend (glow → glass, cards → bento). A clean but faceless screen is not done: the idea and the signature finish it, not a new effect.
