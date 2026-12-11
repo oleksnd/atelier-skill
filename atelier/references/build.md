@@ -4,7 +4,9 @@ For step 4, before markup. In an existing project, translate this into its langu
 
 ## 1. Tokens
 
-Every color and font goes through a token; after this block, no color literals and no `font-family`.
+Every color and font of the live interface goes through a token; after this block, no color literals and no `font-family`.
+
+**Artwork is not interface.** Tokens bind the page background, text, buttons, fields, borders and states. A delivered illustration, SVG scene, faux UI picture, photo or animation asset keeps its own colors as they are, however many: no mapping to tokens, no palette check, no "fixing" hues, no question about it; place and animate it as finished artwork. One we draw ourselves takes the page's palette (`taste.md`, § 10), and its fills may stay literals inside the SVG. Only when the artwork must follow a theme or brand switch does its main accent become `currentColor` or a variable; the rest stays.
 
 ```css
 :root {
@@ -44,6 +46,12 @@ body { overflow-x: clip; background: var(--bg); color: var(--text); font-family:
 - Image grid tracks `minmax(0, 1fr)`. Section heights in `svh` (`layout.md`, § 3).
 - **Long content** (built against the worst real copy, not the kind demo): large headings `overflow-wrap: break-word; min-width: 0`; emails and URLs `overflow-wrap: anywhere`. In a flex row the text column gets `min-width: 0`, avatars, icons, badges and trailing buttons `flex-shrink: 0`; once text can wrap, the avatar top-aligns. No fixed height on a text box (200 % zoom clips it). A missing optional field (photo, role) drops its line, never shows `—`. Prices and numbers never truncate.
 - Page colors reach the details: `::selection`, `caret-color`, `accent-color`, the focus ring, `text-decoration-color`.
+- **Pixel precision**, what the eye catches first:
+  - Lines centered on each other (a progress fill on its track, an active underline on a tab bar's rule, a slider thumb's rail) share parity: 1 and 3 px, or 2 and 4, never 1 and 2, or the thinner one sits half a pixel off and the ends don't meet. Or align them on one edge. A mockup that breaks parity is changed by 1 px and noted.
+  - Thin lines and borders in whole pixels, on whole-pixel positions: a `translate(-50%)` of an odd-sized element lands on half a pixel and blurs text and hairlines; center with flex or grid, or make the size even. Scaled SVG icons keep their stroke with `vector-effect: non-scaling-stroke`.
+  - Nested radius = outer radius − the gap between them (24 outer, 8 padding → 16 inner; 0 if negative).
+  - Optical, not geometric, centering: a play triangle moves 1–2 px toward its point, a round icon sits 1 px larger than a square one beside it, an icon beside text centers on the capital height, not the line box.
+  - Check at 200 % zoom or a 2× screenshot, looking at the edges and the ends of lines.
 - `<title>`, description, favicon and `apple-touch-icon`, `lang` on `<html>`, `theme-color` matching the header; `color-scheme: dark` on `<html>` for a requested dark theme. Sections reached by anchor get `scroll-margin-top` equal to the sticky nav height.
 - **Social card**: `og:title`, `og:description`, `og:image` (absolute, 1200 × 630), `og:url` = `canonical`, `twitter:card` = `summary_large_image`; all say the same thing. JSON-LD only about what's on the page, never invented ratings, reviews, prices or company details.
 - Fixed elements respect `env(safe-area-inset-*)`; it is `0` without `viewport-fit=cover` in the viewport meta, and with it the gutter becomes `max(var(--gutter), env(safe-area-inset-left))`. `z-index` only from the token scale.
@@ -84,7 +92,12 @@ Everything that arrives later has its space reserved. Never mask a shift by hidi
 - **Focus**: `outline` on `:focus-visible`, 3:1 contrast, instant.
 - **Interaction raises contrast**: hover, active and focus are always stronger than rest, never paler; each state moves one step down the same neutral or accent scale (fill: rest → hover +1 → active +2; borders likewise). Solid neutrals by default; alpha only for overlays and shadows.
 - **Inputs**: font ≥ 16 px (else iOS zooms; never disable zoom with `maximum-scale`), height as the button beside them (48 px on landing pages). `spellcheck="false"` and `autocapitalize="none"` on email, codes and usernames; `inputmode` for numbers and phones; a placeholder is an example value, never the label. Labels, errors and submit: § 6.
-- **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A bar fixed to the bottom adds `env(safe-area-inset-bottom)` to its padding. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap` (`x mandatory`, slides `start`), not a JS swipe; a JS swipe gets `touch-action: pan-y`.
+- **Touch**: `touch-action: manipulation` on controls; `-webkit-tap-highlight-color: transparent` only when `:active` gives its own feedback; `user-select: none` on buttons, tabs and chips, never on text. A bar fixed to the bottom adds `env(safe-area-inset-bottom)` to its padding. A scrolling menu or modal gets `overscroll-behavior: contain`, so the page behind stays put. A horizontal gallery is native `scroll-snap`, not a JS swipe.
+- **Mobile patterns:**
+  - *Snap rail*: `overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain`, the track padded to the page gutter (`scroll-padding-inline` the same), items `flex: 0 0 auto` at 80–88 % width so the next one peeks, `scroll-snap-align: start` (`center` for a centered carousel); the last item keeps its end gutter. Hide the scrollbar only with another cue (the peek, dots, arrows for the mouse); the track is reachable by keyboard.
+  - *Active item centered* (a tab or chip rail, a stepper): on change, `track.scrollTo({ left: item.offsetLeft - (track.clientWidth - item.offsetWidth) / 2, behavior })`, `smooth` unless reduced motion. Not `scrollIntoView`: it also scrolls the page.
+  - *Swipe on content* without fighting the page: native snap first, the browser settles the direction. A JS swipe sets `touch-action: pan-y`, picks the axis after ~10 px of movement (horizontal only if |dx| > |dy|), then captures the pointer; vertical belongs to the page. It commits past ~25 % of the width or on a flick (`motion.md`, § 5, Drag) and ignores touches starting within 20 px of the screen's left edge (the system back gesture).
+  - Swiped content and its tabs share one state: a swipe changes the active tab and centers it, a tab tap scrolls the content.
 - **Loading**: a spinner appears after ~200 ms and stays at least ~400 ms, so fast answers don't flicker.
 
 ## 6. Forms and modal forms

@@ -26,7 +26,7 @@ For every job: the nav carries the action word ("Book", "Tickets", "Start free")
 ## 2. Canvas and sizes (at 1440 × 900)
 
 - **Container** 1440 px, 64 px margins, content 1312. At 1920 only margins grow.
-- **12 columns**, 32 px gutter: 1 col 80, 4 cols 416, 6 cols 640, 8 cols 864. Left edges align from nav to footer; each screen's elements start on 3–4 shared vertical lines at most (a break in them reads as a new section), items in a row share a top edge or baseline. Optical fixes of 1–2 px where the eye beats geometry (a play triangle, a round icon, an opening quote hung into the margin).
+- **12 columns**, 32 px gutter: 1 col 80, 4 cols 416, 6 cols 640, 8 cols 864. Left edges align from nav to footer; each screen's elements start on 3–4 shared vertical lines at most (a break in them reads as a new section), items in a row share a top edge or baseline. Optical fixes of 1–2 px where the eye beats geometry (a play triangle, a round icon, an opening quote hung into the margin; `build.md`, § 2, Pixel precision).
 - The section's outer element owns background and vertical padding; the inner `.container` owns width and `padding-inline`.
 
 | Role | Size at 1440 |

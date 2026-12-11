@@ -17,15 +17,16 @@ For step 4. Motion follows SKILL.md, rule 9 and the project's motion level; the 
 
 **Limits:**
 - One lead motion per screen; the rest smaller or still. Not the same float-in on every block.
-- Text being read never moves once arrived: no parallax on text, no custom cursors, no autoplaying carousels.
-- Loops take 2 s or more per cycle, pause off screen (`IntersectionObserver` → `animation-play-state: paused`), and anything over 5 s gets a pause control or stops after a few cycles.
+- Text being read never moves once arrived: no parallax on text, no custom cursors, no autoplaying carousels unless asked (then Auto-rotation, § 5).
+- Loops take 2 s or more per cycle and pause off screen (`IntersectionObserver` → `animation-play-state: paused`).
+- **Pause by scene, not by animation.** A large scene (hero, background, full screen, a demo or loop worth watching or stopping) running over 5 s gets one quiet pause control in its own corner: an icon button labeled "Pause animation" / "Play animation", 44 px target, its state visible. Small decorative loops get none: they stop by themselves after 2–3 cycles, on their rest pose. Several small loops close together are one scene: one shared control, or all stop by themselves; never a button each. Where the project requires strict WCAG 2.2.2 (anything moving past 5 s pausable), one page-level "Pause animations" toggle covers the decoration. Under reduced motion all of them stay still.
 - **Ambient loops** (float, sway, breathing, a slow turn) are quiet and seamless:
-  - small: float 4–8 px, sway 1–3°, scale up to 1.03; 3–8 s per cycle;
+  - small: float 4–8 px, sway 1–3°, scale up to 1.03; 3–8 s per cycle; decorative ones finite (`animation-iteration-count`), ending on the rest pose;
   - the last keyframe equals the first (`0%, 100%`) or the loop runs `alternate`; `ease-in-out` for anything that turns back, so it slows at the ends; `linear` only for constant rotation and marquees (content duplicated, shifted exactly `-50%`). No spring or bounce in a loop: nothing pushed it;
   - sway pivots at the physical hinge (`transform-origin: top center` for something hanging, `bottom center` for something growing);
-  - several loopers never move in step: durations that aren't multiples (5.2 s, 6.8 s) and negative `animation-delay`, which also starts them mid-cycle without a jump;
+  - several loopers never move in step: durations that aren't multiples (5.2 s, 6.8 s) and different delays; a finite loop takes a positive delay (it waits at rest), an endless one a negative delay, which starts it mid-cycle without a jump;
   - the loop starts after the entrance, from its final pose, on a separate wrapper so the two `transform`s don't overwrite each other.
-- **Attention loops** (a hand that taps, an icon that nudges toward an action): first run after ~2.5 s, then every ~6 s; stop while the person interacts, resume only after the reset has finished.
+- **Attention loops** (a hand that taps, an icon that nudges toward an action): first run after ~2.5 s, then every ~6 s, three runs at most; stop while the person interacts, resume only after the reset has finished.
 - Everything stays clickable while animating.
 
 **Frequency decides beyond the minimum:** hundreds of times a day (shortcuts, command palette) → no animation, keyboard actions never animate; tens (hover, list navigation) → 150–250 ms, one property; occasional (modal, drawer, toast) → the § 4 table; rare (hero, onboarding, success) → up to 800 ms, the only place for multi-step sequences. Name the purpose in one word (feedback, space, state, smoothness, explanation, delight); no purpose, no animation. Data people read or work with doesn't move for style.
@@ -84,6 +85,7 @@ Other UI stays under 300 ms. Exit is 60–75 % of entry. Slow where the person d
 - **clip-path patterns**: tabs whose active color slides (a duplicate list styled active, clipped to the active tab, the clip animated); hold to confirm (an overlay from `inset(0 100% 0 0)` to `inset(0)` over 2 s linear on `:active`, back in 200 ms ease-out); a before/after slider (the top image clipped at the drag position).
 - **Drag**: the element follows the pointer 1:1 with no transition, captures the pointer (`setPointerCapture`) and ignores extra touches once started; release dismisses on distance or on speed (over ~0.11 px/ms, a flick is enough) and animates on from the current position; past an edge it slows with friction instead of hitting a wall.
 - **Interruptible**: anything that can turn back (open and close, toggles, tabs, toasts) changes direction from where it is now. Use a CSS transition between two states, entering through `@starting-style` or the kit's own hooks (Base UI `data-starting-style` / `data-ending-style`), or Motion's `animate`, which continues from the current value; `@keyframes` restart from their first frame, so they're only for what never reverses (spinners, marquees, a one-time entrance). State changes on the click, never when the animation ends: no `isAnimating` guard, disabled trigger or queued click, and the last click wins. A closing overlay takes `pointer-events: none` at once; every change cancels pending timers and `animationend` handlers, and unmounting checks the current state. Never remount to replay (a changing `key`); new content doesn't wait for the old to leave (`AnimatePresence` not in `mode="wait"`).
+- **Auto-rotation** (tabs or slides that switch by themselves, only when asked): each panel stays long enough to read (5–7 s, longer for more text), and the active tab shows a progress line filling linearly (`scaleX`), so a switch never surprises. Hover pauses it and leaving resumes from where it stopped; it also pauses while the page is hidden (`visibilitychange`) or the block is off screen. Keyboard focus entering it stops it until the play button; picking a tab or swiping stops it for good, the person took control. One pause / play button beside the tabs, first in their tab order. A switch never moves focus; the panel region is `aria-live="off"` while rotating, `polite` when stopped. Under reduced motion it starts paused.
 - Exit the way you entered. A crossfade that won't settle gets `filter: blur(2px)` during the swap.
 - Animation is never the only signal of a state: text and color change too.
 
@@ -142,14 +144,14 @@ Every animation has a `prefers-reduced-motion: reduce` variant meaning "fewer an
 **Ambient float and sway:**
 
 ```css
-.float { animation: float var(--dur, 6s) ease-in-out var(--delay, 0s) infinite; }
+.float { animation: float var(--dur, 6s) ease-in-out var(--delay, 0s) var(--loops, 3); }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-.sway { transform-origin: top center; animation: sway 5s ease-in-out -2.5s infinite alternate; }
+.sway { transform-origin: top center; animation: sway 5s ease-in-out -2.5s 3.5 alternate; }
 @keyframes sway { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
 @media (prefers-reduced-motion: reduce) { .float, .sway { animation: none; } }
 ```
 
-Give each looper its own `--dur` and negative `--delay`; the `-2.5s` on sway (half its cycle) starts it at rest, not with a jump.
+Give each looper its own `--dur` and `--delay`. Sway starts half a cycle in (`-2.5s`) and runs 3.5 cycles, so it begins and ends at the center, its rest pose; set `--loops: infinite` only on a scene with a pause control.
 
 **Button:**
 

@@ -4,7 +4,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 ## Floor: never break
 
-1. Colors and fonts only through tokens (`build.md`).
+1. Interface colors and fonts only through tokens; artwork keeps its own colors (`build.md`, § 1).
 2. No `transition: all`; no animating `width`, `height`, `top`, `left`, `margin` (`motion.md`).
 3. A headline is one weight, style and color: no lone italic, colored or gradient word. Emphasis by a line break, a second line of another size, or the two-tone phrase (the continuation in the muted gray, `taste.md`, § 5).
 4. `overflow-x: clip` on `html` and `body`, never `100vw`; no horizontal scroll at 320–1920.
@@ -23,6 +23,8 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 ## Pre-ship check
 
+**Mockup** (with one, `handoff.md`, § 6): each drawn width beside its frame within the tolerance; *Fixed*, *Filled in* and derived rules listed; the style items (floor 8–13, sizes, compositions, color posture, reference, taste) are the mockup's.
+
 **Reference** (with one, `SKILL.md`, step 2): screenshots side by side, block by block; every block on the map matches its counterpart in structure, scale, density and surface; the hero has the reference's structure.
 
 **Without a reference** (`SKILL.md`, Art direction): the character picked in init holds on every screen; the signature is the strongest real thing from the brief (`layout.md`, § 3); the main tool or demo is a product moment, not a boxed form; no block is a template form (icon circles, three icon cards, a bordered form).
@@ -33,7 +35,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 - Squint test: blurred and in grayscale, you still see first, second and the groups, and no screen tips to one side.
 - `h2` ≥ 28 px at 1440, headings 300–600 unless the card names a reason; scrolling 1440 × 900 screen by screen, each screen has an `h2`-size line or a visual from 360 px.
 - Spacing from the scale, tighter inside groups; section gaps vary.
-- 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow token and one lift token; nested radii concentric.
+- 3–6 compositions, none twice in a row, dense alternating with quiet. One radius, one shadow token and one lift token; nested radii concentric (inner = outer − gap); lines centered on each other share parity (`build.md`, § 2).
 
 **Typography**: at most two families, every weight covers the script; body ≥ 16 px, 1.5–1.65, ≤ 65ch; tracking in `em` by the `visual.md` values, caps opened; `balance` / `pretty`, no orphan words in headings; `tabular-nums` in prices and tables.
 
@@ -41,7 +43,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Diagrams**: no line through a box or label, one connector language, arrowheads level and evenly spaced, labels ≥ 12 px on phones (`visual.md`, § 4).
 
-**Responsive** (390, 768, 1280, 1440, 1920; 320 for overflow): nothing overflows or is cut, mobile order as in `layout.md`, § 4, targets ≥ 44 px, input font ≥ 16 px, the worst real content holds: the longest heading and name, a label a third longer (translation), a missing photo or role, 1 and 7+ items in a repeated block, a long email; also at 200 % zoom.
+**Responsive** (390, 768, 1280, 1440, 1920; 320 for overflow): nothing overflows or is cut, mobile order as in `layout.md`, § 4, targets ≥ 44 px, input font ≥ 16 px, the worst real content holds: the longest heading and name, a label a third longer (translation), a missing photo or role, 1 and 7+ items in a repeated block, a long email; also at 200 % zoom. Rails snap, keep the gutter and swipe without moving the page; an active item in a rail is centered (`build.md`, § 5).
 
 **States and shifts**: buttons and links have hover, active, focus, disabled; forms have error, sending, success; images have size or `aspect-ratio` and `alt`; fonts have a tuned fallback; `scrollbar-gutter: stable`; bars are `fixed` (`build.md`, § 4–5).
 
@@ -60,7 +62,7 @@ Read the floor right before code, the whole file before saying "done". Details l
 
 **Copy**: buttons name the action, one wording for the main action everywhere; no lofty words or filler; devices and tells within budget (`copy.md`, § 7–8); each fact printed once and the same way; slots and assumptions listed for the report.
 
-**Motion**: states everywhere; entrance and illustration motion as the surface and motion level allow (rule 9); one lead motion per screen, not one float-in everywhere; reading text still; durations and curves from `motion.md`. Interface: hover gated to mouse, a felt press (`motion.md`, § 1), nothing from `scale(0)` or with `ease-in`, popovers from their trigger (modals centered), keyboard actions not animated, UI motion under 300 ms except modal, drawer, toast, exit faster than entry; interrupted halfway (close while opening, five clicks in a second) it turns back from where it is and ends in the last click's state.
+**Motion**: states everywhere; entrance and illustration motion as the surface and motion level allow (rule 9); one lead motion per screen, not one float-in everywhere; reading text still; durations and curves from `motion.md`. Interface: hover gated to mouse, a felt press (`motion.md`, § 1), nothing from `scale(0)` or with `ease-in`, popovers from their trigger (modals centered), keyboard actions not animated, UI motion under 300 ms except modal, drawer, toast, exit faster than entry; one pause control per large scene over 5 s, small loops stop by themselves, auto-rotation pauses and stops by `motion.md`, § 5; interrupted halfway (close while opening, five clicks in a second) it turns back from where it is and ends in the last click's state.
 
 ## Fresh eyes
 
