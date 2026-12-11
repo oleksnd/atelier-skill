@@ -58,8 +58,8 @@ The built-in taste is the house default: what Atelier does where the user, the b
 
 ## 9. Alive but quiet
 
-- Life is calm and means something: the product reacting, a demo, switching scenarios, a quiet line drawing that shows the work.
-- Interface micro-motion: color, background, opacity, a small shift, 100–250 ms, soft ease-out. Entrances once; `prefers-reduced-motion` always. A loop over 5 s gets a pause control or stops (`motion.md`, § 1).
+- Motion shows the product at work (a reaction, a demo, a switch of scenarios, a line drawing of the work); one that shows nothing is cut.
+- Interface micro-motion: color, background, opacity, a small shift, 100–250 ms, soft ease-out. Entrances once; `prefers-reduced-motion` always. A large scene over 5 s gets one pause control, small loops stop by themselves (`motion.md`, § 1).
 - Never jumps, springs for their own sake, parallax, endless blinking, every block flying in on scroll.
 
 ## 10. Illustration
