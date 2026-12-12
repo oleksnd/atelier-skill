@@ -1,6 +1,6 @@
 ---
 name: atelier
-description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief, a reference or a ready mockup (Figma), adapting desktop to phone. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation. Also "/atelier init" / "atelier init": a short interview that writes the project's design rules (runs by itself on a project without them); "/atelier critical off" / "on" switches the critical review of requests (лендинг, сайт, админка, дашборд, приложение, по макету, адаптив, форма, состояния, редизайн, анимация, настрой проект).
+description: Design, build or polish any interface so it looks designer-made and free of AI slop on the first try: landing pages, websites, web apps, admin panels, dashboards, CMS, forms and components, mobile app screens. From a brief, a reference or a ready mockup (Figma), adapting desktop to phone. Covers direction, layout, typography, color, copy, interaction states, motion and a pre-ship check. Use for any UI work: a new page or screen, "make it like this example", redesign, polish, critique, interface copy, hover and press states, popovers, tooltips, toasts, animation. Also "/atelier init" / "atelier init": a short interview that writes the project's design rules (runs by itself on a project without them); "/atelier critical off" / "on" switches the critical review of requests (лендинг, сайт, админка, дашборд, приложение, по макету, адаптив, SVG для Figma, форма, состояния, редизайн, анимация, настрой проект).
 ---
 
 # Atelier
@@ -13,7 +13,7 @@ Read a guide file (`references/`) when its step comes, not all at once. Below, "
 | --- | --- | --- |
 | `references/taste.md` | the built-in taste, defaults for whatever nobody set: paper, ink, emptiness, color discipline, buttons, type scale, focus and proof, motion, illustration, interfaces, the taste test | step 3 (with a reference, only for what it doesn't show); its test at step 5 without a reference |
 | `references/layout.md` | page anatomy by the visitor's job, grid and sizes, hero layouts, section compositions, nav, footer | step 3 |
-| `references/visual.md` | type, color, surfaces, imagery, product UI in HTML, own direction, exhausted styles | step 3 |
+| `references/visual.md` | type, color, surfaces, imagery, SVG to edit in Figma, product UI in HTML, own direction, exhausted styles | step 3; any SVG headed for Figma |
 | `references/copy.md` | plain speech, drafting and fixing copy, fact sheet, voice, section moves, AI tells | step 1 and any text |
 | `references/build.md` | tokens, honest slots, no layout shift, states, forms and modal forms, accessibility, UI kit, kit page | step 4, before markup; any form or control |
 | `references/motion.md` | the living-page minimum, tools, curves, popovers, tooltips, toasts, drag, choreography, recipes | step 4; any hover, press or UI motion |

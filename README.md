@@ -13,7 +13,7 @@ atelier/
   references/
     taste.md               the author's taste, always on: the design code and its ranges
     layout.md              page anatomy, grid and sizes, hero layouts, section compositions
-    visual.md              type, color, surfaces, imagery, product UI in HTML, art direction
+    visual.md              type, color, surfaces, imagery, SVG to edit in Figma, product UI in HTML, art direction
     copy.md                copy that doesn't read as AI-written, notes for Russian-language pages
     motion.md              animation: when to move, curves and durations, choreography, recipes
     build.md               tokens, honest placeholders and forms, no layout shift, states, UI kit
